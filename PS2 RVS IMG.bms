@@ -1,0 +1,73 @@
+# QuickBMS-Skript für Tom Clancy's Rainbow Six 3 (PS2)
+# Funktioniert ohne Magic-Check für VOKES0_P.IMG, VOKES1_P.IMG und VOKES2_P.IMG!
+
+goto 0x10
+get NAME_TABLE_START long  # Liest den exakten Start der Namenstabelle aus dem Header
+
+# Fallback, falls bei VOKES1/VOKES2 der Header bei 0x10 leer ist
+if NAME_TABLE_START == 0
+    set NAME_TABLE_START long 0x8160
+endif
+
+goto 0x0C
+get TABLE_END long
+math TOTAL_ENTRIES = TABLE_END
+math TOTAL_ENTRIES -= 0x800
+math TOTAL_ENTRIES /= 48
+math TOTAL_ENTRIES -= 1
+
+goto 0x830
+set CURR_NAME_PTR long NAME_TABLE_START
+
+# 1. Durchlauf: Alle 48-Byte-Einträge & Namen einlesen
+for i = 1 <= TOTAL_ENTRIES
+    get REL_OFFSET long    # +0x00
+    get NEXT_ID long       # +0x04
+    get PARENT_ID long     # +0x08: Index des übergeordneten Ordners
+    get CHILD_ID long      # +0x0C
+    get PREV_ID long       # +0x10
+    get TYPE long          # +0x14: 1 = Datei, >1 = Ordner
+    get ZSIZE long         # +0x18
+    get SIZE long          # +0x1C
+    get FILE_OFFSET long   # +0x20
+    get NAME_HASH long     # +0x24
+    get FLAGS long         # +0x28
+    get PADDING long       # +0x2C
+
+    savepos NEXT_ENTRY
+    goto CURR_NAME_PTR
+    get NAME string
+    savepos CURR_NAME_PTR
+    goto NEXT_ENTRY
+
+    putarray 0 i NAME
+    putarray 1 i PARENT_ID
+    putarray 2 i TYPE
+    putarray 3 i FILE_OFFSET
+    putarray 4 i SIZE
+next i
+
+# 2. Durchlauf: Vollständige Ordnerpfade aufbauen und Dateien entpacken
+for i = 1 <= TOTAL_ENTRIES
+    getarray FULL_PATH 0 i
+    getarray PID 1 i
+    getarray TYPE 2 i
+    getarray FILE_OFFSET 3 i
+    getarray SIZE 4 i
+
+    for
+        if PID == 0
+            break
+        endif
+        if PID > TOTAL_ENTRIES
+            break
+        endif
+        getarray PARENT_NAME 0 PID
+        string FULL_PATH p "%s/%s" PARENT_NAME FULL_PATH
+        getarray PID 1 PID
+    next
+
+    if TYPE == 1 && SIZE > 0
+        log FULL_PATH FILE_OFFSET SIZE
+    endif
+next i

@@ -1,0 +1,36 @@
+LittleEndian();
+
+struct HEADER {
+    char   Magic[4];           // 10 80 7A 52
+    uint32 HeaderChecksum;     // DD 8D 00 00
+    uint32 TableStart;         // 0x00000800
+    uint32 FirstBlockOffset;   // 0x00003800
+    uint32 NameTableStart;     // 0x00008160
+    uint32 DataStart;          // 0x00009000
+    uint32 Padding1;           // 0x00000000
+    uint32 Padding2;           // 0x00000000
+    uint32 NameTableSize;      // 0x00004160
+} header <bgcolor=cLtBlue>;
+
+// 1. Alle 48-Byte-Einträge von 0x800 bis zum Null-Block vor 0x8160 lesen
+FSeek(header.TableStart);
+
+struct ENTRY {
+    uint32 NameRel; uint32 NextID; uint32 ParentID; uint32 ChildID; uint32 PrevID;
+    uint32 Type; uint32 CSize; uint32 USize;
+    uint32 FileOffset <format=hex>; uint32 NameHash <format=hex>;
+    uint16 HashA; uint16 HashB; uint32 Link;   // HashA/B unklar
+};
+local int n = (header.FirstBlockOffset - header.TableStart) / 48;
+ENTRY entry[n];
+
+// 2. Alle Dateinamen von 0x8160 bis 0x8DDE lesen
+FSeek(header.NameTableStart);
+
+struct NAME_ITEM {
+    string Name;
+};
+
+while (FTell() < header.DataStart && ReadByte(FTell()) != 0) {
+    NAME_ITEM item <bgcolor=cLtYellow>;
+}
