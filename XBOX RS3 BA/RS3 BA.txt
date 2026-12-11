@@ -1,0 +1,2461 @@
+PS C:\Users\Sten> tree "D:\rb63bax\Tom Clancy's Rainbow Six 3 - Black Arrow (USA, Europe) (En,Fr,De,Es,It).xiso" /F
+
+D:\RB63BAX\TOM CLANCY'S RAINBOW SIX 3 - BLACK ARROW (USA, EUROPE) (EN,FR,DE,ES,IT).XISO
+¦   dashupdate.xbe
+¦   default.xbe
+¦   downloader.xbe
+¦   Splash.tga
+¦   Splash_DEU.tga
+¦   Splash_ESP.tga
+¦   Splash_FRA.tga
+¦   Splash_INT.tga
+¦   Splash_ITA.tga
+¦   update.xbe
+¦   disc_manifest.csv
+¦   lin_pakete.csv
+¦   lese_log.csv
+¦   
++---Animations
+¦       Alpine_Shutters.ukx
+¦       Billboard_UKX.ukx
+¦       Garage_Car_UKX.ukx
+¦       Garage_FallingCar_UKX.ukx
+¦       R61stAssault_UKX.ukx
+¦       R61stGrenade_UKX.ukx
+¦       R61stHands_UKX.ukx
+¦       R61stItems_UKX.ukx
+¦       R61stLMG_UKX.ukx
+¦       R61stPistol_UKX.ukx
+¦       R61stShotgun_UKX.ukx
+¦       R61stSniper_UKX.ukx
+¦       R61stSub_UKX.ukx
+¦       R6BlackHawk_UKX.ukx
+¦       R6Hostage_UKX.ukx
+¦       R6Kamov_UKX.ukx
+¦       R6Rainbow_UKX.ukx
+¦       R6table_UKX.ukx
+¦       R6Terrorist_UKX.ukx
+¦       
++---LoadingScreens
+¦   ¦   HourGlass_00.tga
+¦   ¦   HourGlass_01.tga
+¦   ¦   HourGlass_02.tga
+¦   ¦   HourGlass_03.tga
+¦   ¦   HourGlass_04.tga
+¦   ¦   HourGlass_05.tga
+¦   ¦   HourGlass_06.tga
+¦   ¦   HourGlass_07.tga
+¦   ¦   HourGlass_08.tga
+¦   ¦   HourGlass_09.tga
+¦   ¦   HourGlass_10.tga
+¦   ¦   HourGlass_11.tga
+¦   ¦   HourGlass_12.tga
+¦   ¦   HourGlass_13.tga
+¦   ¦   HourGlass_14.tga
+¦   ¦   HourGlass_15.tga
+¦   ¦   
+¦   +---deu
+¦   ¦       AssaultAK47.TGA
+¦   ¦       AssaultAUG.TGA
+¦   ¦       AssaultFAMASG2.TGA
+¦   ¦       AssaultG36K.TGA
+¦   ¦       AssaultG3A3.TGA
+¦   ¦       AssaultGalilARM.TGA
+¦   ¦       AssaultL85A1.TGA
+¦   ¦       AssaultM16A2.TGA
+¦   ¦       AssaultM4.TGA
+¦   ¦       AssaultTAR21.TGA
+¦   ¦       LMGM249.TGA
+¦   ¦       LMGM60E4.TGA
+¦   ¦       Pistol92FS.TGA
+¦   ¦       PistolDesertEagle50.TGA
+¦   ¦       PistolMac119.TGA
+¦   ¦       PistolMk23.TGA
+¦   ¦       PistolSR2.TGA
+¦   ¦       PistolUSP.TGA
+¦   ¦       R6BreachingChargeGadget.TGA
+¦   ¦       R6ClaymoreGadget.TGA
+¦   ¦       R6FlashBangGadget.TGA
+¦   ¦       R6FragGrenadeGadget.TGA
+¦   ¦       R6GasMask.TGA
+¦   ¦       R6GrenadeLauncherCS.TGA
+¦   ¦       R6GrenadeLauncherHE.TGA
+¦   ¦       R6GrenadeLauncherRP.TGA
+¦   ¦       R6GrenadeLauncherSmoke.TGA
+¦   ¦       R6PhosphorusGrenadeGadget.TGA
+¦   ¦       R6RemoteChargeGadget.TGA
+¦   ¦       R6SmokeGrenadeGadget.TGA
+¦   ¦       R6TearGasGrenadeGadget.TGA
+¦   ¦       ShotgunM1.TGA
+¦   ¦       ShotgunUSAS12.TGA
+¦   ¦       SniperAWCovert.TGA
+¦   ¦       SniperDragunov.TGA
+¦   ¦       SniperPSG1.TGA
+¦   ¦       SubMac119.TGA
+¦   ¦       SubMP5A4.TGA
+¦   ¦       SubMP5SD5.TGA
+¦   ¦       SubP90.TGA
+¦   ¦       SubSR2.TGA
+¦   ¦       SubTMP.TGA
+¦   ¦       SubUMP.TGA
+¦   ¦       
+¦   +---esp
+¦   ¦       AssaultAK47.TGA
+¦   ¦       AssaultAUG.TGA
+¦   ¦       AssaultFAMASG2.TGA
+¦   ¦       AssaultG36K.TGA
+¦   ¦       AssaultG3A3.TGA
+¦   ¦       AssaultGalilARM.TGA
+¦   ¦       AssaultL85A1.TGA
+¦   ¦       AssaultM16A2.TGA
+¦   ¦       AssaultM4.TGA
+¦   ¦       AssaultTAR21.TGA
+¦   ¦       LMGM249.TGA
+¦   ¦       LMGM60E4.TGA
+¦   ¦       Pistol92FS.TGA
+¦   ¦       PistolDesertEagle50.TGA
+¦   ¦       PistolMac119.TGA
+¦   ¦       PistolMk23.TGA
+¦   ¦       PistolSR2.TGA
+¦   ¦       PistolUSP.TGA
+¦   ¦       R6BreachingChargeGadget.TGA
+¦   ¦       R6ClaymoreGadget.TGA
+¦   ¦       R6FlashBangGadget.TGA
+¦   ¦       R6FragGrenadeGadget.TGA
+¦   ¦       R6GasMask.TGA
+¦   ¦       R6GrenadeLauncherCS.TGA
+¦   ¦       R6GrenadeLauncherHE.TGA
+¦   ¦       R6GrenadeLauncherRP.TGA
+¦   ¦       R6GrenadeLauncherSmoke.TGA
+¦   ¦       R6PhosphorusGrenadeGadget.TGA
+¦   ¦       R6RemoteChargeGadget.TGA
+¦   ¦       R6SmokeGrenadeGadget.TGA
+¦   ¦       R6TearGasGrenadeGadget.TGA
+¦   ¦       ShotgunM1.TGA
+¦   ¦       ShotgunUSAS12.TGA
+¦   ¦       SniperAWCovert.TGA
+¦   ¦       SniperDragunov.TGA
+¦   ¦       SniperPSG1.TGA
+¦   ¦       SubMac119.TGA
+¦   ¦       SubMP5A4.TGA
+¦   ¦       SubMP5SD5.TGA
+¦   ¦       SubP90.TGA
+¦   ¦       SubSR2.TGA
+¦   ¦       SubTMP.TGA
+¦   ¦       SubUMP.TGA
+¦   ¦       
+¦   +---fra
+¦   ¦       AssaultAK47.TGA
+¦   ¦       AssaultAUG.TGA
+¦   ¦       AssaultFAMASG2.TGA
+¦   ¦       AssaultG36K.TGA
+¦   ¦       AssaultG3A3.TGA
+¦   ¦       AssaultGalilARM.TGA
+¦   ¦       AssaultL85A1.TGA
+¦   ¦       AssaultM16A2.TGA
+¦   ¦       AssaultM4.TGA
+¦   ¦       AssaultTAR21.TGA
+¦   ¦       LMGM249.TGA
+¦   ¦       LMGM60E4.TGA
+¦   ¦       Pistol92FS.TGA
+¦   ¦       PistolDesertEagle50.TGA
+¦   ¦       PistolMac119.TGA
+¦   ¦       PistolMk23.TGA
+¦   ¦       PistolSR2.TGA
+¦   ¦       PistolUSP.TGA
+¦   ¦       R6BreachingChargeGadget.TGA
+¦   ¦       R6ClaymoreGadget.TGA
+¦   ¦       R6FlashBangGadget.TGA
+¦   ¦       R6FragGrenadeGadget.TGA
+¦   ¦       R6GasMask.TGA
+¦   ¦       R6GrenadeLauncherCS.TGA
+¦   ¦       R6GrenadeLauncherHE.TGA
+¦   ¦       R6GrenadeLauncherRP.TGA
+¦   ¦       R6GrenadeLauncherSmoke.TGA
+¦   ¦       R6PhosphorusGrenadeGadget.TGA
+¦   ¦       R6RemoteChargeGadget.TGA
+¦   ¦       R6SmokeGrenadeGadget.TGA
+¦   ¦       R6TearGasGrenadeGadget.TGA
+¦   ¦       ShotgunM1.TGA
+¦   ¦       ShotgunUSAS12.TGA
+¦   ¦       SniperAWCovert.TGA
+¦   ¦       SniperDragunov.TGA
+¦   ¦       SniperPSG1.TGA
+¦   ¦       SubMac119.TGA
+¦   ¦       SubMP5A4.TGA
+¦   ¦       SubMP5SD5.TGA
+¦   ¦       SubP90.TGA
+¦   ¦       SubSR2.TGA
+¦   ¦       SubTMP.TGA
+¦   ¦       SubUMP.TGA
+¦   ¦       
+¦   +---int
+¦   ¦       AssaultAK47.TGA
+¦   ¦       AssaultAUG.TGA
+¦   ¦       AssaultFAMASG2.TGA
+¦   ¦       AssaultG36K.TGA
+¦   ¦       AssaultG3A3.TGA
+¦   ¦       AssaultGalilARM.TGA
+¦   ¦       AssaultL85A1.TGA
+¦   ¦       AssaultM16A2.TGA
+¦   ¦       AssaultM4.TGA
+¦   ¦       AssaultTAR21.TGA
+¦   ¦       LMGM249.TGA
+¦   ¦       LMGM60E4.TGA
+¦   ¦       Pistol92FS.TGA
+¦   ¦       PistolDesertEagle50.TGA
+¦   ¦       PistolMac119.TGA
+¦   ¦       PistolMk23.TGA
+¦   ¦       PistolSR2.TGA
+¦   ¦       PistolUSP.TGA
+¦   ¦       R6BreachingChargeGadget.TGA
+¦   ¦       R6ClaymoreGadget.TGA
+¦   ¦       R6FlashBangGadget.TGA
+¦   ¦       R6FragGrenadeGadget.TGA
+¦   ¦       R6GasMask.TGA
+¦   ¦       R6GrenadeLauncherCS.TGA
+¦   ¦       R6GrenadeLauncherHE.TGA
+¦   ¦       R6GrenadeLauncherRP.TGA
+¦   ¦       R6GrenadeLauncherSmoke.TGA
+¦   ¦       R6PhosphorusGrenadeGadget.TGA
+¦   ¦       R6RemoteChargeGadget.TGA
+¦   ¦       R6SmokeGrenadeGadget.TGA
+¦   ¦       R6TearGasGrenadeGadget.TGA
+¦   ¦       ShotgunM1.TGA
+¦   ¦       ShotgunUSAS12.TGA
+¦   ¦       SniperAWCovert.TGA
+¦   ¦       SniperDragunov.TGA
+¦   ¦       SniperPSG1.TGA
+¦   ¦       SubMac119.TGA
+¦   ¦       SubMP5A4.TGA
+¦   ¦       SubMP5SD5.TGA
+¦   ¦       SubP90.TGA
+¦   ¦       SubSR2.TGA
+¦   ¦       SubTMP.TGA
+¦   ¦       SubUMP.TGA
+¦   ¦       
+¦   +---ita
+¦           AssaultAK47.TGA
+¦           AssaultAUG.TGA
+¦           AssaultFAMASG2.TGA
+¦           AssaultG36K.TGA
+¦           AssaultG3A3.TGA
+¦           AssaultGalilARM.TGA
+¦           AssaultL85A1.TGA
+¦           AssaultM16A2.TGA
+¦           AssaultM4.TGA
+¦           AssaultTAR21.TGA
+¦           LMGM249.TGA
+¦           LMGM60E4.TGA
+¦           Pistol92FS.TGA
+¦           PistolDesertEagle50.TGA
+¦           PistolMac119.TGA
+¦           PistolMk23.TGA
+¦           PistolSR2.TGA
+¦           PistolUSP.TGA
+¦           R6BreachingChargeGadget.TGA
+¦           R6ClaymoreGadget.TGA
+¦           R6FlashBangGadget.TGA
+¦           R6FragGrenadeGadget.TGA
+¦           R6GasMask.TGA
+¦           R6GrenadeLauncherCS.TGA
+¦           R6GrenadeLauncherHE.TGA
+¦           R6GrenadeLauncherRP.TGA
+¦           R6GrenadeLauncherSmoke.TGA
+¦           R6PhosphorusGrenadeGadget.TGA
+¦           R6RemoteChargeGadget.TGA
+¦           R6SmokeGrenadeGadget.TGA
+¦           R6TearGasGrenadeGadget.TGA
+¦           ShotgunM1.TGA
+¦           ShotgunUSAS12.TGA
+¦           SniperAWCovert.TGA
+¦           SniperDragunov.TGA
+¦           SniperPSG1.TGA
+¦           SubMac119.TGA
+¦           SubMP5A4.TGA
+¦           SubMP5SD5.TGA
+¦           SubP90.TGA
+¦           SubSR2.TGA
+¦           SubTMP.TGA
+¦           SubUMP.TGA
+¦           
++---Magma
+¦   +---Data
+¦       ¦   Authentication.mgm
+¦       ¦   Clans.mgm
+¦       ¦   Common.mgm
+¦       ¦   Community.mgm
+¦       ¦   CommunityPregame.mgm
+¦       ¦   Competition.mgm
+¦       ¦   CompetitionIngame.mgm
+¦       ¦   GearRoom.mgm
+¦       ¦   Options.mgm
+¦       ¦   R6IngameMenus.mgm
+¦       ¦   R6IngameMPMenus.mgm
+¦       ¦   R6Menus.mgm
+¦       ¦   SplitScreen.mgm
+¦       ¦   Statistics.mgm
+¦       ¦   System.mgm
+¦       ¦   XboxLive.mgm
+¦       ¦   
+¦       +---Textures
+¦           ¦   smile.dds
+¦           ¦   sunset.bmp
+¦           ¦   
+¦           +---BG
+¦           ¦   ¦   BGInGame.dds
+¦           ¦   ¦   BG_Start_Left.dds
+¦           ¦   ¦   BG_Start_Right.dds
+¦           ¦   ¦   
+¦           ¦   +---Panel
+¦           ¦   ¦       A_Button.dds
+¦           ¦   ¦       But_black.dds
+¦           ¦   ¦       But_grey.dds
+¦           ¦   ¦       But_L_LOC.dds
+¦           ¦   ¦       But_L_LOC_deu.dds
+¦           ¦   ¦       But_L_LOC_esp.dds
+¦           ¦   ¦       But_L_LOC_fra.dds
+¦           ¦   ¦       But_L_LOC_int.dds
+¦           ¦   ¦       But_L_LOC_ita.dds
+¦           ¦   ¦       But_R_LOC.dds
+¦           ¦   ¦       But_R_LOC_deu.dds
+¦           ¦   ¦       But_R_LOC_esp.dds
+¦           ¦   ¦       But_R_LOC_fra.dds
+¦           ¦   ¦       But_R_LOC_int.dds
+¦           ¦   ¦       But_R_LOC_ita.dds
+¦           ¦   ¦       But_white.dds
+¦           ¦   ¦       B_Button.dds
+¦           ¦   ¦       icon_competition.dds
+¦           ¦   ¦       icon_competition_invite.dds
+¦           ¦   ¦       Invite.dds
+¦           ¦   ¦       Live_on.dds
+¦           ¦   ¦       mail.dds
+¦           ¦   ¦       mail_border.dds
+¦           ¦   ¦       panel_middle.dds
+¦           ¦   ¦       panel_middle_angle.dds
+¦           ¦   ¦       panel_middle_up.dds
+¦           ¦   ¦       panel_side.dds
+¦           ¦   ¦       X_Button.dds
+¦           ¦   ¦       Y_Button.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Common
+¦           ¦   ¦       BGInGame.dds
+¦           ¦   ¦       List_Footer.dds
+¦           ¦   ¦       List_Footer_512.dds
+¦           ¦   ¦       List_Footer_header_large.dds
+¦           ¦   ¦       List_Header.dds
+¦           ¦   ¦       List_Header_512.dds
+¦           ¦   ¦       Selector.dds
+¦           ¦   ¦       Selector_512.dds
+¦           ¦   ¦       Selector_512_2.dds
+¦           ¦   ¦       Selector_512_2gizmos.dds
+¦           ¦   ¦       Selector_leftmenu.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Community
+¦           ¦   ¦       SelectorDetails.dds
+¦           ¦   ¦       
+¦           ¦   +---P_CreateMatch
+¦           ¦   ¦       creatematch_down_list.dds
+¦           ¦   ¦       creatematch_down_right_list.dds
+¦           ¦   ¦       creatematch_top_list.dds
+¦           ¦   ¦       creatematch_top_right_list.dds
+¦           ¦   ¦       
+¦           ¦   +---P_CustomMission
+¦           ¦   ¦       D_Elite.dds
+¦           ¦   ¦       D_Recruit.dds
+¦           ¦   ¦       D_Veteran.dds
+¦           ¦   ¦       GT_LoneRush.dds
+¦           ¦   ¦       GT_Practice.dds
+¦           ¦   ¦       GT_TerroHunt.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Debriefing
+¦           ¦   ¦       Life_Meter_Unit_BG.dds
+¦           ¦   ¦       stroke1pix.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Demo
+¦           ¦   ¦       controller_left.dds
+¦           ¦   ¦       controller_right.dds
+¦           ¦   ¦       Option_Controller.dds
+¦           ¦   ¦       Stick_L_LEFTRIGHT.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Features
+¦           ¦   ¦       bink_logo.dds
+¦           ¦   ¦       GhostRecon.dds
+¦           ¦   ¦       RS_Intro.dds
+¦           ¦   ¦       RS_Outro.dds
+¦           ¦   ¦       X13.dds
+¦           ¦   ¦       
+¦           ¦   +---P_FriendsList
+¦           ¦   ¦       icon_admin.dds
+¦           ¦   ¦       icon_camp.dds
+¦           ¦   ¦       icon_capture.dds
+¦           ¦   ¦       icon_competition.dds
+¦           ¦   ¦       icon_competition_invite.dds
+¦           ¦   ¦       icon_flag.dds
+¦           ¦   ¦       icon_floorabove.dds
+¦           ¦   ¦       icon_floorbelow.dds
+¦           ¦   ¦       icon_friendmessage.dds
+¦           ¦   ¦       icon_friendonline.dds
+¦           ¦   ¦       icon_friendOnlyhearyou.dds
+¦           ¦   ¦       icon_friendreceivedinvite.dds
+¦           ¦   ¦       icon_friendreceivedrequest.dds
+¦           ¦   ¦       icon_friendsentinvite.dds
+¦           ¦   ¦       icon_friendsentrequest.dds
+¦           ¦   ¦       icon_friendtalkall.dds
+¦           ¦   ¦       icon_friendvoicemute.dds
+¦           ¦   ¦       icon_friendvoiceon.dds
+¦           ¦   ¦       icon_msg_from_friend.dds
+¦           ¦   ¦       icon_msg_from_team.dds
+¦           ¦   ¦       icon_normaluser.dds
+¦           ¦   ¦       icon_poweruser.dds
+¦           ¦   ¦       icon_recruitinvite.dds
+¦           ¦   ¦       icon_spawn.dds
+¦           ¦   ¦       icon_squadmembermessage.dds
+¦           ¦   ¦       icon_superpoweruser.dds
+¦           ¦   ¦       icon_teaminvite.dds
+¦           ¦   ¦       icon_voicemessage.dds
+¦           ¦   ¦       icon_yougotmail1.dds
+¦           ¦   ¦       icon_yougotmail2.dds
+¦           ¦   ¦       ic_ObjectifA.dds
+¦           ¦   ¦       ic_ObjectifB.dds
+¦           ¦   ¦       ic_ObjectifC.dds
+¦           ¦   ¦       Selector_friends.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Gear
+¦           ¦   ¦       bar_empty.dds
+¦           ¦   ¦       bar_full.dds
+¦           ¦   ¦       box_gear_Footer.dds
+¦           ¦   ¦       box_gear_Header.dds
+¦           ¦   ¦       box_gear_icons.dds
+¦           ¦   ¦       box_gear_selection.dds
+¦           ¦   ¦       box_gear_selector.dds
+¦           ¦   ¦       Box_Preview.dds
+¦           ¦   ¦       Box_Preview_corner01.dds
+¦           ¦   ¦       Box_Preview_corner02.dds
+¦           ¦   ¦       Gear_None.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Keyboard
+¦           ¦   ¦       But_L.dds
+¦           ¦   ¦       But_R.dds
+¦           ¦   ¦       KB_cursor.dds
+¦           ¦   ¦       KB_logo.dds
+¦           ¦   ¦       VR_Overlay.dds
+¦           ¦   ¦       VR_slider.dds
+¦           ¦   ¦       VR_slider_tile.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Lobby
+¦           ¦   ¦       icon_life.dds
+¦           ¦   ¦       icon_life_border.dds
+¦           ¦   ¦       icon_ready.dds
+¦           ¦   ¦       icon_sound.dds
+¦           ¦   ¦       icon_talkall.dds
+¦           ¦   ¦       icon_talkteam.dds
+¦           ¦   ¦       icon_you.dds
+¦           ¦   ¦       img_button.dds
+¦           ¦   ¦       img_buttonsel.dds
+¦           ¦   ¦       MPlobby_iconhost.dds
+¦           ¦   ¦       PrivateRoom_MapBack.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Main
+¦           ¦   ¦       arrows_download.dds
+¦           ¦   ¦       logo_live.dds
+¦           ¦   ¦       Select_Screen.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Optimatch
+¦           ¦   ¦       arrow_scroll.dds
+¦           ¦   ¦       matchlist_bottom_list.dds
+¦           ¦   ¦       matchlist_top_list.dds
+¦           ¦   ¦       scroll.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Optimiser
+¦           ¦   ¦       BG_ingame_Left.dds
+¦           ¦   ¦       BG_ingame_Right.dds
+¦           ¦   ¦       box_infos_server.dds
+¦           ¦   ¦       box_list_Down.dds
+¦           ¦   ¦       box_list_Tile.dds
+¦           ¦   ¦       box_list_up.dds
+¦           ¦   ¦       B_Special.dds
+¦           ¦   ¦       com_border_top.dds
+¦           ¦   ¦       com_box_angledcorner.dds
+¦           ¦   ¦       com_box_border_hor.dds
+¦           ¦   ¦       com_box_border_ver.dds
+¦           ¦   ¦       com_box_cornerbottom.dds
+¦           ¦   ¦       com_box_fond.dds
+¦           ¦   ¦       com_circlelogo2.dds
+¦           ¦   ¦       corner_title.dds
+¦           ¦   ¦       CP_fond.dds
+¦           ¦   ¦       Icon_Accuracy.dds
+¦           ¦   ¦       Icon_Bullet.dds
+¦           ¦   ¦       Icon_Health.dds
+¦           ¦   ¦       icon_nospeed.dds
+¦           ¦   ¦       icon_speed.dds
+¦           ¦   ¦       Icon_Target.dds
+¦           ¦   ¦       info_blue.dds
+¦           ¦   ¦       info_Border.dds
+¦           ¦   ¦       info_BorderH.dds
+¦           ¦   ¦       info_corner.dds
+¦           ¦   ¦       info_corner01.dds
+¦           ¦   ¦       info_corner02.dds
+¦           ¦   ¦       info_corner04.dds
+¦           ¦   ¦       info_corner06.dds
+¦           ¦   ¦       info_corner07.dds
+¦           ¦   ¦       info_corner08.dds
+¦           ¦   ¦       info_corner09.dds
+¦           ¦   ¦       info_corner10.dds
+¦           ¦   ¦       info_line.dds
+¦           ¦   ¦       MagmaWhite.dds
+¦           ¦   ¦       MPlobby_boxcorner.dds
+¦           ¦   ¦       MPlobby_boxcorner_black.dds
+¦           ¦   ¦       MPlobby_boxcorner_stroke.dds
+¦           ¦   ¦       MPlobby_icon_dead.dds
+¦           ¦   ¦       MPlobby_icon_killer.dds
+¦           ¦   ¦       MPlobby_icon_ping.dds
+¦           ¦   ¦       MPlobby_icon_player.dds
+¦           ¦   ¦       
+¦           ¦   +---P_OptionsLive
+¦           ¦   ¦       controller.dds
+¦           ¦   ¦       controller_buttons.dds
+¦           ¦   ¦       controller_tumbstick.dds
+¦           ¦   ¦       Main_preview.dds
+¦           ¦   ¦       Main_preview2.dds
+¦           ¦   ¦       Part_bg.dds
+¦           ¦   ¦       Passeport.dds
+¦           ¦   ¦       zoom_head_0.dds
+¦           ¦   ¦       zoom_head_1.dds
+¦           ¦   ¦       zoom_head_2.dds
+¦           ¦   ¦       zoom_head_3.dds
+¦           ¦   ¦       zoom_head_4.dds
+¦           ¦   ¦       zoom_head_5.dds
+¦           ¦   ¦       zoom_head_6.dds
+¦           ¦   ¦       zoom_head_7.dds
+¦           ¦   ¦       
+¦           ¦   +---P_PressStart
+¦           ¦   ¦       StartLeft.dds
+¦           ¦   ¦       StartRight.dds
+¦           ¦   ¦       
+¦           ¦   +---P_QuickMatch
+¦           ¦   ¦       box_infos_quickmatch_left.dds
+¦           ¦   ¦       box_infos_quickmatch_right.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Sign_in
+¦           ¦   ¦       box_code.dds
+¦           ¦   ¦       logo_anim.dds
+¦           ¦   ¦       
+¦           ¦   +---P_SlideShow
+¦           ¦   ¦       textbox_bottom_corner.dds
+¦           ¦   ¦       textbox_bottom_tile.dds
+¦           ¦   ¦       textbox_top_corner.dds
+¦           ¦   ¦       textbox_top_tile.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Statistics
+¦           ¦   ¦       Selector_544_adverserial_left.dds
+¦           ¦   ¦       Selector_544_adverserial_right.dds
+¦           ¦   ¦       stats_bottomlist_left.dds
+¦           ¦   ¦       stats_bottomlist_right.dds
+¦           ¦   ¦       
+¦           ¦   +---P_Team
+¦           ¦           Loiselle.dds
+¦           ¦           Price.dds
+¦           ¦           Team_bg.dds
+¦           ¦           Weber.dds
+¦           ¦           
+¦           +---gear
+¦           ¦   ¦   logo.dds
+¦           ¦   ¦   
+¦           ¦   +---leftpanel
+¦           ¦   ¦       leftbg.dds
+¦           ¦   ¦       
+¦           ¦   +---rightpanel
+¦           ¦           colorbar.dds
+¦           ¦           downarrow.dds
+¦           ¦           flash.dds
+¦           ¦           frag.dds
+¦           ¦           mp5.dds
+¦           ¦           numericfield.dds
+¦           ¦           pistol.dds
+¦           ¦           redline.dds
+¦           ¦           rightbg.dds
+¦           ¦           uparrow.dds
+¦           ¦           whiteline.dds
+¦           ¦           
+¦           +---Logo
+¦           ¦   ¦   BaseLogo.dds
+¦           ¦   ¦   
+¦           ¦   +---Basics
+¦           ¦   ¦       1.raw
+¦           ¦   ¦       10.raw
+¦           ¦   ¦       11.raw
+¦           ¦   ¦       12.raw
+¦           ¦   ¦       2.raw
+¦           ¦   ¦       3.raw
+¦           ¦   ¦       4.raw
+¦           ¦   ¦       5.raw
+¦           ¦   ¦       6.raw
+¦           ¦   ¦       7.raw
+¦           ¦   ¦       8.raw
+¦           ¦   ¦       9.raw
+¦           ¦   ¦       
+¦           ¦   +---Patterns
+¦           ¦   ¦       1.raw
+¦           ¦   ¦       10.raw
+¦           ¦   ¦       11.raw
+¦           ¦   ¦       12.raw
+¦           ¦   ¦       13.raw
+¦           ¦   ¦       14.raw
+¦           ¦   ¦       15.raw
+¦           ¦   ¦       16.raw
+¦           ¦   ¦       17.raw
+¦           ¦   ¦       18.raw
+¦           ¦   ¦       19.raw
+¦           ¦   ¦       2.raw
+¦           ¦   ¦       20.raw
+¦           ¦   ¦       21.raw
+¦           ¦   ¦       22.raw
+¦           ¦   ¦       3.raw
+¦           ¦   ¦       4.raw
+¦           ¦   ¦       5.raw
+¦           ¦   ¦       6.raw
+¦           ¦   ¦       7.raw
+¦           ¦   ¦       8.raw
+¦           ¦   ¦       9.raw
+¦           ¦   ¦       
+¦           ¦   +---Symbols
+¦           ¦           1.raw
+¦           ¦           10.raw
+¦           ¦           11.raw
+¦           ¦           12.raw
+¦           ¦           13.raw
+¦           ¦           14.raw
+¦           ¦           15.raw
+¦           ¦           16.raw
+¦           ¦           17.raw
+¦           ¦           18.raw
+¦           ¦           19.raw
+¦           ¦           2.raw
+¦           ¦           20.raw
+¦           ¦           21.raw
+¦           ¦           22.raw
+¦           ¦           23.raw
+¦           ¦           24.raw
+¦           ¦           25.raw
+¦           ¦           26.raw
+¦           ¦           27.raw
+¦           ¦           28.raw
+¦           ¦           29.raw
+¦           ¦           3.raw
+¦           ¦           30.raw
+¦           ¦           31.raw
+¦           ¦           32.raw
+¦           ¦           33.raw
+¦           ¦           34.raw
+¦           ¦           35.raw
+¦           ¦           36.raw
+¦           ¦           37.raw
+¦           ¦           38.raw
+¦           ¦           39.raw
+¦           ¦           4.raw
+¦           ¦           40.raw
+¦           ¦           41.raw
+¦           ¦           42.raw
+¦           ¦           43.raw
+¦           ¦           44.raw
+¦           ¦           45.raw
+¦           ¦           46.raw
+¦           ¦           47.raw
+¦           ¦           48.raw
+¦           ¦           49.raw
+¦           ¦           5.raw
+¦           ¦           50.raw
+¦           ¦           51.raw
+¦           ¦           52.raw
+¦           ¦           53.raw
+¦           ¦           54.raw
+¦           ¦           55.raw
+¦           ¦           56.raw
+¦           ¦           57.raw
+¦           ¦           58.raw
+¦           ¦           59.raw
+¦           ¦           6.raw
+¦           ¦           60.raw
+¦           ¦           61.raw
+¦           ¦           7.raw
+¦           ¦           8.raw
+¦           ¦           9.raw
+¦           ¦           
+¦           +---Maps
+¦                   Oil_Refinery.dds
+¦                   
++---Maps
+¦   ¦   Agora.rsm
+¦   ¦   Agora.xbx
+¦   ¦   Agora_MP.rsm
+¦   ¦   Airport_MP.rsm
+¦   ¦   Bac_MP.rsm
+¦   ¦   Bac_SP.rsm
+¦   ¦   Bac_SP.xbx
+¦   ¦   Base_SP.rsm
+¦   ¦   Base_SP.xbx
+¦   ¦   Bas_MP.rsm
+¦   ¦   Caf_MP.rsm
+¦   ¦   Castle.rsm
+¦   ¦   Castle.xbx
+¦   ¦   Castle_MP.rsm
+¦   ¦   DefaultLoading.tga
+¦   ¦   Entry.rsm
+¦   ¦   Fer_MP.rsm
+¦   ¦   Garage_MP.rsm
+¦   ¦   Hotel.rsm
+¦   ¦   Hotel.xbx
+¦   ¦   Hotel_MP.rsm
+¦   ¦   Kes_MP.rsm
+¦   ¦   NuclearR.rsm
+¦   ¦   NuclearR.xbx
+¦   ¦   NuclearR_MP.rsm
+¦   ¦   Obs_MP.rsm
+¦   ¦   Peaks_MP.rsm
+¦   ¦   Presidio_MP.rsm
+¦   ¦   r6menu.rsm
+¦   ¦   Roc_MP.rsm
+¦   ¦   Roc_SP.rsm
+¦   ¦   Roc_SP.xbx
+¦   ¦   Ruins.rsm
+¦   ¦   Ruins.xbx
+¦   ¦   Ruins_MP.rsm
+¦   ¦   Station.rsm
+¦   ¦   Station.xbx
+¦   ¦   Station_MP.rsm
+¦   ¦   Str_MP.rsm
+¦   ¦   Str_SP.rsm
+¦   ¦   Str_SP.xbx
+¦   ¦   Training_basics.rsm
+¦   ¦   Training_basics.xbx
+¦   ¦   Training_shooting.rsm
+¦   ¦   Training_shooting.xbx
+¦   ¦   Training_Team.rsm
+¦   ¦   Training_Team.xbx
+¦   ¦   
+¦   +---deu
+¦   ¦       Agora.tga
+¦   ¦       Agora_MP.tga
+¦   ¦       Airport_MP.tga
+¦   ¦       Bac_MP.tga
+¦   ¦       Bac_SP.tga
+¦   ¦       Base_SP.tga
+¦   ¦       Bas_MP.tga
+¦   ¦       Caf_MP.tga
+¦   ¦       Castle.tga
+¦   ¦       Castle_MP.tga
+¦   ¦       Fer_MP.tga
+¦   ¦       GameplayTipLoading.tga
+¦   ¦       Garage_MP.tga
+¦   ¦       Hotel.tga
+¦   ¦       Hotel_MP.tga
+¦   ¦       Kes_MP.tga
+¦   ¦       NuclearR.tga
+¦   ¦       NuclearR_MP.tga
+¦   ¦       Obs_MP.tga
+¦   ¦       Peaks_MP.tga
+¦   ¦       Presidio_MP.tga
+¦   ¦       Roc_MP.tga
+¦   ¦       Roc_SP.tga
+¦   ¦       Ruins.tga
+¦   ¦       Ruins_MP.tga
+¦   ¦       Station.tga
+¦   ¦       Station_MP.tga
+¦   ¦       Str_MP.tga
+¦   ¦       Str_SP.tga
+¦   ¦       Training_Basics.tga
+¦   ¦       Training_Shooting.tga
+¦   ¦       Training_Team.tga
+¦   ¦       
+¦   +---esp
+¦   ¦       Agora.tga
+¦   ¦       Agora_MP.tga
+¦   ¦       Airport_MP.tga
+¦   ¦       Bac_MP.tga
+¦   ¦       Bac_SP.tga
+¦   ¦       Base_SP.tga
+¦   ¦       Bas_MP.tga
+¦   ¦       Caf_MP.tga
+¦   ¦       Castle.tga
+¦   ¦       Castle_MP.tga
+¦   ¦       Fer_MP.tga
+¦   ¦       GameplayTipLoading.tga
+¦   ¦       Garage_MP.tga
+¦   ¦       Hotel.tga
+¦   ¦       Hotel_MP.tga
+¦   ¦       Kes_MP.tga
+¦   ¦       NuclearR.tga
+¦   ¦       NuclearR_MP.tga
+¦   ¦       Obs_MP.tga
+¦   ¦       Peaks_MP.tga
+¦   ¦       Presidio_MP.tga
+¦   ¦       Roc_MP.tga
+¦   ¦       Roc_SP.tga
+¦   ¦       Ruins.tga
+¦   ¦       Ruins_MP.tga
+¦   ¦       Station.tga
+¦   ¦       Station_MP.tga
+¦   ¦       Str_MP.tga
+¦   ¦       Str_SP.tga
+¦   ¦       Training_Basics.tga
+¦   ¦       Training_Shooting.tga
+¦   ¦       Training_Team.tga
+¦   ¦       
+¦   +---fra
+¦   ¦       Agora.tga
+¦   ¦       Agora_MP.tga
+¦   ¦       Airport_MP.tga
+¦   ¦       Bac_MP.tga
+¦   ¦       Bac_SP.tga
+¦   ¦       Base_SP.tga
+¦   ¦       Bas_MP.tga
+¦   ¦       Caf_MP.tga
+¦   ¦       Castle.tga
+¦   ¦       Castle_MP.tga
+¦   ¦       Fer_MP.tga
+¦   ¦       GameplayTipLoading.tga
+¦   ¦       Garage_MP.tga
+¦   ¦       Hotel.tga
+¦   ¦       Hotel_MP.tga
+¦   ¦       Kes_MP.tga
+¦   ¦       NuclearR.tga
+¦   ¦       NuclearR_MP.tga
+¦   ¦       Obs_MP.tga
+¦   ¦       Peaks_MP.tga
+¦   ¦       Presidio_MP.tga
+¦   ¦       Roc_MP.tga
+¦   ¦       Roc_SP.tga
+¦   ¦       Ruins.tga
+¦   ¦       Ruins_MP.tga
+¦   ¦       Station.tga
+¦   ¦       Station_MP.tga
+¦   ¦       Str_MP.tga
+¦   ¦       Str_SP.tga
+¦   ¦       Training_Basics.tga
+¦   ¦       Training_Shooting.tga
+¦   ¦       Training_Team.tga
+¦   ¦       
+¦   +---int
+¦   ¦       Agora.tga
+¦   ¦       Agora_MP.tga
+¦   ¦       Airport_MP.tga
+¦   ¦       Bac_MP.tga
+¦   ¦       Bac_SP.tga
+¦   ¦       Base_SP.tga
+¦   ¦       Bas_MP.tga
+¦   ¦       Caf_MP.tga
+¦   ¦       Castle.tga
+¦   ¦       Castle_MP.tga
+¦   ¦       Fer_MP.tga
+¦   ¦       GameplayTipLoading.tga
+¦   ¦       Garage_MP.tga
+¦   ¦       Hotel.tga
+¦   ¦       Hotel_MP.tga
+¦   ¦       Kes_MP.tga
+¦   ¦       NuclearR.tga
+¦   ¦       NuclearR_MP.tga
+¦   ¦       Obs_MP.tga
+¦   ¦       Peaks_MP.tga
+¦   ¦       Presidio_MP.tga
+¦   ¦       Roc_MP.tga
+¦   ¦       Roc_SP.tga
+¦   ¦       Ruins.tga
+¦   ¦       Ruins_MP.tga
+¦   ¦       Station.tga
+¦   ¦       Station_MP.tga
+¦   ¦       Str_MP.tga
+¦   ¦       Str_SP.tga
+¦   ¦       Training_Basics.tga
+¦   ¦       Training_Shooting.tga
+¦   ¦       Training_Team.tga
+¦   ¦       
+¦   +---ita
+¦           Agora.tga
+¦           Agora_MP.tga
+¦           Airport_MP.tga
+¦           Bac_MP.tga
+¦           Bac_SP.tga
+¦           Base_SP.tga
+¦           Bas_MP.tga
+¦           Caf_MP.tga
+¦           Castle.tga
+¦           Castle_MP.tga
+¦           Fer_MP.tga
+¦           GameplayTipLoading.tga
+¦           Garage_MP.tga
+¦           Hotel.tga
+¦           Hotel_MP.tga
+¦           Kes_MP.tga
+¦           NuclearR.tga
+¦           NuclearR_MP.tga
+¦           Obs_MP.tga
+¦           Peaks_MP.tga
+¦           Presidio_MP.tga
+¦           Roc_MP.tga
+¦           Roc_SP.tga
+¦           Ruins.tga
+¦           Ruins_MP.tga
+¦           Station.tga
+¦           Station_MP.tga
+¦           Str_MP.tga
+¦           Str_SP.tga
+¦           Training_Basics.tga
+¦           Training_Shooting.tga
+¦           Training_Team.tga
+¦           
++---Media
+¦       ArialUni.Ttf
+¦       dlcustom.xpr
+¦       dlres.xpr
+¦       dspimage.bin
+¦       Sound.xsb
+¦       Wave.xwb
+¦       
++---Sounds
+¦   ¦   Agora.SS2
+¦   ¦   Airport_MP.SS2
+¦   ¦   Ambiences_Agora.SB2
+¦   ¦   Ambiences_Airport1.SB2
+¦   ¦   Ambiences_BackAlley.SB2
+¦   ¦   Ambiences_Base.SB2
+¦   ¦   Ambiences_Cafe.SB2
+¦   ¦   Ambiences_Castle.SB2
+¦   ¦   Ambiences_FerryBoat.SB2
+¦   ¦   Ambiences_Garage.SB2
+¦   ¦   Ambiences_Hotel.SB2
+¦   ¦   Ambiences_Kesba.SB2
+¦   ¦   Ambiences_Menus.SB2
+¦   ¦   Ambiences_Observatory.SB2
+¦   ¦   Ambiences_Peaks.SB2
+¦   ¦   Ambiences_Reactor.SB2
+¦   ¦   Ambiences_RocketMP.SB2
+¦   ¦   Ambiences_Ruins.SB2
+¦   ¦   Ambiences_Station.SB2
+¦   ¦   Ambiences_Streets.SB2
+¦   ¦   Ambiences_ThePresidio.SB2
+¦   ¦   Ambiences_Training.SB2
+¦   ¦   Ambiences_Training_Basics.SB2
+¦   ¦   Ambiences_Training_Shooting.SB2
+¦   ¦   Assault_AK47.SB2
+¦   ¦   Assault_AK47_Reloads.SB2
+¦   ¦   Assault_AUG.SB2
+¦   ¦   Assault_AUG_Reloads.SB2
+¦   ¦   Assault_FMASG2.SB2
+¦   ¦   Assault_FMASG2_Reloads.SB2
+¦   ¦   Assault_G36K.SB2
+¦   ¦   Assault_G36K_Reloads.SB2
+¦   ¦   Assault_G3A3.SB2
+¦   ¦   Assault_G3A3_Reloads.SB2
+¦   ¦   Assault_Galil.SB2
+¦   ¦   Assault_Galil_Reloads.SB2
+¦   ¦   Assault_L85A1.SB2
+¦   ¦   Assault_L85A1_Reloads.SB2
+¦   ¦   Assault_M16A2.SB2
+¦   ¦   Assault_M16A2_Reloads.SB2
+¦   ¦   Assault_M4Carb.SB2
+¦   ¦   Assault_M4Carb_Reloads.SB2
+¦   ¦   Assault_TAR21.SB2
+¦   ¦   Assault_TAR21_Reloads.SB2
+¦   ¦   BackAlley.SS2
+¦   ¦   Base.SS2
+¦   ¦   BlackHawk.SS2
+¦   ¦   Bullet_Impacts.SB2
+¦   ¦   Bullet_PassBys.SB2
+¦   ¦   Bullet_Riccochets.SB2
+¦   ¦   Cafe.SS2
+¦   ¦   Castle.SS2
+¦   ¦   CommonAssaultRiffles.SB2
+¦   ¦   CommonGadget_Explosion.SB2
+¦   ¦   CommonLMGs.SB2
+¦   ¦   CommonPistols.SB2
+¦   ¦   CommonShotguns.SB2
+¦   ¦   CommonSMG.SB2
+¦   ¦   CommonSniper.SB2
+¦   ¦   CommonWeapons.SB2
+¦   ¦   dsstdfx.bin
+¦   ¦   Explosive_Barrels.SB2
+¦   ¦   FerryBoat.SS2
+¦   ¦   Foley_AirportRainbowMovement.SB2
+¦   ¦   Foley_Bomb.SB2
+¦   ¦   Foley_Claymore.SB2
+¦   ¦   Foley_CommonGrenade.SB2
+¦   ¦   Foley_FragGrenade.SB2
+¦   ¦   Foley_GarageRainbowMovement.SB2
+¦   ¦   Foley_HandExplosives.SB2
+¦   ¦   Foley_MetalLadder.SB2
+¦   ¦   Foley_NightVision.SB2
+¦   ¦   Foley_NPC_Agora.SB2
+¦   ¦   Foley_NPC_Airport.SB2
+¦   ¦   Foley_NPC_BackAlley.SB2
+¦   ¦   Foley_NPC_Base.SB2
+¦   ¦   Foley_NPC_Castle.SB2
+¦   ¦   Foley_NPC_FerryBoat.SB2
+¦   ¦   Foley_NPC_Garage.SB2
+¦   ¦   Foley_NPC_Hotel.SB2
+¦   ¦   Foley_NPC_Observ.SB2
+¦   ¦   Foley_NPC_Peaks.SB2
+¦   ¦   Foley_NPC_Presidio.SB2
+¦   ¦   Foley_NPC_Reactor.SB2
+¦   ¦   Foley_NPC_Rocket.SB2
+¦   ¦   Foley_NPC_Ruins.SB2
+¦   ¦   Foley_NPC_Station.SB2
+¦   ¦   Foley_NPC_Streets.SB2
+¦   ¦   Foley_NPC_Training.SB2
+¦   ¦   Foley_NPC_TrainingSP.SB2
+¦   ¦   Foley_PeaksRainbowMovement.SB2
+¦   ¦   Foley_PresidioRainbowMovement.SB2
+¦   ¦   Foley_RainbowClothesLight.SB2
+¦   ¦   Foley_RainbowGear.SB2
+¦   ¦   Foley_RainbowMovementAgora.SB2
+¦   ¦   Foley_RainbowMovementBackAlley.SB2
+¦   ¦   Foley_RainbowMovementBase.SB2
+¦   ¦   Foley_RainbowMovementCafe.SB2
+¦   ¦   Foley_RainbowMovementCastle.SB2
+¦   ¦   Foley_RainbowMovementFerryBoat.SB2
+¦   ¦   Foley_RainbowMovementHotel.SB2
+¦   ¦   Foley_RainbowMovementKesba.SB2
+¦   ¦   Foley_RainbowMovementObserv.SB2
+¦   ¦   Foley_RainbowMovementReactor.SB2
+¦   ¦   Foley_RainbowMovementRocket.SB2
+¦   ¦   Foley_RainbowMovementRuins.SB2
+¦   ¦   Foley_RainbowMovementStation.SB2
+¦   ¦   Foley_RainbowMovementStreets.SB2
+¦   ¦   Foley_SmokeGrenade.SB2
+¦   ¦   Foley_TrainingRainbowMovement.SB2
+¦   ¦   Foley_TrainingSPRainbowMovement.SB2
+¦   ¦   Foley_WoodLadder.SB2
+¦   ¦   Gadgets_NightVision.SB2
+¦   ¦   Gadget_BreachingCharge.SB2
+¦   ¦   Gadget_Claymore.SB2
+¦   ¦   Garage.SS2
+¦   ¦   Grenade_Flashbang.SB2
+¦   ¦   Grenade_Frag.SB2
+¦   ¦   Grenade_Gas.SB2
+¦   ¦   Grenade_Smoke.SB2
+¦   ¦   HD_Music.SS2
+¦   ¦   HD_Stream.SS2
+¦   ¦   Hotel.SS2
+¦   ¦   Interact_Doors.SB2
+¦   ¦   Kamov.SS2
+¦   ¦   Kesba.SS2
+¦   ¦   MacArthur.SP2
+¦   ¦   Mach_M249.SB2
+¦   ¦   Mach_M249_Reloads.SB2
+¦   ¦   Mach_M60.SB2
+¦   ¦   Mach_M60_Reloads.SB2
+¦   ¦   Movers_Agora.SB2
+¦   ¦   Movers_AirportDoors.SB2
+¦   ¦   Movers_BackAlley.SB2
+¦   ¦   Movers_Base.SB2
+¦   ¦   Movers_Cafe.SB2
+¦   ¦   Movers_Castle.SB2
+¦   ¦   Movers_CommonDoors.SB2
+¦   ¦   Movers_FerryBoat.SB2
+¦   ¦   Movers_Garage.SB2
+¦   ¦   Movers_Hotel.SB2
+¦   ¦   Movers_Observ.SB2
+¦   ¦   Movers_Peaks.SB2
+¦   ¦   Movers_Presidio.SB2
+¦   ¦   Movers_Reactor.SB2
+¦   ¦   Movers_Rocket.SB2
+¦   ¦   Movers_Station.SB2
+¦   ¦   Movers_Streets.SB2
+¦   ¦   Movers_TrainingSP.SB2
+¦   ¦   MPCommon.SS2
+¦   ¦   Mult_Mac11.SB2
+¦   ¦   Mult_Mac11_Reloads.SB2
+¦   ¦   Mult_Mac11_Silenced.SB2
+¦   ¦   Mult_SR2MP.SB2
+¦   ¦   Mult_SR2MP_Reloads.SB2
+¦   ¦   Music.SB2
+¦   ¦   Objects_LargeWindows.SB2
+¦   ¦   Objects_MediumWindows.SB2
+¦   ¦   Objects_SmallWindows.SB2
+¦   ¦   Observatory.SS2
+¦   ¦   Peaks_MP.SS2
+¦   ¦   Pistol_92FS_Reloads.SB2
+¦   ¦   Pistol_92FS_Silenced.SB2
+¦   ¦   Pistol_Des50.SB2
+¦   ¦   Pistol_Des50_Reloads.SB2
+¦   ¦   Pistol_MK23_Reloads.SB2
+¦   ¦   Pistol_Mk23_Silenced.SB2
+¦   ¦   Pistol_USP.SB2
+¦   ¦   Pistol_USP_Reloads.SB2
+¦   ¦   Presidio_MP.SS2
+¦   ¦   Reactor.SS2
+¦   ¦   Rocket.SS2
+¦   ¦   Ruins.SS2
+¦   ¦   SFX_Airport1.SB2
+¦   ¦   SFX_BlackHawk.SB2
+¦   ¦   SFX_BugPhone.SB2
+¦   ¦   SFX_Garage.SB2
+¦   ¦   SFX_Kamov.SB2
+¦   ¦   SFX_Keyboard.SB2
+¦   ¦   SFX_MapAgora.SB2
+¦   ¦   SFX_MapBackAlley.SB2
+¦   ¦   SFX_MapBase.SB2
+¦   ¦   SFX_MapCafe.SB2
+¦   ¦   SFX_MapCastle.SB2
+¦   ¦   SFX_MapFerryBoat.SB2
+¦   ¦   SFX_MapHotel.SB2
+¦   ¦   SFX_MapKesba.SB2
+¦   ¦   SFX_MapObservatory.SB2
+¦   ¦   SFX_MapReactor.SB2
+¦   ¦   SFX_MapRocket.SB2
+¦   ¦   SFX_MapRuins.SB2
+¦   ¦   SFX_MapStation.SB2
+¦   ¦   SFX_MapStreets.SB2
+¦   ¦   SFX_Menus.SB2
+¦   ¦   SFX_MP_Common.SB2
+¦   ¦   SFX_Peaks.SB2
+¦   ¦   SFX_PlantExplosive.SB2
+¦   ¦   SFX_ThePresidio.SB2
+¦   ¦   SFX_TrainingMP.SB2
+¦   ¦   SFX_TrainingSP.SB2
+¦   ¦   SFX_Training_Basics.SB2
+¦   ¦   SFX_Training_Shoot.SB2
+¦   ¦   Shotgun_M1.SB2
+¦   ¦   Shotgun_M1_Reloads.SB2
+¦   ¦   Shotgun_SPAS12_Reloads.SB2
+¦   ¦   Shotgun_USAS12.SB2
+¦   ¦   Shotgun_USAS12_Reloads.SB2
+¦   ¦   Sniper_AWCovert.SB2
+¦   ¦   Sniper_AWCovert_Reloads.SB2
+¦   ¦   Sniper_M82A1.SB2
+¦   ¦   Sniper_M82A1_Reloads.SB2
+¦   ¦   Sniper_PSG1.SB2
+¦   ¦   Sniper_PSG1_Reloads.SB2
+¦   ¦   Station.SS2
+¦   ¦   STREAM.SS2
+¦   ¦   Streets.SS2
+¦   ¦   Sub_MP5A4.SB2
+¦   ¦   Sub_MP5A4_Reloads.SB2
+¦   ¦   Sub_MP5_SD5.SB2
+¦   ¦   Sub_MP5_SD5_Reloads.SB2
+¦   ¦   Sub_P90.SB2
+¦   ¦   Sub_P90_Reloads.SB2
+¦   ¦   Sub_TMP_Reloads.SB2
+¦   ¦   Sub_TMP_Silenced.SB2
+¦   ¦   Sub_UMP45.SB2
+¦   ¦   Sub_UMP45_Reloads.SB2
+¦   ¦   Training_Basics.SS2
+¦   ¦   Training_MP.SS2
+¦   ¦   Training_Shooting.SS2
+¦   ¦   X_Comm.SB2
+¦   ¦   X_DSP.SB2
+¦   ¦   X_Gadget_GrenadeLauncher.SB2
+¦   ¦   X_Gadget_Molotov.SB2
+¦   ¦   X_Gadget_Phosphorous.SB2
+¦   ¦   X_SFX_SoftBodies.SB2
+¦   ¦   X_Terro_RPG.SB2
+¦   ¦   X_Voices_Terro_EnglishSpeaking1.SB2
+¦   ¦   X_Voices_Terro_EnglishSpeaking2.SB2
+¦   ¦   X_Voices_Terro_EnglishSpeaking3.SB2
+¦   ¦   X_Voices_Terro_EnglishSpeaking4.SB2
+¦   ¦   X_Voices_Terro_ItalianSpeaking1.SB2
+¦   ¦   X_Voices_Terro_ItalianSpeaking2.SB2
+¦   ¦   X_Voices_Terro_ItalianSpeaking3.SB2
+¦   ¦   X_Voices_Terro_ItalianSpeaking4.SB2
+¦   ¦   X_Voices_Terro_RussianSpeaking1.SB2
+¦   ¦   X_Voices_Terro_RussianSpeaking2.SB2
+¦   ¦   X_Voices_Terro_RussianSpeaking3.SB2
+¦   ¦   X_Voices_Terro_RussianSpeaking4.SB2
+¦   ¦   
+¦   +---deu
+¦   ¦       Agora.LS2
+¦   ¦       BackAlley.LS2
+¦   ¦       Base.LS2
+¦   ¦       Castle.LS2
+¦   ¦       HD_Music.LS2
+¦   ¦       HD_Stream.LS2
+¦   ¦       Hotel.LS2
+¦   ¦       Nuclear.LS2
+¦   ¦       Rocket.LS2
+¦   ¦       Ruins.LS2
+¦   ¦       Station.LS2
+¦   ¦       Streets.LS2
+¦   ¦       Training_Basics.LS2
+¦   ¦       Training_Shooting.LS2
+¦   ¦       Training_Team.LS2
+¦   ¦       Voices_Clark_Common.SB2
+¦   ¦       Voices_Control_Multiplayer.SB2
+¦   ¦       X_Voices_Castle_Tour.SB2
+¦   ¦       X_Voices_Clark_Briefs.SB2
+¦   ¦       X_Voices_Clark_DebriefM01.SB2
+¦   ¦       X_Voices_Clark_DebriefM02.SB2
+¦   ¦       X_Voices_Clark_DebriefM03.SB2
+¦   ¦       X_Voices_Clark_DebriefM04.SB2
+¦   ¦       X_Voices_Clark_DebriefM05.SB2
+¦   ¦       X_Voices_Clark_DebriefM06.SB2
+¦   ¦       X_Voices_Clark_DebriefM07.SB2
+¦   ¦       X_Voices_Clark_DebriefM08.SB2
+¦   ¦       X_Voices_Clark_DebriefM09.SB2
+¦   ¦       X_Voices_Clark_DebriefM10.SB2
+¦   ¦       X_Voices_Clark_Generic.SB2
+¦   ¦       X_Voices_Clark_M00.SB2
+¦   ¦       X_Voices_Hostage1_M01.SB2
+¦   ¦       X_Voices_Hostage1_M02.SB2
+¦   ¦       X_Voices_Hostage1_M04.SB2
+¦   ¦       X_Voices_Hostage1_M06.SB2
+¦   ¦       X_Voices_Hostage1_M10.SB2
+¦   ¦       X_Voices_Hostage2_M01.SB2
+¦   ¦       X_Voices_Hostage2_M02.SB2
+¦   ¦       X_Voices_Hostage2_M04.SB2
+¦   ¦       X_Voices_Hostage2_M06.SB2
+¦   ¦       X_Voices_Loiselle.SB2
+¦   ¦       X_Voices_Price.SB2
+¦   ¦       X_Voices_Script_M01_.SB2
+¦   ¦       X_Voices_Script_M02_.SB2
+¦   ¦       X_Voices_Script_M03_.SB2
+¦   ¦       X_Voices_Script_M04_.SB2
+¦   ¦       X_Voices_Script_M05_.SB2
+¦   ¦       X_Voices_Script_M06_.SB2
+¦   ¦       X_Voices_Script_M07_.SB2
+¦   ¦       X_Voices_Script_M08_.SB2
+¦   ¦       X_Voices_Script_M09_.SB2
+¦   ¦       X_Voices_Script_M10_.SB2
+¦   ¦       X_Voices_Training_Basics.SB2
+¦   ¦       X_Voices_Training_Shooting.SB2
+¦   ¦       X_Voices_Weber.SB2
+¦   ¦       
+¦   +---esp
+¦   ¦       Agora.LS2
+¦   ¦       BackAlley.LS2
+¦   ¦       Base.LS2
+¦   ¦       Castle.LS2
+¦   ¦       HD_Music.LS2
+¦   ¦       HD_Stream.LS2
+¦   ¦       Hotel.LS2
+¦   ¦       Nuclear.LS2
+¦   ¦       Rocket.LS2
+¦   ¦       Ruins.LS2
+¦   ¦       Station.LS2
+¦   ¦       Streets.LS2
+¦   ¦       Training_Basics.LS2
+¦   ¦       Training_Shooting.LS2
+¦   ¦       Training_Team.LS2
+¦   ¦       Voices_Clark_Common.SB2
+¦   ¦       Voices_Control_Multiplayer.SB2
+¦   ¦       X_Voices_Castle_Tour.SB2
+¦   ¦       X_Voices_Clark_Briefs.SB2
+¦   ¦       X_Voices_Clark_DebriefM01.SB2
+¦   ¦       X_Voices_Clark_DebriefM02.SB2
+¦   ¦       X_Voices_Clark_DebriefM03.SB2
+¦   ¦       X_Voices_Clark_DebriefM04.SB2
+¦   ¦       X_Voices_Clark_DebriefM05.SB2
+¦   ¦       X_Voices_Clark_DebriefM06.SB2
+¦   ¦       X_Voices_Clark_DebriefM07.SB2
+¦   ¦       X_Voices_Clark_DebriefM08.SB2
+¦   ¦       X_Voices_Clark_DebriefM09.SB2
+¦   ¦       X_Voices_Clark_DebriefM10.SB2
+¦   ¦       X_Voices_Clark_Generic.SB2
+¦   ¦       X_Voices_Clark_M00.SB2
+¦   ¦       X_Voices_Hostage1_M01.SB2
+¦   ¦       X_Voices_Hostage1_M02.SB2
+¦   ¦       X_Voices_Hostage1_M04.SB2
+¦   ¦       X_Voices_Hostage1_M06.SB2
+¦   ¦       X_Voices_Hostage1_M10.SB2
+¦   ¦       X_Voices_Hostage2_M01.SB2
+¦   ¦       X_Voices_Hostage2_M02.SB2
+¦   ¦       X_Voices_Hostage2_M04.SB2
+¦   ¦       X_Voices_Hostage2_M06.SB2
+¦   ¦       X_Voices_Loiselle.SB2
+¦   ¦       X_Voices_Price.SB2
+¦   ¦       X_Voices_Script_M01_.SB2
+¦   ¦       X_Voices_Script_M02_.SB2
+¦   ¦       X_Voices_Script_M03_.SB2
+¦   ¦       X_Voices_Script_M04_.SB2
+¦   ¦       X_Voices_Script_M05_.SB2
+¦   ¦       X_Voices_Script_M06_.SB2
+¦   ¦       X_Voices_Script_M07_.SB2
+¦   ¦       X_Voices_Script_M08_.SB2
+¦   ¦       X_Voices_Script_M09_.SB2
+¦   ¦       X_Voices_Script_M10_.SB2
+¦   ¦       X_Voices_Training_Basics.SB2
+¦   ¦       X_Voices_Training_Shooting.SB2
+¦   ¦       X_Voices_Weber.SB2
+¦   ¦       
+¦   +---fra
+¦   ¦       Agora.LS2
+¦   ¦       BackAlley.LS2
+¦   ¦       Base.LS2
+¦   ¦       Castle.LS2
+¦   ¦       HD_Music.LS2
+¦   ¦       HD_Stream.LS2
+¦   ¦       Hotel.LS2
+¦   ¦       Nuclear.LS2
+¦   ¦       Rocket.LS2
+¦   ¦       Ruins.LS2
+¦   ¦       Station.LS2
+¦   ¦       Streets.LS2
+¦   ¦       Training_Basics.LS2
+¦   ¦       Training_Shooting.LS2
+¦   ¦       Training_Team.LS2
+¦   ¦       Voices_Clark_Common.SB2
+¦   ¦       Voices_Control_Multiplayer.SB2
+¦   ¦       X_Voices_Castle_Tour.SB2
+¦   ¦       X_Voices_Clark_Briefs.SB2
+¦   ¦       X_Voices_Clark_DebriefM01.SB2
+¦   ¦       X_Voices_Clark_DebriefM02.SB2
+¦   ¦       X_Voices_Clark_DebriefM03.SB2
+¦   ¦       X_Voices_Clark_DebriefM04.SB2
+¦   ¦       X_Voices_Clark_DebriefM05.SB2
+¦   ¦       X_Voices_Clark_DebriefM06.SB2
+¦   ¦       X_Voices_Clark_DebriefM07.SB2
+¦   ¦       X_Voices_Clark_DebriefM08.SB2
+¦   ¦       X_Voices_Clark_DebriefM09.SB2
+¦   ¦       X_Voices_Clark_DebriefM10.SB2
+¦   ¦       X_Voices_Clark_Generic.SB2
+¦   ¦       X_Voices_Clark_M00.SB2
+¦   ¦       X_Voices_Hostage1_M01.SB2
+¦   ¦       X_Voices_Hostage1_M02.SB2
+¦   ¦       X_Voices_Hostage1_M04.SB2
+¦   ¦       X_Voices_Hostage1_M06.SB2
+¦   ¦       X_Voices_Hostage1_M10.SB2
+¦   ¦       X_Voices_Hostage2_M01.SB2
+¦   ¦       X_Voices_Hostage2_M02.SB2
+¦   ¦       X_Voices_Hostage2_M04.SB2
+¦   ¦       X_Voices_Hostage2_M06.SB2
+¦   ¦       X_Voices_Loiselle.SB2
+¦   ¦       X_Voices_Price.SB2
+¦   ¦       X_Voices_Script_M01_.SB2
+¦   ¦       X_Voices_Script_M02_.SB2
+¦   ¦       X_Voices_Script_M03_.SB2
+¦   ¦       X_Voices_Script_M04_.SB2
+¦   ¦       X_Voices_Script_M05_.SB2
+¦   ¦       X_Voices_Script_M06_.SB2
+¦   ¦       X_Voices_Script_M07_.SB2
+¦   ¦       X_Voices_Script_M08_.SB2
+¦   ¦       X_Voices_Script_M09_.SB2
+¦   ¦       X_Voices_Script_M10_.SB2
+¦   ¦       X_Voices_Training_Basics.SB2
+¦   ¦       X_Voices_Training_Shooting.SB2
+¦   ¦       X_Voices_Weber.SB2
+¦   ¦       
+¦   +---int
+¦   ¦       Agora.LS2
+¦   ¦       BackAlley.LS2
+¦   ¦       Base.LS2
+¦   ¦       Castle.LS2
+¦   ¦       HD_Music.LS2
+¦   ¦       HD_Stream.LS2
+¦   ¦       Hotel.LS2
+¦   ¦       Nuclear.LS2
+¦   ¦       Rocket.LS2
+¦   ¦       Ruins.LS2
+¦   ¦       Station.LS2
+¦   ¦       Streets.LS2
+¦   ¦       Training_Basics.LS2
+¦   ¦       Training_Shooting.LS2
+¦   ¦       Training_Team.LS2
+¦   ¦       Voices_Clark_Common.SB2
+¦   ¦       Voices_Control_Multiplayer.SB2
+¦   ¦       X_Voices_Castle_Tour.SB2
+¦   ¦       X_Voices_Clark_Briefs.SB2
+¦   ¦       X_Voices_Clark_DebriefM01.SB2
+¦   ¦       X_Voices_Clark_DebriefM02.SB2
+¦   ¦       X_Voices_Clark_DebriefM03.SB2
+¦   ¦       X_Voices_Clark_DebriefM04.SB2
+¦   ¦       X_Voices_Clark_DebriefM05.SB2
+¦   ¦       X_Voices_Clark_DebriefM06.SB2
+¦   ¦       X_Voices_Clark_DebriefM07.SB2
+¦   ¦       X_Voices_Clark_DebriefM08.SB2
+¦   ¦       X_Voices_Clark_DebriefM09.SB2
+¦   ¦       X_Voices_Clark_DebriefM10.SB2
+¦   ¦       X_Voices_Clark_Generic.SB2
+¦   ¦       X_Voices_Clark_M00.SB2
+¦   ¦       X_Voices_Hostage1_M01.SB2
+¦   ¦       X_Voices_Hostage1_M02.SB2
+¦   ¦       X_Voices_Hostage1_M04.SB2
+¦   ¦       X_Voices_Hostage1_M06.SB2
+¦   ¦       X_Voices_Hostage1_M10.SB2
+¦   ¦       X_Voices_Hostage2_M01.SB2
+¦   ¦       X_Voices_Hostage2_M02.SB2
+¦   ¦       X_Voices_Hostage2_M04.SB2
+¦   ¦       X_Voices_Hostage2_M06.SB2
+¦   ¦       X_Voices_Loiselle.SB2
+¦   ¦       X_Voices_Price.SB2
+¦   ¦       X_Voices_Script_M01_.SB2
+¦   ¦       X_Voices_Script_M02_.SB2
+¦   ¦       X_Voices_Script_M03_.SB2
+¦   ¦       X_Voices_Script_M04_.SB2
+¦   ¦       X_Voices_Script_M05_.SB2
+¦   ¦       X_Voices_Script_M06_.SB2
+¦   ¦       X_Voices_Script_M07_.SB2
+¦   ¦       X_Voices_Script_M08_.SB2
+¦   ¦       X_Voices_Script_M09_.SB2
+¦   ¦       X_Voices_Script_M10_.SB2
+¦   ¦       X_Voices_Training_Basics.SB2
+¦   ¦       X_Voices_Training_Shooting.SB2
+¦   ¦       X_Voices_Weber.SB2
+¦   ¦       
+¦   +---ita
+¦           Agora.LS2
+¦           BackAlley.LS2
+¦           Base.LS2
+¦           Castle.LS2
+¦           HD_Music.LS2
+¦           HD_Stream.LS2
+¦           Hotel.LS2
+¦           Nuclear.LS2
+¦           Rocket.LS2
+¦           Ruins.LS2
+¦           Station.LS2
+¦           Streets.LS2
+¦           Training_Basics.LS2
+¦           Training_Shooting.LS2
+¦           Training_Team.LS2
+¦           Voices_Clark_Common.SB2
+¦           Voices_Control_Multiplayer.SB2
+¦           X_Voices_Castle_Tour.SB2
+¦           X_Voices_Clark_Briefs.SB2
+¦           X_Voices_Clark_DebriefM01.SB2
+¦           X_Voices_Clark_DebriefM02.SB2
+¦           X_Voices_Clark_DebriefM03.SB2
+¦           X_Voices_Clark_DebriefM04.SB2
+¦           X_Voices_Clark_DebriefM05.SB2
+¦           X_Voices_Clark_DebriefM06.SB2
+¦           X_Voices_Clark_DebriefM07.SB2
+¦           X_Voices_Clark_DebriefM08.SB2
+¦           X_Voices_Clark_DebriefM09.SB2
+¦           X_Voices_Clark_DebriefM10.SB2
+¦           X_Voices_Clark_Generic.SB2
+¦           X_Voices_Clark_M00.SB2
+¦           X_Voices_Hostage1_M01.SB2
+¦           X_Voices_Hostage1_M02.SB2
+¦           X_Voices_Hostage1_M04.SB2
+¦           X_Voices_Hostage1_M06.SB2
+¦           X_Voices_Hostage1_M10.SB2
+¦           X_Voices_Hostage2_M01.SB2
+¦           X_Voices_Hostage2_M02.SB2
+¦           X_Voices_Hostage2_M04.SB2
+¦           X_Voices_Hostage2_M06.SB2
+¦           X_Voices_Loiselle.SB2
+¦           X_Voices_Price.SB2
+¦           X_Voices_Script_M01_.SB2
+¦           X_Voices_Script_M02_.SB2
+¦           X_Voices_Script_M03_.SB2
+¦           X_Voices_Script_M04_.SB2
+¦           X_Voices_Script_M05_.SB2
+¦           X_Voices_Script_M06_.SB2
+¦           X_Voices_Script_M07_.SB2
+¦           X_Voices_Script_M08_.SB2
+¦           X_Voices_Script_M09_.SB2
+¦           X_Voices_Script_M10_.SB2
+¦           X_Voices_Training_Basics.SB2
+¦           X_Voices_Training_Shooting.SB2
+¦           X_Voices_Weber.SB2
+¦           
++---StaticMeshes
+¦       Agora_SM.usx
+¦       Airport_SM.usx
+¦       Alpine_SM.usx
+¦       Al_Prison_SM.usx
+¦       Bac_MP_SM.usx
+¦       Bas_MP_SM.usx
+¦       Bas_SM.usx
+¦       C4_Bomb_SM.usx
+¦       Caf_MP_SM.usx
+¦       Castle_SM.usx
+¦       Common_SM.usx
+¦       Fer_MP_SM.usx
+¦       Game_Mod_Objects_SM.usx
+¦       Garage_SM.usx
+¦       Hotel_SM.usx
+¦       Kes_MP_SM.usx
+¦       Khamov.usx
+¦       NuclearR_SM.usx
+¦       Obs_Mp_SM.usx
+¦       Office_Complex_SM.usx
+¦       Peaks_SM.usx
+¦       Placeholder.usx
+¦       R61stWeapons_SM.usx
+¦       R63rdWeapons_SM.usx
+¦       R6ActionObjects.usx
+¦       R6BlackHawk_SM.usx
+¦       R6Characters_SM.usx
+¦       R6SFX_SM.usx
+¦       R6THeadAttachment_SM.usx
+¦       R6_Mission_SFX_SM.usx
+¦       Roc_SM.usx
+¦       Ruins_SM.usx
+¦       Station_SM.usx
+¦       Str_MP_SM.usx
+¦       The_Presidio_SM.usx
+¦       TrainingBasics_SM.usx
+¦       TrainingSP_SM.usx
+¦       TrainingSP_SM_Custom.usx
+¦       TrainingSP_SM_CustomMade.usx
+¦       training_SM.usx
+¦       Training_SM_Custom.usx
+¦       
++---System
+¦   ¦   Agora.lin
+¦   ¦   Agora_mission_skins.lin
+¦   ¦   Agora_MP_multi.lin
+¦   ¦   Agora_MP_multi_adver_skins.lin
+¦   ¦   Agora_MP_multi_mission_skins.lin
+¦   ¦   Agora_multi.lin
+¦   ¦   Agora_multi_mission_skins.lin
+¦   ¦   Airport_MP_multi.lin
+¦   ¦   Airport_MP_multi_adver_skins.lin
+¦   ¦   Airport_MP_multi_mission_skins.lin
+¦   ¦   Bac_MP_multi.lin
+¦   ¦   Bac_MP_multi_adver_skins.lin
+¦   ¦   Bac_MP_multi_mission_skins.lin
+¦   ¦   Bac_SP.lin
+¦   ¦   Bac_SP_mission_skins.lin
+¦   ¦   Bac_SP_multi.lin
+¦   ¦   Bac_SP_multi_mission_skins.lin
+¦   ¦   Base_SP.lin
+¦   ¦   Base_SP_mission_skins.lin
+¦   ¦   Base_SP_multi.lin
+¦   ¦   Base_SP_multi_mission_skins.lin
+¦   ¦   Bas_MP_multi.lin
+¦   ¦   Bas_MP_multi_adver_skins.lin
+¦   ¦   Bas_MP_multi_mission_skins.lin
+¦   ¦   Caf_MP_multi.lin
+¦   ¦   Caf_MP_multi_adver_skins.lin
+¦   ¦   Caf_MP_multi_mission_skins.lin
+¦   ¦   Castle.lin
+¦   ¦   Castle_mission_skins.lin
+¦   ¦   Castle_MP_multi.lin
+¦   ¦   Castle_MP_multi_adver_skins.lin
+¦   ¦   Castle_MP_multi_mission_skins.lin
+¦   ¦   Castle_multi.lin
+¦   ¦   Castle_multi_mission_skins.lin
+¦   ¦   Common.lin
+¦   ¦   Fer_MP_multi.lin
+¦   ¦   Fer_MP_multi_adver_skins.lin
+¦   ¦   Fer_MP_multi_mission_skins.lin
+¦   ¦   Garage_MP_multi.lin
+¦   ¦   Garage_MP_multi_adver_skins.lin
+¦   ¦   Garage_MP_multi_mission_skins.lin
+¦   ¦   Hotel.lin
+¦   ¦   Hotel_mission_skins.lin
+¦   ¦   Hotel_MP_multi.lin
+¦   ¦   Hotel_MP_multi_adver_skins.lin
+¦   ¦   Hotel_MP_multi_mission_skins.lin
+¦   ¦   Hotel_multi.lin
+¦   ¦   Hotel_multi_mission_skins.lin
+¦   ¦   InGameMenu.lin
+¦   ¦   InGameMPMenu.lin
+¦   ¦   Kes_MP_multi.lin
+¦   ¦   Kes_MP_multi_adver_skins.lin
+¦   ¦   Kes_MP_multi_mission_skins.lin
+¦   ¦   MainMenu.lin
+¦   ¦   NuclearR.lin
+¦   ¦   NuclearR_mission_skins.lin
+¦   ¦   NuclearR_MP_multi.lin
+¦   ¦   NuclearR_MP_multi_adver_skins.lin
+¦   ¦   NuclearR_MP_multi_mission_skins.lin
+¦   ¦   NuclearR_multi.lin
+¦   ¦   NuclearR_multi_mission_skins.lin
+¦   ¦   Obs_MP_multi.lin
+¦   ¦   Obs_MP_multi_adver_skins.lin
+¦   ¦   Obs_MP_multi_mission_skins.lin
+¦   ¦   Peaks_MP_multi.lin
+¦   ¦   Peaks_MP_multi_adver_skins.lin
+¦   ¦   Peaks_MP_multi_mission_skins.lin
+¦   ¦   Presidio_MP_multi.lin
+¦   ¦   Presidio_MP_multi_adver_skins.lin
+¦   ¦   Presidio_MP_multi_mission_skins.lin
+¦   ¦   r6menu.lin
+¦   ¦   r6menu_mission_skins.lin
+¦   ¦   r6menu_multi.lin
+¦   ¦   r6menu_multi_mission_skins.lin
+¦   ¦   Roc_MP_multi.lin
+¦   ¦   Roc_MP_multi_adver_skins.lin
+¦   ¦   Roc_MP_multi_mission_skins.lin
+¦   ¦   Roc_SP.lin
+¦   ¦   Roc_SP_mission_skins.lin
+¦   ¦   Roc_SP_multi.lin
+¦   ¦   Roc_SP_multi_mission_skins.lin
+¦   ¦   Ruins.lin
+¦   ¦   Ruins_mission_skins.lin
+¦   ¦   Ruins_MP_multi.lin
+¦   ¦   Ruins_MP_multi_adver_skins.lin
+¦   ¦   Ruins_MP_multi_mission_skins.lin
+¦   ¦   Ruins_multi.lin
+¦   ¦   Ruins_multi_mission_skins.lin
+¦   ¦   Station.lin
+¦   ¦   Station_mission_skins.lin
+¦   ¦   Station_MP_multi.lin
+¦   ¦   Station_MP_multi_adver_skins.lin
+¦   ¦   Station_MP_multi_mission_skins.lin
+¦   ¦   Station_multi.lin
+¦   ¦   Station_multi_mission_skins.lin
+¦   ¦   Str_MP_multi.lin
+¦   ¦   Str_MP_multi_adver_skins.lin
+¦   ¦   Str_MP_multi_mission_skins.lin
+¦   ¦   Str_SP.lin
+¦   ¦   Str_SP_mission_skins.lin
+¦   ¦   Str_SP_multi.lin
+¦   ¦   Str_SP_multi_mission_skins.lin
+¦   ¦   Training_basics.lin
+¦   ¦   Training_basics_mission_skins.lin
+¦   ¦   Training_shooting.lin
+¦   ¦   Training_shooting_mission_skins.lin
+¦   ¦   Training_Team.lin
+¦   ¦   Training_Team_mission_skins.lin
+¦   ¦   xboxdynamic.umd
+¦   ¦   
+¦   +---umd
+¦       +---Template
+¦       ¦       Ago-H-AK47-50M.tpt
+¦       ¦       Ago-H-AK47-G-M.tpt
+¦       ¦       Ago-H-AK47-Gas.tpt
+¦       ¦       Ago-H-AK47-Grenade.tpt
+¦       ¦       Ago-H-AK47-Grenade2.tpt
+¦       ¦       Ago-H-AK47-Smoke.tpt
+¦       ¦       Ago-H-AK47.tpt
+¦       ¦       Ago-H-Eagle-G.tpt
+¦       ¦       Ago-N-AK47-G.tpt
+¦       ¦       Ago-N-AK47-GRD.tpt
+¦       ¦       Ago-N-AK47.tpt
+¦       ¦       Ago-N-AUG-M.tpt
+¦       ¦       Ago-N-GalilArm-G.tpt
+¦       ¦       Ago-S-AK47.tpt
+¦       ¦       Ago-S-AUG.tpt
+¦       ¦       Ago-S-Dragunov.tpt
+¦       ¦       Ago-THT.tpt
+¦       ¦       Bac-BossFinal.tpt
+¦       ¦       Bac-CloseE-F.tpt
+¦       ¦       Bac-CloseE.tpt
+¦       ¦       Bac-CloseH-T.tpt
+¦       ¦       Bac-CloseH.tpt
+¦       ¦       Bac-LongE-M.tpt
+¦       ¦       Bac-LongE-S.tpt
+¦       ¦       Bac-LongE.tpt
+¦       ¦       Black.tpt
+¦       ¦       Cas-H-G36K.tpt
+¦       ¦       Cas-H-PSG1.tpt
+¦       ¦       Cas-N-AK47-G-Flashbang.tpt
+¦       ¦       Cas-N-AK47-G-Teargas.tpt
+¦       ¦       Cas-N-AK47-G.tpt
+¦       ¦       Cas-N-AK47-Molotov.tpt
+¦       ¦       Cas-N-AK47.tpt
+¦       ¦       Cas-N-MP5.tpt
+¦       ¦       Cas-THT.tpt
+¦       ¦       E3-CloseE.tpt
+¦       ¦       E3-CloseH-F.tpt
+¦       ¦       E3-CloseH.tpt
+¦       ¦       E3-Guard.tpt
+¦       ¦       E3-LongE.tpt
+¦       ¦       E3-LongH.tpt
+¦       ¦       E3-Toilette.tpt
+¦       ¦       Hot-Coward.tpt
+¦       ¦       Hot-leader.tpt
+¦       ¦       Hot-N-AK47-F.tpt
+¦       ¦       Hot-N-AK47-Mol.tpt
+¦       ¦       Hot-N-AK47.tpt
+¦       ¦       Hot-N-Eagle-Gmol.tpt
+¦       ¦       Hot-N-M1.tpt
+¦       ¦       Hot-N-M60.tpt
+¦       ¦       Hot-N-Mac-G.tpt
+¦       ¦       Hot-N-Mac-Gas.tpt
+¦       ¦       Hot-N-Mac.tpt
+¦       ¦       Hot-Pistol.tpt
+¦       ¦       Hot_THT.tpt
+¦       ¦       Mission00-01.tpt
+¦       ¦       Normal.tpt
+¦       ¦       Nuc-H-FAMASS-Flash.tpt
+¦       ¦       Nuc-H-FAMASS-TEAR.tpt
+¦       ¦       Nuc-H-FAMASSG2-AK47.tpt
+¦       ¦       Nuc-H-FAMASSG2-G.tpt
+¦       ¦       Nuc-H-FAMASSG2-Gas.tpt
+¦       ¦       Nuc-H-FAMASSG2-Grenade3.tpt
+¦       ¦       Nuc-H-FAMASSG2.tpt
+¦       ¦       Nuc-N-SubMac119-G.tpt
+¦       ¦       Nuc-N-SubMac119.tpt
+¦       ¦       Nuc-S-AK47-G.tpt
+¦       ¦       Nuc-S-AK47-M.tpt
+¦       ¦       Nuc-S-AK47.tpt
+¦       ¦       Nuc-S-Dragunov.tpt
+¦       ¦       Nuc-S-G3A3.tpt
+¦       ¦       Nuc-S-M82A1-G.tpt
+¦       ¦       Nuc-SN-G3A3.tpt
+¦       ¦       Nuc-THT.tpt
+¦       ¦       Roc-Boss.tpt
+¦       ¦       Roc-CloseE.tpt
+¦       ¦       Roc-CloseH.tpt
+¦       ¦       Roc-Coward.tpt
+¦       ¦       Roc-Grenade.tpt
+¦       ¦       Roc-HostageTaker.tpt
+¦       ¦       Roc-LongE.tpt
+¦       ¦       Roc-LongEMask.tpt
+¦       ¦       Roc-LongH.tpt
+¦       ¦       Roc-MolotovE.tpt
+¦       ¦       Roc-MolotovEMask.tpt
+¦       ¦       Roc-RPG.tpt
+¦       ¦       Roc-Sniper.tpt
+¦       ¦       Roc-THT.tpt
+¦       ¦       Rui-H-LMG249.tpt
+¦       ¦       Rui-H-M60-G.tpt
+¦       ¦       Rui-N-AK47-G.tpt
+¦       ¦       Rui-N-AK47-Mol.tpt
+¦       ¦       Rui-N-AK47-Smoke.tpt
+¦       ¦       Rui-N-AK47-teargas.tpt
+¦       ¦       Rui-N-AK47.tpt
+¦       ¦       Rui-Pistol.tpt
+¦       ¦       Rui-S-AK47.tpt
+¦       ¦       Rui-Sniper.tpt
+¦       ¦       Rui_THT.tpt
+¦       ¦       Sta-HostageHolders.tpt
+¦       ¦       Sta-N-AK47-Mol.tpt
+¦       ¦       Sta-N-AK47.tpt
+¦       ¦       Sta-N-M60.tpt
+¦       ¦       Sta-N-Mp5-G.tpt
+¦       ¦       Sta-N-Mp5-Smoke.tpt
+¦       ¦       Sta-N-Mp5-TearGas.tpt
+¦       ¦       Sta-N-Mp5.tpt
+¦       ¦       Sta-N-SR2.tpt
+¦       ¦       Sta-Sniper.tpt
+¦       ¦       Sta-THT.tpt
+¦       ¦       Str-Grunt.tpt
+¦       ¦       Str-Leader.tpt
+¦       ¦       Str-Sentry.tpt
+¦       ¦       Str-Sneak.tpt
+¦       ¦       Str-Support.tpt
+¦       ¦       Str-THT.tpt
+¦       ¦       THT_base.tpt
+¦       ¦       THT_str.tpt
+¦       ¦       Training-1.tpt
+¦       ¦       Training-2.tpt
+¦       ¦       
+¦       +---System
+¦       ¦       Core.int
+¦       ¦       Editor.int
+¦       ¦       Engine.int
+¦       ¦       GearRoomMenu.int
+¦       ¦       InGameMenus.int
+¦       ¦       Manifest.int
+¦       ¦       mptest.int
+¦       ¦       PregameMenus.int
+¦       ¦       R63rdWeapons.int
+¦       ¦       R6Common.int
+¦       ¦       R6Credits.int
+¦       ¦       R6Engine.int
+¦       ¦       R6GameInfo.int
+¦       ¦       R6GameMode.int
+¦       ¦       R6InGameMP.int
+¦       ¦       R6Menu.int
+¦       ¦       R6Mission.int
+¦       ¦       R6MissionObjectives.int
+¦       ¦       R6RecMessages.int
+¦       ¦       R6Training.int
+¦       ¦       R6Weapons.int
+¦       ¦       RainbowSix3.int
+¦       ¦       Setup.int
+¦       ¦       Startup.int
+¦       ¦       System.int
+¦       ¦       UnrealEd.int
+¦       ¦       VirtualKeyBoard.int
+¦       ¦       Window.int
+¦       ¦       WinDrv.int
+¦       ¦       XboxBinkdemo.int
+¦       ¦       XboxDynamic.int
+¦       ¦       XboxDynamicDemo.int
+¦       ¦       XboxDynamicPAL.int
+¦       ¦       XBOXLive.int
+¦       ¦       XboxLiveDemoDynamic.int
+¦       ¦       XboxStatic.int
+¦       ¦       XboxStaticDemo.int
+¦       ¦       XboxuFiles.int
+¦       ¦       GearRoomMenu.fra
+¦       ¦       InGameMenus.fra
+¦       ¦       Manifest.fra
+¦       ¦       PregameMenus.fra
+¦       ¦       R63rdWeapons.fra
+¦       ¦       R6Credits.fra
+¦       ¦       R6Engine.fra
+¦       ¦       R6GameInfo.fra
+¦       ¦       R6GameMode.fra
+¦       ¦       R6InGameMP.fra
+¦       ¦       R6Menu.fra
+¦       ¦       R6Mission.fra
+¦       ¦       R6MissionObjectives.fra
+¦       ¦       R6Training.fra
+¦       ¦       R6Weapons.fra
+¦       ¦       System.fra
+¦       ¦       VirtualKeyBoard.fra
+¦       ¦       XboxDynamic.fra
+¦       ¦       XBOXLive.fra
+¦       ¦       GearRoomMenu.deu
+¦       ¦       InGameMenus.deu
+¦       ¦       Manifest.deu
+¦       ¦       PregameMenus.deu
+¦       ¦       R63rdWeapons.deu
+¦       ¦       R6Credits.deu
+¦       ¦       R6Engine.deu
+¦       ¦       R6GameInfo.deu
+¦       ¦       R6GameMode.deu
+¦       ¦       R6InGameMP.deu
+¦       ¦       R6Menu.deu
+¦       ¦       R6Mission.deu
+¦       ¦       R6MissionObjectives.deu
+¦       ¦       R6Training.deu
+¦       ¦       R6Weapons.deu
+¦       ¦       System.deu
+¦       ¦       VirtualKeyBoard.deu
+¦       ¦       XboxDynamic.deu
+¦       ¦       XBOXLive.deu
+¦       ¦       GearRoomMenu.ita
+¦       ¦       InGameMenus.ita
+¦       ¦       Manifest.ita
+¦       ¦       PregameMenus.ita
+¦       ¦       R63rdWeapons.ita
+¦       ¦       R6Credits.ita
+¦       ¦       R6Engine.ita
+¦       ¦       R6GameInfo.ita
+¦       ¦       R6GameMode.ita
+¦       ¦       R6InGameMP.ita
+¦       ¦       R6Menu.ita
+¦       ¦       R6Mission.ita
+¦       ¦       R6MissionObjectives.ita
+¦       ¦       R6Training.ita
+¦       ¦       R6Weapons.ita
+¦       ¦       System.ita
+¦       ¦       VirtualKeyBoard.ita
+¦       ¦       XboxDynamic.ita
+¦       ¦       XBOXLive.ita
+¦       ¦       GearRoomMenu.esp
+¦       ¦       InGameMenus.esp
+¦       ¦       Manifest.esp
+¦       ¦       PregameMenus.esp
+¦       ¦       R63rdWeapons.esp
+¦       ¦       R6Credits.esp
+¦       ¦       R6Engine.esp
+¦       ¦       R6GameInfo.esp
+¦       ¦       R6GameMode.esp
+¦       ¦       R6InGameMP.esp
+¦       ¦       R6Menu.esp
+¦       ¦       R6Mission.esp
+¦       ¦       R6MissionObjectives.esp
+¦       ¦       R6Training.esp
+¦       ¦       R6Weapons.esp
+¦       ¦       System.esp
+¦       ¦       VirtualKeyBoard.esp
+¦       ¦       XboxDynamic.esp
+¦       ¦       XBOXLive.esp
+¦       ¦       Linear.Ini
+¦       ¦       R6GAMESETTINGS.ini
+¦       ¦       RainbowSix3Xbox.ini
+¦       ¦       Sound.ini
+¦       ¦       User.ini
+¦       ¦       controllerconfig.ini
+¦       ¦       default.ini
+¦       ¦       ProfileDefaultsXBOX.ini
+¦       ¦       Core.u
+¦       ¦       Engine.u
+¦       ¦       Gameplay.u
+¦       ¦       IpDrv.u
+¦       ¦       R61stWeapons.u
+¦       ¦       R63rdWeapons.u
+¦       ¦       R6Abstract.u
+¦       ¦       R6Characters.u
+¦       ¦       R6Engine.u
+¦       ¦       R6Game.u
+¦       ¦       R6Gameplay.u
+¦       ¦       R6SFX.u
+¦       ¦       R6Weapons.u
+¦       ¦       R6WeaponGadgets.u
+¦       ¦       XBOXLive.u
+¦       ¦       
+¦       +---Maps
+¦       ¦       Agora.ini
+¦       ¦       Agora_MP.ini
+¦       ¦       Airport_MP.ini
+¦       ¦       Autoplay.ini
+¦       ¦       Bac_MP.ini
+¦       ¦       Bac_SP.ini
+¦       ¦       Base_SP.ini
+¦       ¦       Bas_MP.ini
+¦       ¦       Caf_MP.ini
+¦       ¦       Castle.ini
+¦       ¦       Castle_MP.ini
+¦       ¦       Fer_MP.ini
+¦       ¦       Garage_MP.ini
+¦       ¦       Hotel.ini
+¦       ¦       Hotel_MP.ini
+¦       ¦       Kes_MP.ini
+¦       ¦       NuclearR.ini
+¦       ¦       NuclearR_MP.ini
+¦       ¦       Obs_MP.ini
+¦       ¦       Peaks_MP.ini
+¦       ¦       Presidio_MP.ini
+¦       ¦       r6menu.ini
+¦       ¦       Roc_MP.ini
+¦       ¦       Roc_SP.ini
+¦       ¦       Ruins.ini
+¦       ¦       Ruins_MP.ini
+¦       ¦       Station.ini
+¦       ¦       Station_MP.ini
+¦       ¦       Str_MP.ini
+¦       ¦       Str_SP.ini
+¦       ¦       Training_basics.ini
+¦       ¦       Training_shooting.ini
+¦       ¦       Training_team.ini
+¦       ¦       _debug.ini
+¦       ¦       
+¦       +---Sounds
+¦       ¦       Ambiences_Agora.uax
+¦       ¦       Ambiences_Airport1.uax
+¦       ¦       Ambiences_BackAlley.uax
+¦       ¦       Ambiences_Base.uax
+¦       ¦       Ambiences_Cafe.uax
+¦       ¦       Ambiences_Castle.uax
+¦       ¦       Ambiences_FerryBoat.uax
+¦       ¦       Ambiences_Garage.uax
+¦       ¦       Ambiences_Hotel.uax
+¦       ¦       Ambiences_Kesba.uax
+¦       ¦       Ambiences_Menus.uax
+¦       ¦       Ambiences_Observatory.uax
+¦       ¦       Ambiences_Peaks.uax
+¦       ¦       Ambiences_Reactor.uax
+¦       ¦       Ambiences_RocketMP.uax
+¦       ¦       Ambiences_Ruins.uax
+¦       ¦       Ambiences_Station.uax
+¦       ¦       Ambiences_Streets.uax
+¦       ¦       Ambiences_ThePresidio.uax
+¦       ¦       Ambiences_Training.uax
+¦       ¦       Ambiences_Training_Basics.uax
+¦       ¦       Ambiences_Training_Shooting.uax
+¦       ¦       Assault_AK47.uax
+¦       ¦       Assault_AK47_Reloads.uax
+¦       ¦       Assault_AUG.uax
+¦       ¦       Assault_AUG_Reloads.uax
+¦       ¦       Assault_FMASG2.uax
+¦       ¦       Assault_FMASG2_Reloads.uax
+¦       ¦       Assault_G36K.uax
+¦       ¦       Assault_G36K_Reloads.uax
+¦       ¦       Assault_G3A3.uax
+¦       ¦       Assault_G3A3_Reloads.uax
+¦       ¦       Assault_Galil.uax
+¦       ¦       Assault_Galil_Reloads.uax
+¦       ¦       Assault_L85A1.uax
+¦       ¦       Assault_L85A1_Reloads.uax
+¦       ¦       Assault_M16A2.uax
+¦       ¦       Assault_M16A2_Reloads.uax
+¦       ¦       Assault_M4Carb.uax
+¦       ¦       Assault_M4Carb_Reloads.uax
+¦       ¦       Assault_TAR21.uax
+¦       ¦       Assault_TAR21_Reloads.uax
+¦       ¦       Bullet_Impacts.uax
+¦       ¦       Bullet_PassBys.uax
+¦       ¦       Bullet_Riccochets.uax
+¦       ¦       CommonAssaultRiffles.uax
+¦       ¦       CommonGadget_Explosion.uax
+¦       ¦       CommonLMGs.uax
+¦       ¦       CommonPistols.uax
+¦       ¦       CommonShotguns.uax
+¦       ¦       CommonSMG.uax
+¦       ¦       CommonSniper.uax
+¦       ¦       CommonWeapons.uax
+¦       ¦       Explosive_Barrels.uax
+¦       ¦       Foley_AirportRainbowMovement.uax
+¦       ¦       Foley_Bomb.uax
+¦       ¦       Foley_Claymore.uax
+¦       ¦       Foley_CommonGrenade.uax
+¦       ¦       Foley_FragGrenade.uax
+¦       ¦       Foley_GarageRainbowMovement.uax
+¦       ¦       Foley_HandExplosives.uax
+¦       ¦       Foley_MetalLadder.uax
+¦       ¦       Foley_NightVision.uax
+¦       ¦       Foley_NPC_Agora.uax
+¦       ¦       Foley_NPC_Airport.uax
+¦       ¦       Foley_NPC_BackAlley.uax
+¦       ¦       Foley_NPC_Base.uax
+¦       ¦       Foley_NPC_Castle.uax
+¦       ¦       Foley_NPC_FerryBoat.uax
+¦       ¦       Foley_NPC_Garage.uax
+¦       ¦       Foley_NPC_Hotel.uax
+¦       ¦       Foley_NPC_Observ.uax
+¦       ¦       Foley_NPC_Peaks.uax
+¦       ¦       Foley_NPC_Presidio.uax
+¦       ¦       Foley_NPC_Reactor.uax
+¦       ¦       Foley_NPC_Rocket.uax
+¦       ¦       Foley_NPC_Ruins.uax
+¦       ¦       Foley_NPC_Station.uax
+¦       ¦       Foley_NPC_Streets.uax
+¦       ¦       Foley_NPC_Training.uax
+¦       ¦       Foley_NPC_TrainingSP.uax
+¦       ¦       Foley_PeaksRainbowMovement.uax
+¦       ¦       Foley_PresidioRainbowMovement.uax
+¦       ¦       Foley_RainbowClothesLight.uax
+¦       ¦       Foley_RainbowGear.uax
+¦       ¦       Foley_RainbowMovementAgora.uax
+¦       ¦       Foley_RainbowMovementBackAlley.uax
+¦       ¦       Foley_RainbowMovementBase.uax
+¦       ¦       Foley_RainbowMovementCafe.uax
+¦       ¦       Foley_RainbowMovementCastle.uax
+¦       ¦       Foley_RainbowMovementFerryBoat.uax
+¦       ¦       Foley_RainbowMovementHotel.uax
+¦       ¦       Foley_RainbowMovementKesba.uax
+¦       ¦       Foley_RainbowMovementObserv.uax
+¦       ¦       Foley_RainbowMovementReactor.uax
+¦       ¦       Foley_RainbowMovementRocket.uax
+¦       ¦       Foley_RainbowMovementRuins.uax
+¦       ¦       Foley_RainbowMovementStation.uax
+¦       ¦       Foley_RainbowMovementStreets.uax
+¦       ¦       Foley_SmokeGrenade.uax
+¦       ¦       Foley_TrainingRainbowMovement.uax
+¦       ¦       Foley_TrainingSPRainbowMovement.uax
+¦       ¦       Foley_WoodLadder.uax
+¦       ¦       Gadgets_NightVision.uax
+¦       ¦       Gadget_BreachingCharge.uax
+¦       ¦       Gadget_Claymore.uax
+¦       ¦       Grenade_Flashbang.uax
+¦       ¦       Grenade_Frag.uax
+¦       ¦       Grenade_Gas.uax
+¦       ¦       Grenade_Smoke.uax
+¦       ¦       Interact_Doors.uax
+¦       ¦       Mach_M249.uax
+¦       ¦       Mach_M249_Reloads.uax
+¦       ¦       Mach_M60.uax
+¦       ¦       Mach_M60_Reloads.uax
+¦       ¦       Movers_Agora.uax
+¦       ¦       Movers_AirportDoors.uax
+¦       ¦       Movers_BackAlley.uax
+¦       ¦       Movers_Base.uax
+¦       ¦       Movers_Cafe.uax
+¦       ¦       Movers_Castle.uax
+¦       ¦       Movers_CommonDoors.uax
+¦       ¦       Movers_FerryBoat.uax
+¦       ¦       Movers_Garage.uax
+¦       ¦       Movers_Hotel.uax
+¦       ¦       Movers_Observ.uax
+¦       ¦       Movers_Peaks.uax
+¦       ¦       Movers_Presidio.uax
+¦       ¦       Movers_Reactor.uax
+¦       ¦       Movers_Rocket.uax
+¦       ¦       Movers_Station.uax
+¦       ¦       Movers_Streets.uax
+¦       ¦       Movers_TrainingSP.uax
+¦       ¦       Mult_Mac11.uax
+¦       ¦       Mult_Mac11_Reloads.uax
+¦       ¦       Mult_Mac11_Silenced.uax
+¦       ¦       Mult_SR2MP.uax
+¦       ¦       Mult_SR2MP_Reloads.uax
+¦       ¦       Music.uax
+¦       ¦       Objects_LargeWindows.uax
+¦       ¦       Objects_MediumWindows.uax
+¦       ¦       Objects_SmallWindows.uax
+¦       ¦       Pistol_92FS_Reloads.uax
+¦       ¦       Pistol_92FS_Silenced.uax
+¦       ¦       Pistol_Des50.uax
+¦       ¦       Pistol_Des50_Reloads.uax
+¦       ¦       Pistol_MK23_Reloads.uax
+¦       ¦       Pistol_Mk23_Silenced.uax
+¦       ¦       Pistol_USP.uax
+¦       ¦       Pistol_USP_Reloads.uax
+¦       ¦       SFX_Airport1.uax
+¦       ¦       SFX_BlackHawk.uax
+¦       ¦       SFX_BugPhone.uax
+¦       ¦       SFX_Garage.uax
+¦       ¦       SFX_Kamov.uax
+¦       ¦       SFX_Keyboard.uax
+¦       ¦       SFX_MapAgora.uax
+¦       ¦       SFX_MapBackAlley.uax
+¦       ¦       SFX_MapBase.uax
+¦       ¦       SFX_MapCafe.uax
+¦       ¦       SFX_MapCastle.uax
+¦       ¦       SFX_MapFerryBoat.uax
+¦       ¦       SFX_MapHotel.uax
+¦       ¦       SFX_MapKesba.uax
+¦       ¦       SFX_MapObservatory.uax
+¦       ¦       SFX_MapReactor.uax
+¦       ¦       SFX_MapRocket.uax
+¦       ¦       SFX_MapRuins.uax
+¦       ¦       SFX_MapStation.uax
+¦       ¦       SFX_MapStreets.uax
+¦       ¦       SFX_Menus.uax
+¦       ¦       SFX_MP_Common.uax
+¦       ¦       SFX_Peaks.uax
+¦       ¦       SFX_PlantExplosive.uax
+¦       ¦       SFX_ThePresidio.uax
+¦       ¦       SFX_TrainingMP.uax
+¦       ¦       SFX_TrainingSP.uax
+¦       ¦       SFX_Training_Basics.uax
+¦       ¦       SFX_Training_Shoot.uax
+¦       ¦       Shotgun_M1.uax
+¦       ¦       Shotgun_M1_Reloads.uax
+¦       ¦       Shotgun_SPAS12_Reloads.uax
+¦       ¦       Shotgun_USAS12.uax
+¦       ¦       Shotgun_USAS12_Reloads.uax
+¦       ¦       Sniper_AWCovert.uax
+¦       ¦       Sniper_AWCovert_Reloads.uax
+¦       ¦       Sniper_M82A1.uax
+¦       ¦       Sniper_M82A1_Reloads.uax
+¦       ¦       Sniper_PSG1.uax
+¦       ¦       Sniper_PSG1_Reloads.uax
+¦       ¦       Sub_MP5A4.uax
+¦       ¦       Sub_MP5A4_Reloads.uax
+¦       ¦       Sub_MP5_SD5.uax
+¦       ¦       Sub_MP5_SD5_Reloads.uax
+¦       ¦       Sub_P90.uax
+¦       ¦       Sub_P90_Reloads.uax
+¦       ¦       Sub_TMP_Reloads.uax
+¦       ¦       Sub_TMP_Silenced.uax
+¦       ¦       Sub_UMP45.uax
+¦       ¦       Sub_UMP45_Reloads.uax
+¦       ¦       Voices_Clark_Common.uax
+¦       ¦       Voices_Control_Multiplayer.uax
+¦       ¦       X_Comm.uax
+¦       ¦       X_DSP.uax
+¦       ¦       X_Gadget_GrenadeLauncher.uax
+¦       ¦       X_Gadget_Molotov.uax
+¦       ¦       X_Gadget_Phosphorous.uax
+¦       ¦       X_SFX_SoftBodies.uax
+¦       ¦       X_Terro_RPG.uax
+¦       ¦       X_Voices_Castle_Tour.uax
+¦       ¦       X_Voices_Clark_Briefs.uax
+¦       ¦       X_Voices_Clark_DebriefM01.uax
+¦       ¦       X_Voices_Clark_DebriefM02.uax
+¦       ¦       X_Voices_Clark_DebriefM03.uax
+¦       ¦       X_Voices_Clark_DebriefM04.uax
+¦       ¦       X_Voices_Clark_DebriefM05.uax
+¦       ¦       X_Voices_Clark_DebriefM06.uax
+¦       ¦       X_Voices_Clark_DebriefM07.uax
+¦       ¦       X_Voices_Clark_DebriefM08.uax
+¦       ¦       X_Voices_Clark_DebriefM09.uax
+¦       ¦       X_Voices_Clark_DebriefM10.uax
+¦       ¦       X_Voices_Clark_Generic.uax
+¦       ¦       X_Voices_Clark_M00.uax
+¦       ¦       X_Voices_Hostage1_M01.uax
+¦       ¦       X_Voices_Hostage1_M02.uax
+¦       ¦       X_Voices_Hostage1_M04.uax
+¦       ¦       X_Voices_Hostage1_M06.uax
+¦       ¦       X_Voices_Hostage1_M10.uax
+¦       ¦       X_Voices_Hostage2_M01.uax
+¦       ¦       X_Voices_Hostage2_M02.uax
+¦       ¦       X_Voices_Hostage2_M04.uax
+¦       ¦       X_Voices_Hostage2_M06.uax
+¦       ¦       X_Voices_Loiselle.uax
+¦       ¦       X_Voices_Price.uax
+¦       ¦       X_Voices_Script_M01_.uax
+¦       ¦       X_Voices_Script_M02_.uax
+¦       ¦       X_Voices_Script_M03_.uax
+¦       ¦       X_Voices_Script_M04_.uax
+¦       ¦       X_Voices_Script_M05_.uax
+¦       ¦       X_Voices_Script_M06_.uax
+¦       ¦       X_Voices_Script_M07_.uax
+¦       ¦       X_Voices_Script_M08_.uax
+¦       ¦       X_Voices_Script_M09_.uax
+¦       ¦       X_Voices_Script_M10_.uax
+¦       ¦       X_Voices_Terro_EnglishSpeaking1.uax
+¦       ¦       X_Voices_Terro_EnglishSpeaking2.uax
+¦       ¦       X_Voices_Terro_EnglishSpeaking3.uax
+¦       ¦       X_Voices_Terro_EnglishSpeaking4.uax
+¦       ¦       X_Voices_Terro_ItalianSpeaking1.uax
+¦       ¦       X_Voices_Terro_ItalianSpeaking2.uax
+¦       ¦       X_Voices_Terro_ItalianSpeaking3.uax
+¦       ¦       X_Voices_Terro_ItalianSpeaking4.uax
+¦       ¦       X_Voices_Terro_RussianSpeaking1.uax
+¦       ¦       X_Voices_Terro_RussianSpeaking2.uax
+¦       ¦       X_Voices_Terro_RussianSpeaking3.uax
+¦       ¦       X_Voices_Terro_RussianSpeaking4.uax
+¦       ¦       X_Voices_Training_Basics.uax
+¦       ¦       X_Voices_Training_Shooting.uax
+¦       ¦       X_Voices_Weber.uax
+¦       ¦       MacArthur.SP2
+¦       ¦       
+¦       +---VoiceRec
+¦       ¦       XVoiceRecognitionBank_esp.xsr
+¦       ¦       XVoiceRecognitionBank_fra.xsr
+¦       ¦       XVoiceRecognitionBank_int.xsr
+¦       ¦       
+¦       +---KarmaData
+¦       ¦       ragdoll.ka
+¦       ¦       
+¦       +---Magma
+¦           +---Data
+¦               +---Textures
+¦                   +---Logo
+¦                       ¦   BaseLogo.dds
+¦                       ¦   
+¦                       +---Basics
+¦                       ¦       1.raw
+¦                       ¦       10.raw
+¦                       ¦       11.raw
+¦                       ¦       12.raw
+¦                       ¦       2.raw
+¦                       ¦       3.raw
+¦                       ¦       4.raw
+¦                       ¦       5.raw
+¦                       ¦       6.raw
+¦                       ¦       7.raw
+¦                       ¦       8.raw
+¦                       ¦       9.raw
+¦                       ¦       
+¦                       +---Patterns
+¦                       ¦       1.raw
+¦                       ¦       10.raw
+¦                       ¦       11.raw
+¦                       ¦       12.raw
+¦                       ¦       13.raw
+¦                       ¦       14.raw
+¦                       ¦       15.raw
+¦                       ¦       16.raw
+¦                       ¦       17.raw
+¦                       ¦       18.raw
+¦                       ¦       19.raw
+¦                       ¦       2.raw
+¦                       ¦       20.raw
+¦                       ¦       21.raw
+¦                       ¦       22.raw
+¦                       ¦       3.raw
+¦                       ¦       4.raw
+¦                       ¦       5.raw
+¦                       ¦       6.raw
+¦                       ¦       7.raw
+¦                       ¦       8.raw
+¦                       ¦       9.raw
+¦                       ¦       
+¦                       +---Symbols
+¦                               1.raw
+¦                               10.raw
+¦                               11.raw
+¦                               12.raw
+¦                               13.raw
+¦                               14.raw
+¦                               15.raw
+¦                               16.raw
+¦                               17.raw
+¦                               18.raw
+¦                               19.raw
+¦                               2.raw
+¦                               20.raw
+¦                               21.raw
+¦                               22.raw
+¦                               23.raw
+¦                               24.raw
+¦                               25.raw
+¦                               26.raw
+¦                               27.raw
+¦                               28.raw
+¦                               29.raw
+¦                               3.raw
+¦                               30.raw
+¦                               31.raw
+¦                               32.raw
+¦                               33.raw
+¦                               34.raw
+¦                               35.raw
+¦                               36.raw
+¦                               37.raw
+¦                               38.raw
+¦                               39.raw
+¦                               4.raw
+¦                               40.raw
+¦                               41.raw
+¦                               42.raw
+¦                               43.raw
+¦                               44.raw
+¦                               45.raw
+¦                               46.raw
+¦                               47.raw
+¦                               48.raw
+¦                               49.raw
+¦                               5.raw
+¦                               50.raw
+¦                               51.raw
+¦                               52.raw
+¦                               53.raw
+¦                               54.raw
+¦                               55.raw
+¦                               56.raw
+¦                               57.raw
+¦                               58.raw
+¦                               59.raw
+¦                               6.raw
+¦                               60.raw
+¦                               61.raw
+¦                               7.raw
+¦                               8.raw
+¦                               9.raw
+¦                               
++---Textures
+¦       2P_Streets_T.utx
+¦       Agora_T.utx
+¦       Agora_TSM.utx
+¦       Airport_shader.utx
+¦       Airport_T.utx
+¦       Airport_TSM.utx
+¦       Alpines_T.utx
+¦       Alpine_TSM.utx
+¦       Bac_MP_T.utx
+¦       Bac_MP_TSM.utx
+¦       Bas_T.utx
+¦       Bas_TSM.utx
+¦       C4_Bomb_TsM.utx
+¦       Caf_MP_T.utx
+¦       Caf_MP_TSM.utx
+¦       Castle_T.utx
+¦       Castle_TSM.utx
+¦       CityStreet_shader.utx
+¦       Color.utx
+¦       Common_TSM.utx
+¦       CubeMaps.utx
+¦       DetailTexture.utx
+¦       Fer_MP_T.utx
+¦       Fer_MP_TsM.utx
+¦       Game_Mod_Object_TSM.utx
+¦       Garage_shader.utx
+¦       Garage_T.utx
+¦       Garage_TSM.utx
+¦       Hotel_T.utx
+¦       Hotel_TSM.utx
+¦       Inventory_t.utx
+¦       Kam_TSM.utx
+¦       Kes_MP_T.utx
+¦       Kes_MP_TSM.utx
+¦       Mountain_high_shader.utx
+¦       NuclearR_T.utx
+¦       NuclearR_TSM.utx
+¦       Obs_MP_T.utx
+¦       Obs_MP_TSM.utx
+¦       Office_Complex_T.utx
+¦       Office_Complex_TSM.utx
+¦       Oil_Refinery_shaders.utx
+¦       Peaks_T.utx
+¦       Peaks_TSM.utx
+¦       R61stWeapons_T.utx
+¦       R63rdWeapons_t.utx
+¦       R6AlpineStaticMeshes.utx
+¦       R6BlackHawk_T.utx
+¦       R6BlackSnow.utx
+¦       R6Characters_T.utx
+¦       R6Common_T.utx
+¦       R6Engine_T.utx
+¦       R6FactoryEquipment.utx
+¦       R6Font.utx
+¦       R6FontAsian.utx
+¦       R6Grenades.utx
+¦       R6HUD.utx
+¦       R6JapCtrl.utx
+¦       R6MenuBG.utx
+¦       R6MenuOperative.utx
+¦       R6Planning.utx
+¦       R6SFX_T.utx
+¦       R6TexturesReticule.utx
+¦       R6THeadAttachment_TSM.utx
+¦       R6Weapons_T.utx
+¦       R6_Common.utx
+¦       R6_Mission_SFX_TSM.utx
+¦       R6_swiss_alpines.utx
+¦       R6_Textures_ActionObject.utx
+¦       Roc_T.utx
+¦       Roc_TSM.utx
+¦       RS3Menus.utx
+¦       Ruins_T.utx
+¦       Ruins_TSM.utx
+¦       Shipyard_Shader.utx
+¦       Shipyard_T.utx
+¦       Shipyard_TSM.utx
+¦       Station_T.utx
+¦       Station_TSM.utx
+¦       Streets_TSM.utx
+¦       Str_MP_T.utx
+¦       Str_MP_TSM.utx
+¦       SwissAlpine_shader.utx
+¦       Team_photos_T.utx
+¦       Test_ladder.utx
+¦       The_presidio_t.utx
+¦       The_presidio_TSM.utx
+¦       TrainingBasics_shader.utx
+¦       TrainingBasics_T.utx
+¦       TrainingBasics_TSM.utx
+¦       TrainingSP_SM_Custom.utx
+¦       TrainingSP_T.utx
+¦       TrainingSP_TSM.utx
+¦       Training_T.utx
+¦       training_TSM.utx
+¦       Training_TSM_Custom.utx
+¦       Warehouse_T.utx
+¦       
++---Videos
+    ¦   r63_P.bik
+    ¦   REDSTORM_LOGO.bik
+    ¦   RS_Intro.bik
+    ¦   RS_Outro.bik
+    ¦   UBI_LOGO.bik
+    ¦   
+    +---P_Main
+    ¦       BG_MainMenu.bik
+    ¦       
+    +---P_Menus
+    ¦       BG_briefing.bik
+    ¦       BG_features.bik
+    ¦       BG_multiplayer.bik
+    ¦       BG_options.bik
+    ¦       BG_profiles.bik
+    ¦       BG_statistics.bik
+    ¦       GHOSTRECON.bik
+    ¦       video_back_menu3.bik
+    ¦       
+    +---P_SlideShow
+            mission_01_01.bik
+            mission_01_02.bik
+            mission_01_03.bik
+            mission_01_04.bik
+            mission_01_05.bik
+            mission_02_01.bik
+            mission_02_02.bik
+            mission_02_03.bik
+            mission_02_04.bik
+            mission_02_05.bik
+            mission_02_06.bik
+            mission_02_07.bik
+            mission_03_01.bik
+            mission_03_02.bik
+            mission_03_03.bik
+            mission_03_04.bik
+            mission_03_05.bik
+            mission_03_06.bik
+            mission_04_01.bik
+            mission_04_02.bik
+            mission_04_03.bik
+            mission_04_04.bik
+            mission_04_05.bik
+            mission_04_06.bik
+            mission_05_01.bik
+            mission_05_02.bik
+            mission_05_03.bik
+            mission_05_04.bik
+            mission_05_05.bik
+            mission_05_06.bik
+            mission_05_07.bik
+            mission_06_01.bik
+            mission_06_02.bik
+            mission_06_03.bik
+            mission_06_04.bik
+            mission_06_05.bik
+            mission_06_06.bik
+            mission_06_07.bik
+            mission_07_01.bik
+            mission_07_02.bik
+            mission_07_03.bik
+            mission_07_04.bik
+            mission_07_05.bik
+            mission_08_01.bik
+            mission_08_02.bik
+            mission_08_03.bik
+            mission_08_04.bik
+            mission_08_05.bik
+            mission_08_06.bik
+            mission_09_01.bik
+            mission_09_02.bik
+            mission_09_03.bik
+            mission_09_04.bik
+            mission_09_05.bik
+            mission_09_06.bik
+            mission_10_01.bik
+            mission_10_02.bik
+            mission_10_03.bik
+            mission_10_04.bik
+            mission_10_05.bik
+            mission_10_06.bik
+            mission_10_07.bik
+            mission_10_08.bik

@@ -1,0 +1,2414 @@
+Klasse	Status	Xbox-Pkg	Xbox-Super	Xbox-Abstract	PC-Pkg	PC-Super	PC-Abstract
+AA	ok	Engine		False	Engine		False
+ACTION_ChangeLevel	pc_only				Gameplay		False
+ACTION_ChangeScript	pc_only				Gameplay		False
+ACTION_ChangeWeapon	pc_only				Gameplay		False
+ACTION_ConsoleCommand	pc_only				Gameplay		False
+ACTION_Crouch	pc_only				Gameplay		False
+ACTION_DamageInstigator	pc_only				Gameplay		False
+ACTION_DestroyActor	pc_only				Gameplay		False
+ACTION_DestroyPawn	pc_only				Gameplay		False
+ACTION_DisplayMessage	pc_only				Gameplay		False
+ACTION_EndSection	pc_only				Gameplay		False
+ACTION_FadeView	pc_only				Gameplay		False
+ACTION_FinishRotation	pc_only				Gameplay		False
+ACTION_ForceMoveToPoint	pc_only				Gameplay		False
+ACTION_Freeze	pc_only				Gameplay		False
+ACTION_FreezeOnAnimEnd	pc_only				Gameplay		False
+ACTION_GotoAction	pc_only				Gameplay		False
+ACTION_IfCondition	pc_only				Gameplay		False
+ACTION_IfRandomPct	pc_only				Gameplay		False
+ACTION_KeepCurrentRotation	pc_only				Gameplay		False
+ACTION_Killinstigator	pc_only				Gameplay		False
+ACTION_LeaveSequence	pc_only				Gameplay		False
+ACTION_MoveToPlayer	pc_only				Gameplay		False
+ACTION_MoveToPoint	pc_only				Gameplay		False
+ACTION_PlayAmbientSound	pc_only				Gameplay		False
+ACTION_PlayLocalSound	pc_only				Gameplay		False
+ACTION_PlayMusic	pc_only				Gameplay		False
+ACTION_PlaySound	pc_only				Gameplay		False
+ACTION_Run	pc_only				Gameplay		False
+ACTION_SetAlertness	pc_only				Gameplay		False
+ACTION_SetHidden	pc_only				Gameplay		False
+ACTION_SetPhysics	pc_only				Gameplay		False
+ACTION_SetViewTarget	pc_only				Gameplay		False
+ACTION_ShootTarget	pc_only				Gameplay		False
+ACTION_SpawnActor	pc_only				Gameplay		False
+ACTION_StopAnimation	pc_only				Gameplay		False
+ACTION_StopShooting	pc_only				Gameplay		False
+ACTION_TeleportToPoint	pc_only				Gameplay		False
+ACTION_TriggerEvent	pc_only				Gameplay		False
+ACTION_TurnTowardPlayer	pc_only				Gameplay		False
+ACTION_WaitForAnimEnd	pc_only				Gameplay		False
+ACTION_WaitForEvent	pc_only				Gameplay		False
+ACTION_WaitForPlayer	pc_only				Gameplay		False
+ACTION_WaitForTimer	pc_only				Gameplay		False
+ACTION_Walk	pc_only				Gameplay		False
+AIController	ok	Engine		False	Engine		False
+AIMarker	ok	Engine		False	Engine		False
+AIScript	ok	Engine		False	Engine		False
+AccessControl	ok	Engine		False	Engine		False
+ActionMoveActor	pc_only				Engine		False
+ActionMoveCamera	pc_only				Engine		False
+ActionPause	pc_only				Engine		False
+ActionProgress	ok	R6Engine		False	R6Engine		False
+Action_PLAYANIM	pc_only				Gameplay		False
+Actor	ok	Engine	Object	False	Engine	Object	False
+ActorManager	pc_only				Engine		False
+Admin	xbox_only	Engine		False			
+AlternatePath	pc_only				Gameplay	NavigationPoint	False
+AlwaysOn	xbox_only	Engine		False			
+AmbientSound	ok	Engine		False	Engine		False
+Ambushpoint	pc_only				Gameplay	NavigationPoint	False
+AnimBrowserMesh	pc_only				UnrealEd	Actor	False
+AnimEditProps	pc_only				UnrealEd	Object	False
+AnimNotify	ok	Engine	Object	False	Engine	Object	False
+AnimNotifyProps	pc_only				Editor	Object	False
+AnimNotify_DestroyEffect	ok	Engine		False	Engine		False
+AnimNotify_Effect	ok	Engine		False	Engine		False
+AnimNotify_FireWeapon	pc_only				Gameplay	AnimNotify_Scripted	False
+AnimNotify_MatSubAction	pc_only				Engine		False
+AnimNotify_Script	ok	Engine		False	Engine		False
+AnimNotify_Scripted	ok	Engine		False	Engine		False
+AnimNotify_Sound	ok	Engine		False	Engine		False
+AnimNotify_Trigger	ok	Engine		False	Engine		False
+AntiPortalActor	ok	Engine		False	Engine		False
+ApproachLadder	ok	R6Engine		False	R6Engine		False
+ArmingCharge	pc_only				R6Weapons		False
+AssaultAK47	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultAK74	pc_only				R63rdWeapons	R6AssaultRifle	False
+AssaultAUG	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultFAL	pc_only				R63rdWeapons	R6AssaultRifle	False
+AssaultFAMASG2	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultFNC	pc_only				R63rdWeapons	R6AssaultRifle	False
+AssaultG36K	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultG3A3	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultGalilARM	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultL85A1	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultM14	pc_only				R63rdWeapons	R6AssaultRifle	False
+AssaultM16A2	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultM4	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultM82	pc_only				R63rdWeapons	R6AssaultRifle	False
+AssaultTAR21	ok	R63rdWeapons	R6AssaultRifle	False	R63rdWeapons	R6AssaultRifle	False
+AssaultType97	pc_only				R63rdWeapons	R6AssaultRifle	False
+AssociatedTouch	ok	Engine		False	Engine		False
+Attack	ok	R6Gameplay		False	R6Engine		False
+AttackActionSpot	xbox_only	R6Engine		False			
+AttackHostage	ok	R6Engine		False	R6Engine		False
+AutoDoor	xbox_only	Engine		False			
+AutoLadder	xbox_only	Engine		False			
+BB	ok	Engine		False	Engine		False
+BaseSpectating	ok	R6Engine	BaseSpectating	False	R6Engine	BaseSpectating	False
+BeamEmitter	ok	Engine		False	Engine		False
+BeginClimbingLadder	ok	R6Engine		False	R6Engine		False
+BeginHere	xbox_only	R6Engine		False			
+BetweenRound	xbox_only	R6Game		False			
+Bitmap	ok	Engine	Object	False	Engine	Object	False
+BitmapMaterial	ok	Engine		False	Engine		False
+BlockAll	pc_only				Gameplay	Keypoint	False
+BlockMonsters	pc_only				Gameplay	Keypoint	False
+BlockPlayer	pc_only				Gameplay	Keypoint	False
+BlockedPath	pc_only				Gameplay	NavigationPoint	False
+BlockingVolume	ok	Engine		False	Engine		False
+BringWeaponUp	ok	R6Weapons		False	R6Weapons		False
+BroadcastHandler	ok	Engine		False	Engine		False
+Broken	ok	R6Gameplay		False	Gameplay		False
+Brush	ok	Engine		False	Engine		False
+BrushBuilder	pc_only				Editor	Object	False
+BuckShotgunM1	pc_only				R63rdWeapons		False
+BuckShotgunSPAS12	pc_only				R63rdWeapons		False
+BuckShotgunUSAS12	pc_only				R63rdWeapons		False
+BumpBackUp	ok	R6Engine		False	R6Engine		False
+BumpButton	ok	Engine		False	Engine		False
+BumpOpenTimed	ok	Engine		False	Engine		False
+CCAA	ok	Engine		False	Engine		False
+CMCivStayHere	pc_only				R6Engine		False
+CMCivStayKneel	pc_only				R6Engine		False
+CMagAssaultAK47	pc_only				R63rdWeapons		False
+CMagAssaultAK74	pc_only				R63rdWeapons		False
+CMagAssaultAUG	pc_only				R63rdWeapons		False
+CMagAssaultFAL	pc_only				R63rdWeapons		False
+CMagAssaultFAMASG2	pc_only				R63rdWeapons		False
+CMagAssaultFNC	pc_only				R63rdWeapons		False
+CMagAssaultG36K	pc_only				R63rdWeapons		False
+CMagAssaultG3A3	pc_only				R63rdWeapons		False
+CMagAssaultGalilARM	pc_only				R63rdWeapons		False
+CMagAssaultL85A1	pc_only				R63rdWeapons		False
+CMagAssaultM14	pc_only				R63rdWeapons		False
+CMagAssaultM16A2	pc_only				R63rdWeapons		False
+CMagAssaultM4	pc_only				R63rdWeapons		False
+CMagAssaultM82	pc_only				R63rdWeapons		False
+CMagAssaultTAR21	pc_only				R63rdWeapons		False
+CMagAssaultType97	pc_only				R63rdWeapons		False
+CMagPistol92FS	pc_only				R63rdWeapons		False
+CMagPistolAPArmy	pc_only				R63rdWeapons		False
+CMagPistolCZ61	pc_only				R63rdWeapons		False
+CMagPistolDesertEagle357	pc_only				R63rdWeapons		False
+CMagPistolDesertEagle50	pc_only				R63rdWeapons		False
+CMagPistolMac119	pc_only				R63rdWeapons		False
+CMagPistolMicroUzi	pc_only				R63rdWeapons		False
+CMagPistolMk23	pc_only				R63rdWeapons		False
+CMagPistolP228	pc_only				R63rdWeapons		False
+CMagPistolSR2	pc_only				R63rdWeapons		False
+CMagPistolUSP	pc_only				R63rdWeapons		False
+CMagSubCZ61	pc_only				R63rdWeapons		False
+CMagSubM12S	pc_only				R63rdWeapons		False
+CMagSubMP510A2	pc_only				R63rdWeapons		False
+CMagSubMP5A4	pc_only				R63rdWeapons		False
+CMagSubMP5KPDW	pc_only				R63rdWeapons		False
+CMagSubMP5SD5	pc_only				R63rdWeapons		False
+CMagSubMTAR21	pc_only				R63rdWeapons		False
+CMagSubMac119	pc_only				R63rdWeapons		False
+CMagSubMicroUzi	pc_only				R63rdWeapons		False
+CMagSubSR2	pc_only				R63rdWeapons		False
+CMagSubTMP	pc_only				R63rdWeapons		False
+CMagSubUMP	pc_only				R63rdWeapons		False
+CMagSubUzi	pc_only				R63rdWeapons		False
+Camera	ok	Engine		False	Engine		False
+CameraEffect	pc_only				Engine	Object	False
+CameraOverlay	pc_only				Engine		False
+CameraPlayer	ok	R6Engine		False	R6Engine		False
+Canvas	ok	Engine	Object	False	Engine	Object	False
+ChargeArmed	ok	R6Weapons		False	R6Weapons		False
+ChargeReady	ok	R6Weapons		False	R6Weapons		False
+CheatManager	ok	Engine	Object	False	Engine	Object	False
+CivGuardPoint	ok	R6Engine		False	R6Engine		False
+CivMovingTo	pc_only				R6Engine		False
+CivPatrolArea	pc_only				R6Engine		False
+CivPatrolPath	pc_only				R6Engine		False
+CivRunForCover	pc_only				R6Engine		False
+CivRunTowardRainbow	pc_only				R6Engine		False
+CivScareToDeath	pc_only				R6Engine		False
+CivStayHere	pc_only				R6Engine		False
+CivSurrender	pc_only				R6Engine		False
+Civilian	ok	R6Engine		False	R6Engine		False
+ClientBeaconReceiver	pc_only				IpDrv		False
+ClientScriptedTexture	pc_only				Gameplay	Info	False
+ClipMarker	ok	Engine		False	Engine		False
+CloseBipod	pc_only				R6Weapons		False
+CloseTimedMover	xbox_only	Engine		False			
+ColorModifier	ok	Engine		False	Engine		False
+Combiner	ok	Engine		False	Engine		False
+Commandlet	ok	Core		False	Core		False
+ConeBuilder	pc_only				Editor		False
+Configuration	ok	R6Engine		False	R6Engine		False
+Connecting	xbox_only	R6Game		False			
+Console	ok	Engine		False	Engine		False
+ConstantColor	ok	Engine		False	Engine		False
+ConstantLoop	pc_only				Engine		False
+ConstantMaterial	ok	Engine		False	Engine		False
+ControlDesired	ok	Engine		False	Engine		False
+ControlMotor	ok	Engine		False	Engine		False
+Controller	ok	Engine		False	Engine		False
+Counter	xbox_only	Gameplay	Triggers	False			
+CriticalEventLowPlus	pc_only				Gameplay		False
+CriticalEventPlus	pc_only				Gameplay		False
+CriticalStringPlus	pc_only				Gameplay		False
+Crouching	ok	R6Engine		False	R6Engine		False
+CubeBuilder	pc_only				Editor		False
+Cubemap	ok	Engine		False	Engine		False
+CurvedStairBuilder	pc_only				Editor		False
+CylinderBuilder	pc_only				Editor		False
+DDAA	ok	Engine		False	Engine		False
+DbgHostage	ok	R6Engine		False	R6Engine		False
+Dead	super_differs	R6Engine	Dead	False	R6Engine		False
+DeadWithOutFade	xbox_only	R6Engine		False			
+Decal	ok	Engine		False	Engine		False
+DecisionTrigger	pc_only				Gameplay	Triggers	False
+DecoVolumeObject	pc_only				Engine		False
+DecorationList	pc_only				Engine		False
+Default	ok	Engine		False	Engine		False
+DefaultPhysicsVolume	ok	Engine		False	Engine		False
+DefensePoint	pc_only				Gameplay		False
+DelayedWarp	ok	Engine		False	Engine		False
+DemoRecSpectator	pc_only				Engine		False
+DeployBipod	pc_only				R6Weapons		False
+DetonateBreachingCharge	ok	R6Engine		False	R6Engine		False
+DiffuseAttenuationMaterial	ok	Engine		False	Engine		False
+DiscardWeapon	ok	R6Weapons		False	R6Weapons		False
+DiscardWeaponAfterFire	ok	R61stWeapons		False	R61stWeapons		False
+Dispatch	pc_only				Gameplay		False
+Dispatcher	ok	R6Engine		False	R6Engine		False
+Door	ok	Engine		False	Engine		False
+DriverDied	xbox_only	R6Gameplay		False			
+Dying	ok	Engine		False	Engine		False
+EEDDAA	ok	Engine		False	Engine		False
+EFFECT_Alley	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Arena	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Auditorium	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Bathroom	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_CarpetedHallway	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Cave	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_City	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_ConcertHall	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Dizzy	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Drugged	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Forest	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Hallway	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Hangar	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Livingroom	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Mountains	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_None	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_PaddedCell	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Parkinglot	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Psychotic	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Quarry	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Room	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Sewerpipe	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_StoneCorridor	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Stoneroom	pc_only				Gameplay	I3DL2Listener	False
+EFFECT_Underwater	pc_only				Gameplay	I3DL2Listener	False
+EditorEngine	pc_only				Editor	Engine	False
+Effects	ok	Engine		False	Engine		False
+Emitter	ok	Engine		False	Engine		False
+EndClimbingLadder	ok	R6Engine		False	R6Engine		False
+EndOfMatch	xbox_only	R6Game		False			
+EndOfRound	xbox_only	R6Game		False			
+EngageBySound	ok	R6Engine		False	R6Engine		False
+EngageByThreat	ok	R6Engine		False	R6Engine		False
+Engine	ok	Engine	Subsystem	False	Engine	Subsystem	False
+EscortedByEnemy	pc_only				R6Engine		False
+Extracted	ok	R6Engine		False	R6Engine		False
+FadeColor	ok	Engine		False	Engine		False
+FadeViewTrigger	pc_only				Gameplay	Triggers	False
+FinalBlend	ok	Engine		False	Engine		False
+FindHostage	pc_only				R6Engine		False
+FindPathToTarget	ok	R6Engine		False	R6Engine		False
+FireTexture	pc_only				Fire		False
+FiringWeapon	ok	R61stWeapons		False	R61stWeapons		False
+FluidSurfaceInfo	pc_only				Engine		False
+FluidSurfaceOscillator	pc_only				Engine		False
+FluidTexture	pc_only				Fire		False
+Flying	xbox_only	Engine		False			
+Foetus	ok	R6Engine		False	R6Engine		False
+FollowLeader	ok	R6Engine		False	R6Engine		False
+FollowPath	pc_only				R6Game		False
+FollowPawn	ok	R6Engine		False	R6Engine		False
+FollowPlan	pc_only				R6Game		False
+FollowingPaceTransition	ok	R6Engine		False	R6Engine		False
+FollowingPawn	ok	R6Engine		False	R6Engine		False
+FractalTexture	pc_only				Fire	Texture	False
+FractalTextureFactory	pc_only				Editor		False
+Fragment	xbox_only	Engine		False			
+Freed	ok	R6Engine		False	R6Engine		False
+GPUSkinningMaterial	xbox_only	Engine		False			
+Game	pc_only				R6Game		False
+GameEnded	ok	R6Engine	GameEnded	False	R6Engine	GameEnded	False
+GameEngine	ok	Engine		False	Engine		False
+GameInfo	ok	Engine		False	Engine		False
+GameMessage	ok	Engine		False	Engine		False
+GameReplicationInfo	ok	Engine		False	Engine		False
+GetNextCharge	ok	R6Weapons		False	R6Weapons		False
+GoCivScareToDeath	pc_only				R6Engine		False
+GoGuarded_Foetus	ok	R6Engine		False	R6Engine		False
+GoGuarded_frozen	ok	R6Engine		False	R6Engine		False
+GoHstFreedButSeeEnemy	ok	R6Engine		False	R6Engine		False
+GoHstRunForCover	pc_only				R6Engine		False
+GoHstRunTowardRainbow	pc_only				R6Engine		False
+GotoExtraction	ok	R6Engine		False	R6Engine		False
+GuardPoint	ok	R6Engine		False	R6Engine		False
+Guarded	ok	R6Engine		False	R6Engine		False
+Guarded_foetus	ok	R6Engine		False	R6Engine		False
+Guarded_frozen	ok	R6Engine		False	R6Engine		False
+HUD	ok	Engine		False	Engine		False
+HandsDown	ok	R61stWeapons		False	R61stWeapons		False
+HelloWorldCommandlet	ok	Core		False	Core		False
+HoldPosition	ok	R6Engine		False	R6Engine		False
+HuntRainbow	ok	R6Engine		False	R6Engine		False
+I3DL2Listener	pc_only				Engine	Object	False
+IceTexture	pc_only				Fire		False
+InBetweenRoundMenu	ok	R6Game		False	R6Game		False
+InGame	xbox_only	R6Game		False			
+InMPWaitForPlayersMenu	ok	R6Game		False	R6Game		False
+Info	ok	Engine		False	Engine		False
+Interaction	ok	Engine		False	Engine		False
+InteractionMaster	ok	Engine		False	Engine		False
+Interactions	ok	Engine	Object	False	Engine	Object	False
+InternetInfo	ok	Engine		False	Engine		False
+InternetLink	ok	IpDrv	InternetInfo	False	IpDrv	InternetInfo	False
+InterpolationPoint	pc_only				Engine		False
+IsTriggered	pc_only				Gameplay		False
+JumpDest	pc_only				Engine		False
+JumpPad	pc_only				Engine		False
+KActor	ok	Engine		False	Engine		False
+KBSJoint	ok	Engine		False	Engine		False
+KConeLimit	ok	Engine		False	Engine		False
+KConstraint	ok	Engine		False	Engine		False
+KHinge	ok	Engine		False	Engine		False
+KarmaParams	ok	Engine		False	Engine		False
+KarmaParamsCollision	ok	Engine	Object	False	Engine	Object	False
+KarmaParamsRBFull	ok	Engine		False	Engine		False
+KarmaParamsSkel	ok	Engine		False	Engine		False
+Keypoint	ok	Engine		False	Engine		False
+Kneeling	ok	R6Engine		False	R6Engine		False
+LMG21E	pc_only				R63rdWeapons	R6MachineGun	False
+LMG23E	pc_only				R63rdWeapons	R6MachineGun	False
+LMGM249	ok	R63rdWeapons	R6MachineGun	False	R63rdWeapons	R6MachineGun	False
+LMGM60E4	ok	R63rdWeapons	R6MachineGun	False	R63rdWeapons	R6MachineGun	False
+LMGRPD	pc_only				R63rdWeapons	R6MachineGun	False
+Ladder	ok	Engine		False	Engine		False
+LadderVolume	ok	Engine		False	Engine		False
+LatentScriptedAction	pc_only				Gameplay		False
+LeadInOutLooper	pc_only				Engine		False
+LeadInOutLooping	pc_only				Engine		False
+LeadRoomEntry	ok	R6Engine		False	R6Engine		False
+LevelChange	pc_only				Gameplay	Triggers	False
+LevelInfo	ok	Engine		False	Engine		False
+LevelSummary	ok	Engine	Object	False	Engine	Object	False
+LiftCenter	pc_only				Engine		False
+LiftExit	pc_only				Engine		False
+Light	ok	Engine		False	Engine		False
+LineOfSightTrigger	ok	Engine		False	Engine		False
+LinearStairBuilder	pc_only				Editor		False
+LocalMessage	ok	Engine		False	Engine		False
+LocalMessagePlus	pc_only				Gameplay	LocalMessage	False
+Locale	ok	Core		False	Core		False
+LockPickDoor	ok	R6Engine		False	R6Engine		False
+LookTarget	pc_only				Engine		False
+LoopMove	pc_only				Engine		False
+LostSight	ok	R6Engine		False	R6Engine		False
+MP2IODevice	pc_only				R6Engine		False
+MP2IOKarma	pc_only				R6Engine		False
+MP2PrisonerIcon	pc_only				R6Engine		False
+MapList	ok	Engine		False	Engine		False
+MatAction	pc_only				Engine		False
+MatObject	pc_only				Engine	Object	False
+MatSubAction	pc_only				Engine		False
+Material	ok	Engine	Object	False	Engine	Object	False
+MaterialFactory	pc_only				Editor	Object	False
+MaterialSwitch	ok	Engine		False	Engine		False
+MaterialTrigger	ok	Engine		False	Engine		False
+MenuDisplayed	ok	R6Engine		False	R6Engine		False
+MeshEditProps	pc_only				UnrealEd	Object	False
+MeshEmitter	ok	Engine		False	Engine		False
+MessagingSpectator	pc_only				Engine		False
+Modifier	ok	Engine		False	Engine		False
+MotionBlur	pc_only				Engine		False
+MoveOut	xbox_only	R6Gameplay		False			
+Mover	ok	Engine		False	Engine		False
+MovingTo	ok	R6Engine		False	R6Engine		False
+MovingToAttack	ok	R6Engine		False	R6Engine		False
+MusicEvent	pc_only				Gameplay	Triggers	False
+MusicTrigger	pc_only				Engine		False
+Mutator	xbox_only	Engine		False			
+NavigationPoint	ok	Engine		False	Engine		False
+NoChargesLeft	ok	R6Weapons		False	R6Weapons		False
+NoGrenadeLeft	ok	R6Weapons		False	R6Weapons		False
+NoThreat	ok	R6Engine		False	R6Engine		False
+NormalAssaultAK47	pc_only				R63rdWeapons		False
+NormalAssaultAK74	pc_only				R63rdWeapons		False
+NormalAssaultAUG	pc_only				R63rdWeapons		False
+NormalAssaultFAL	pc_only				R63rdWeapons		False
+NormalAssaultFAMASG2	pc_only				R63rdWeapons		False
+NormalAssaultFNC	pc_only				R63rdWeapons		False
+NormalAssaultG36K	pc_only				R63rdWeapons		False
+NormalAssaultG3A3	pc_only				R63rdWeapons		False
+NormalAssaultGalilARM	pc_only				R63rdWeapons		False
+NormalAssaultL85A1	pc_only				R63rdWeapons		False
+NormalAssaultM14	pc_only				R63rdWeapons		False
+NormalAssaultM16A2	pc_only				R63rdWeapons		False
+NormalAssaultM4	pc_only				R63rdWeapons		False
+NormalAssaultM82	pc_only				R63rdWeapons		False
+NormalAssaultTAR21	pc_only				R63rdWeapons		False
+NormalAssaultType97	pc_only				R63rdWeapons		False
+NormalFire	ok	R6Weapons		False	R6Weapons		False
+NormalLMG21E	pc_only				R63rdWeapons		False
+NormalLMG23E	pc_only				R63rdWeapons		False
+NormalLMGM249	pc_only				R63rdWeapons		False
+NormalLMGM60E4	pc_only				R63rdWeapons		False
+NormalLMGRPD	pc_only				R63rdWeapons		False
+NormalPistol92FS	pc_only				R63rdWeapons		False
+NormalPistolAPArmy	pc_only				R63rdWeapons		False
+NormalPistolCZ61	pc_only				R63rdWeapons		False
+NormalPistolDesertEagle357	pc_only				R63rdWeapons		False
+NormalPistolDesertEagle50	pc_only				R63rdWeapons		False
+NormalPistolMac119	pc_only				R63rdWeapons		False
+NormalPistolMicroUzi	pc_only				R63rdWeapons		False
+NormalPistolMk23	pc_only				R63rdWeapons		False
+NormalPistolP228	pc_only				R63rdWeapons		False
+NormalPistolSPP	pc_only				R63rdWeapons		False
+NormalPistolSR2	pc_only				R63rdWeapons		False
+NormalPistolUSP	pc_only				R63rdWeapons		False
+NormalSniperDragunov	pc_only				R63rdWeapons		False
+NormalSniperM82A1	pc_only				R63rdWeapons		False
+NormalSniperPSG1	pc_only				R63rdWeapons		False
+NormalSniperSSG3000	pc_only				R63rdWeapons		False
+NormalSniperWA2000	pc_only				R63rdWeapons		False
+NormalSubCZ61	pc_only				R63rdWeapons		False
+NormalSubM12S	pc_only				R63rdWeapons		False
+NormalSubMP510A2	pc_only				R63rdWeapons		False
+NormalSubMP5A4	pc_only				R63rdWeapons		False
+NormalSubMP5KPDW	pc_only				R63rdWeapons		False
+NormalSubMTAR21	pc_only				R63rdWeapons		False
+NormalSubMac119	pc_only				R63rdWeapons		False
+NormalSubMicroUzi	pc_only				R63rdWeapons		False
+NormalSubP90	pc_only				R63rdWeapons		False
+NormalSubSR2	pc_only				R63rdWeapons		False
+NormalSubTMP	pc_only				R63rdWeapons		False
+NormalSubUMP	pc_only				R63rdWeapons		False
+NormalSubUzi	pc_only				R63rdWeapons		False
+NormalTrigger	ok	Engine		False	Engine		False
+Note	ok	Engine		False	Engine		False
+NotifyProperties	pc_only				UnrealEd	Object	False
+Object	ok	Core		False	Core		False
+OnFire	xbox_only	R6Engine		False			
+OpacityModifier	ok	Engine		False	Engine		False
+OpenDoor	ok	R6Engine		False	R6Engine		False
+OpenTimedMover	ok	Engine		False	Engine		False
+OtherTriggerToggles	ok	Engine		False	Engine		False
+OtherTriggerTurnsOff	ok	Engine		False	Engine		False
+OtherTriggerTurnsOn	ok	Engine		False	Engine		False
+PA_Execute	ok	R6Engine		False	R6Engine		False
+PA_ExecuteGoto	ok	R6Engine		False	R6Engine		False
+PA_ExecuteGotoEnding	ok	R6Engine		False	R6Engine		False
+PA_ExecuteLookAt	ok	R6Engine		False	R6Engine		False
+PA_ExecuteLoopAnim	ok	R6Engine		False	R6Engine		False
+PA_ExecuteLoopRandomAnim	ok	R6Engine		False	R6Engine		False
+PA_ExecutePlayAnim	ok	R6Engine		False	R6Engine		False
+PA_ExecutePlayEnding	ok	R6Engine		False	R6Engine		False
+PA_ExecuteStartInteraction	ok	R6Engine		False	R6Engine		False
+PA_ExecuteToggleDevice	ok	R6Engine		False	R6Engine		False
+PA_Goto	ok	R6Engine		False	R6Engine		False
+PA_Interaction	ok	R6Engine		False	R6Engine		False
+PA_LookAt	ok	R6Engine		False	R6Engine		False
+PA_LoopAnim	ok	R6Engine		False	R6Engine		False
+PA_PlayAnim	ok	R6Engine		False	R6Engine		False
+PA_StartInteraction	ok	R6Engine		False	R6Engine		False
+Palette	ok	Engine	Object	False	Engine	Object	False
+ParticleEmitter	ok	Engine	Object	False	Engine	Object	False
+ParticleMaterial	ok	Engine		False	Engine		False
+PathNode	ok	Engine		False	Engine		False
+Patrol	pc_only				R6Engine		False
+PatrolArea	ok	R6Engine		False	R6Engine		False
+PatrolPath	ok	R6Engine		False	R6Engine		False
+PauseController	ok	R6Engine		False	R6Engine		False
+PauseSniping	pc_only				R6Engine		False
+Pawn	ok	Engine		False	Engine		False
+PenaltyBox	ok	R6Engine		False	R6Engine		False
+PerformAction	ok	R6Engine		False	R6Engine		False
+PhysicsVolume	ok	Engine		False	Engine		False
+Pistol92FS	ok	R63rdWeapons	R6Pistol	False	R63rdWeapons	R6Pistol	False
+PistolAPArmy	pc_only				R63rdWeapons	R6Pistol	False
+PistolCZ61	pc_only				R63rdWeapons	R6Pistol	False
+PistolDesertEagle357	pc_only				R63rdWeapons	R6Pistol	False
+PistolDesertEagle50	ok	R63rdWeapons	R6Pistol	False	R63rdWeapons	R6Pistol	False
+PistolMac119	ok	R63rdWeapons	R6Pistol	False	R63rdWeapons	R6Pistol	False
+PistolMicroUzi	pc_only				R63rdWeapons	R6Pistol	False
+PistolMk23	ok	R63rdWeapons	R6Pistol	False	R63rdWeapons	R6Pistol	False
+PistolP228	pc_only				R63rdWeapons	R6Pistol	False
+PistolSPP	pc_only				R63rdWeapons	R6Pistol	False
+PistolSR2	ok	R63rdWeapons	R6Pistol	False	R63rdWeapons	R6Pistol	False
+PistolUSP	ok	R63rdWeapons	R6Pistol	False	R63rdWeapons	R6Pistol	False
+PlaceBreachingCharge	ok	R6Engine		False	R6Engine		False
+Player	ok	Engine	Object	False	Engine	Object	False
+PlayerActionProgress	ok	R6Engine		False	R6Engine		False
+PlayerArrested	pc_only				R6Engine		False
+PlayerBeginClimbingLadder	ok	R6Engine		False	R6Engine		False
+PlayerClimbing	ok	R6Engine	PlayerClimbing	False	R6Engine	PlayerClimbing	False
+PlayerController	ok	Engine		False	Engine		False
+PlayerEndClimbingLadder	ok	R6Engine		False	R6Engine		False
+PlayerEndSurrended	pc_only				R6Engine		False
+PlayerFinishReloadingBeforeSurrender	pc_only				R6Engine		False
+PlayerFlying	ok	R6Engine	PlayerFlying	False	R6Engine	PlayerFlying	False
+PlayerHelicoptering	pc_only				Engine		False
+PlayerInput	ok	Engine	Object	False	Engine	Object	False
+PlayerPreBeginSurrending	pc_only				R6Engine		False
+PlayerReplicationInfo	ok	Engine		False	Engine		False
+PlayerSecureIndividual	xbox_only	R6Engine		False			
+PlayerSecureRainbow	pc_only				R6Engine		False
+PlayerSecureTerrorist	pc_only				R6Engine		False
+PlayerSetExplosive	ok	R6Engine		False	R6Engine		False
+PlayerSetFree	pc_only				R6Engine		False
+PlayerSpidering	pc_only				Engine		False
+PlayerStart	ok	Engine		False	Engine		False
+PlayerStartArrest	pc_only				R6Engine		False
+PlayerStartSurrenderSequence	pc_only				R6Engine		False
+PlayerStartSurrending	pc_only				R6Engine		False
+PlayerSurrended	pc_only				R6Engine		False
+PlayerSwimming	pc_only				Engine		False
+PlayerWaiting	pc_only				R6Game	PlayerWaiting	False
+PlayerWalking	ok	R6Engine	PlayerWalking	False	R6Game	PlayerWalking	False
+PolyMarker	ok	Engine		False	Engine		False
+PostBetweenRoundTime	pc_only				R6Game		False
+PotentialClimb	ok	R6Engine		False	R6Engine		False
+PotentialClimbWatcher	ok	Engine		False	Engine		False
+PreBeginClimbingLadder	ok	R6Engine		False	R6Engine		False
+PreGame	xbox_only	R6Game		False			
+PrecombatAction	ok	R6Engine		False	R6Engine		False
+Projector	ok	Engine		False	Engine		False
+Prone	pc_only				R6Engine		False
+PutWeaponDown	ok	R6Weapons		False	R6Weapons		False
+R61stAssaultAK47	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultAK74	pc_only				R61stWeapons		False
+R61stAssaultAUG	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultFAL	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultFAMASG2	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultFNC	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultG36K	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultG3A3	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultGalilARM	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultL85A1	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultM14	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultM16A2	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultM4	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultM82	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultTAR21	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stAssaultType97	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stBreachingCharge	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stClaymore	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stFalseHBPuck	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stGrenadeFlashBang	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stGrenadeHE	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stGrenadeLauncher	xbox_only	R61stWeapons	R6AbstractFirstPersonWeapon	False			
+R61stGrenadePhosphorus	xbox_only	R61stWeapons	R6AbstractFirstPersonWeapon	False			
+R61stGrenadeSmoke	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stGrenadeTearGas	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stHBS	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stHBSJ	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stHBSSAJ	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stHandsAssaultAK47	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsAssaultFAL	pc_only				R61stWeapons		False
+R61stHandsAssaultFAMASG2	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsAssaultFNC	pc_only				R61stWeapons		False
+R61stHandsAssaultG36K	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsAssaultG3A3	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsAssaultGalilARM	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsAssaultL85A1	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsAssaultM14	pc_only				R61stWeapons		False
+R61stHandsAssaultM16A2	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsAssaultM4	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsAssaultM82	pc_only				R61stWeapons		False
+R61stHandsAssaultTAR21	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsAssaultType97	pc_only				R61stWeapons		False
+R61stHandsGL	xbox_only	R61stWeapons		False			
+R61stHandsGadgetClaymore	pc_only				R61stWeapons		False
+R61stHandsGripAUG	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripBreach	pc_only				R61stWeapons		False
+R61stHandsGripC4	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripFalseHBPuck	pc_only				R61stWeapons		False
+R61stHandsGripGrenade	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripHBS	pc_only				R61stWeapons		False
+R61stHandsGripHBSJ	pc_only				R61stWeapons		False
+R61stHandsGripHBSSAJ	pc_only				R61stWeapons		False
+R61stHandsGripLMG	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripMP5	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripP90	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripPistol	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripSPP	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripShotgun	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripSniper	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsGripUZI	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsLMG21E	pc_only				R61stWeapons		False
+R61stHandsLMGM60E4	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsLMGRPD	pc_only				R61stWeapons		False
+R61stHandsPistolCZ61	pc_only				R61stWeapons		False
+R61stHandsPistolMac119	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsPistolMicroUzi	pc_only				R61stWeapons		False
+R61stHandsPistolSR2	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsShotgunM1	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsShotgunSPAS12	pc_only				R61stWeapons		False
+R61stHandsShotgunUSAS12	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsSniperDragunov	pc_only				R61stWeapons		False
+R61stHandsSniperM82A1	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsSniperPSG1	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsSniperVSSVintorez	pc_only				R61stWeapons		False
+R61stHandsSniperWA2000	pc_only				R61stWeapons		False
+R61stHandsSubCZ61	pc_only				R61stWeapons		False
+R61stHandsSubM12S	pc_only				R61stWeapons		False
+R61stHandsSubMTAR21	pc_only				R61stWeapons		False
+R61stHandsSubMac119	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsSubMicroUzi	pc_only				R61stWeapons		False
+R61stHandsSubMp5KPDW	pc_only				R61stWeapons		False
+R61stHandsSubSR2	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsSubTMP	ok	R61stWeapons		False	R61stWeapons		False
+R61stHandsSubUMP	ok	R61stWeapons		False	R61stWeapons		False
+R61stLMG21E	pc_only				R61stWeapons		False
+R61stLMG23E	pc_only				R61stWeapons		False
+R61stLMGM249	ok	R61stWeapons		False	R61stWeapons		False
+R61stLMGM60E4	ok	R61stWeapons		False	R61stWeapons		False
+R61stLMGRPD	pc_only				R61stWeapons		False
+R61stLMGWeapon	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stMiniScope	pc_only				R6WeaponGadgets		False
+R61stMuzzleFlash	xbox_only	R61stWeapons	Actor	False			
+R61stMuzzleFlashBall	xbox_only	R61stWeapons		False			
+R61stMuzzleFlashM82	xbox_only	R61stWeapons		False			
+R61stMuzzleM82A1	pc_only				R6WeaponGadgets		False
+R61stPistol92FS	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolAPArmy	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolCZ61	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolDesertEagles	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolMac119	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolMicroUzi	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolMk23	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolP228	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolSPP	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolSR2	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stPistolUSP	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stRemoteCharge	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stShotgunM1	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stShotgunSPAS12	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stShotgunUSAS12	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSilencerM82A1	pc_only				R6WeaponGadgets		False
+R61stSilencerPistol	pc_only				R6WeaponGadgets		False
+R61stSilencerSnipers	pc_only				R6WeaponGadgets		False
+R61stSilencerSubGuns	pc_only				R6WeaponGadgets		False
+R61stSilencerWA2000	pc_only				R6WeaponGadgets		False
+R61stSniperAWCovert	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSniperDragunov	pc_only				R61stWeapons		False
+R61stSniperM82A1	super_differs	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons		False
+R61stSniperPSG1	super_differs	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons		False
+R61stSniperSSG3000	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSniperVSSVintorez	pc_only				R61stWeapons		False
+R61stSniperWA2000	pc_only				R61stWeapons		False
+R61stSubCZ61	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubM12S	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubMTAR21	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubMac119	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubMicroUzi	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubMp510A2	pc_only				R61stWeapons		False
+R61stSubMp5A4	ok	R61stWeapons		False	R61stWeapons		False
+R61stSubMp5KPDW	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubMp5SD5	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubP90	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubSR2	ok	R61stWeapons		False	R61stWeapons		False
+R61stSubTMP	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubUMP	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stSubUzi	pc_only				R61stWeapons	R6AbstractFirstPersonWeapon	False
+R61stThermalScope	pc_only				R6WeaponGadgets		False
+R61stWeaponStaticMesh	ok	R61stWeapons	Actor	False	R61stWeapons	Actor	False
+R63rdCMAG556mm	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdCMAG762mm	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdCMAG9mmM12S	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdCMAG9mmMP5	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdCMAG9mmMTAR21	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdCMAG9mmUMP	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdDrumMAGAK	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdLMGBipod	pc_only				R6WeaponGadgets		False
+R63rdMAG10mm	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAG556mm	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAG762mm	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAG762mm2	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAG9mm	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAG9mmHigh	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAG9mmStraight	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGAK47	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGAK74	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGBox556mm	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGBox762mm	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGCZ61	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGCZ61High	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGCZ61High2	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGDragunov	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGM82A1	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGP90	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGPistol	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGPistolHigh	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGRPD	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGUSAS12	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMAGVintorez	pc_only				R63rdWeapons	R6MagazineGadget	False
+R63rdMuzzleAK47	pc_only				R6WeaponGadgets		False
+R63rdMuzzleAK74	pc_only				R6WeaponGadgets		False
+R63rdMuzzleAssault556	pc_only				R6WeaponGadgets		False
+R63rdMuzzleAssault762	pc_only				R6WeaponGadgets		False
+R63rdMuzzleDragunov	pc_only				R6WeaponGadgets		False
+R63rdMuzzleM82A1	pc_only				R6WeaponGadgets		False
+R63rdMuzzleMachineGuns	pc_only				R6WeaponGadgets		False
+R63rdMuzzlePistol	pc_only				R6WeaponGadgets		False
+R63rdMuzzleSub	pc_only				R6WeaponGadgets		False
+R63rdMuzzleTMP	pc_only				R6WeaponGadgets		False
+R63rdMuzzleType97	pc_only				R6WeaponGadgets		False
+R63rdRainbowScope	pc_only				R6WeaponGadgets		False
+R63rdSilencerM82A1	pc_only				R6WeaponGadgets		False
+R63rdSilencerPistol	pc_only				R6WeaponGadgets		False
+R63rdSilencerSnipers	pc_only				R6WeaponGadgets		False
+R63rdSilencerSubGuns	pc_only				R6WeaponGadgets		False
+R63rdSilencerSubGuns2	pc_only				R6WeaponGadgets		False
+R63rdSilencerWA2000	pc_only				R6WeaponGadgets		False
+R63rdSnipeBipod	pc_only				R6WeaponGadgets		False
+R63rdTACPistol	pc_only				R6WeaponGadgets		False
+R63rdTacticalBeam	pc_only				R6WeaponGadgets		False
+R6ACTION_ChangeScript	xbox_only	R6Gameplay		False			
+R6ACTION_Crouch	xbox_only	R6Gameplay		False			
+R6ACTION_DestroyActor	xbox_only	R6Gameplay		False			
+R6ACTION_FinishRotation	xbox_only	R6Gameplay		False			
+R6ACTION_Freeze	xbox_only	R6Gameplay		False			
+R6ACTION_FreezeOnAnimEnd	xbox_only	R6Gameplay		False			
+R6ACTION_GotoAction	xbox_only	R6Gameplay		False			
+R6ACTION_GotoActionSpot	xbox_only	R6Gameplay		False			
+R6ACTION_HideTimer	xbox_only	R6Gameplay		False			
+R6ACTION_IfCondition	xbox_only	R6Gameplay		False			
+R6ACTION_IfRandomPct	xbox_only	R6Gameplay		False			
+R6ACTION_KeepCurrentRotation	xbox_only	R6Gameplay		False			
+R6ACTION_LeaveSequence	xbox_only	R6Gameplay		False			
+R6ACTION_MoveToPlayer	xbox_only	R6Gameplay		False			
+R6ACTION_MoveToPoint	xbox_only	R6Gameplay		False			
+R6ACTION_PlayAnim	xbox_only	R6Gameplay		False			
+R6ACTION_PlaySound	xbox_only	R6Gameplay		False			
+R6ACTION_SetDefCon	xbox_only	R6Gameplay		False			
+R6ACTION_SetEndingStrategy	xbox_only	R6Gameplay		False			
+R6ACTION_SetHidden	xbox_only	R6Gameplay		False			
+R6ACTION_SetInvincibility	xbox_only	R6Gameplay		False			
+R6ACTION_SetMouvementPace	xbox_only	R6Gameplay		False			
+R6ACTION_SetViewTarget	xbox_only	R6Gameplay		False			
+R6ACTION_ShootTarget	xbox_only	R6Gameplay		False			
+R6ACTION_SpawnActor	xbox_only	R6Gameplay		False			
+R6ACTION_StopAnimation	xbox_only	R6Gameplay		False			
+R6ACTION_StopShooting	xbox_only	R6Gameplay		False			
+R6ACTION_TakeDamage	xbox_only	R6Gameplay		False			
+R6ACTION_TeleportToPoint	xbox_only	R6Gameplay		False			
+R6ACTION_ThrowGrenade	xbox_only	R6Gameplay		False			
+R6ACTION_TriggerEvent	xbox_only	R6Gameplay		False			
+R6ACTION_TurnTowardPlayer	xbox_only	R6Gameplay		False			
+R6ACTION_TurnTowardPoint	xbox_only	R6Gameplay		False			
+R6ACTION_WaitForAnimEnd	xbox_only	R6Gameplay		False			
+R6ACTION_WaitForEvent	xbox_only	R6Gameplay		False			
+R6ACTION_WaitForRainbow	xbox_only	R6Gameplay		False			
+R6ACTION_WaitForTimer	xbox_only	R6Gameplay		False			
+R6AIController	ok	R6Engine	AIController	False	R6Engine	AIController	False
+R6AbstractBullet	ok	R6Abstract	Actor	False	R6Abstract	Actor	False
+R6AbstractBulletManager	pc_only				R6Abstract	Actor	False
+R6AbstractCircumstantialActionQuery	ok	Engine		False	Engine		False
+R6AbstractClimbableObj	pc_only				Engine		False
+R6AbstractCorpse	pc_only				R6Abstract	Actor	False
+R6AbstractEviLPatchService	pc_only				R6Abstract	Object	False
+R6AbstractExtractionZone	ok	R6Abstract	NavigationPoint	False	R6Abstract	NavigationPoint	False
+R6AbstractFirstPersonHands	ok	R61stWeapons	R6AbstractFirstPersonWeapon	False	R61stWeapons	R6AbstractFirstPersonWeapon	False
+R6AbstractFirstPersonWeapon	ok	R6Abstract	R6EngineFirstPersonWeapon	False	R6Abstract	R6EngineFirstPersonWeapon	False
+R6AbstractGadget	ok	R6Abstract	Actor	False	R6Abstract	Actor	False
+R6AbstractGameInfo	ok	R6Abstract	GameInfo	False	R6Abstract	GameInfo	False
+R6AbstractGameManager	ok	Engine	Object	False	Engine	Object	False
+R6AbstractGameService	pc_only				R6Abstract	Object	False
+R6AbstractHUD	ok	R6Abstract	HUD	False	R6Abstract	HUD	False
+R6AbstractHelmet	pc_only				R6Abstract	StaticMeshActor	False
+R6AbstractHostageMgr	ok	Engine		False	Engine		False
+R6AbstractInsertionZone	ok	R6Abstract	PlayerStart	False	R6Abstract	PlayerStart	False
+R6AbstractNoiseMgr	ok	R6Abstract	Object	False	R6Abstract	Object	False
+R6AbstractPawn	pc_only				R6Abstract	Pawn	False
+R6AbstractPlanningInfo	pc_only				Engine	Object	False
+R6AbstractSoundReplicationInfo	xbox_only	Engine		False			
+R6AbstractTerroristMgr	ok	Engine	Object	False	Engine	Object	False
+R6AbstractWeapon	ok	R6Abstract	R6EngineWeapon	False	R6Abstract	R6EngineWeapon	False
+R6ActionPoint	pc_only				R6Game	R6ActionPointAbstract	False
+R6ActionPointAbstract	pc_only				Engine		False
+R6ActionSpot	ok	Engine		False	Engine		False
+R6ActorSound	ok	Engine		False	Engine		False
+R6AdversarialMode	pc_only				R6Game		False
+R6AdversarialTeamGame	ok	R6Game		False	R6Game		False
+R6Alarm	ok	Engine		False	Engine		False
+R6AlarmCallToSupport	ok	R6Game	R6Alarm	False	R6Game	R6Alarm	False
+R6ArmPatchGlow	ok	R6Engine	R6GlowLight	False	R6Engine	R6GlowLight	False
+R6ArmorDescription	pc_only				R6Description		False
+R6ArrowIcon	pc_only				R6Game	R6ReferenceIcons	False
+R6AssaultDescription	pc_only				R6Description		False
+R6AssaultRifle	ok	R6Weapons		False	R6Weapons		False
+R6Bandana	xbox_only	R6Characters		False			
+R6BipodGadget	pc_only				R6WeaponGadgets	R6AbstractGadget	False
+R6BipodMeshes	pc_only				R6WeaponGadgets		False
+R6BlackHawk	xbox_only	R6Gameplay	Mover	False			
+R6BlackHawkGun	xbox_only	R6Weapons		False			
+R6BlockingVolume	xbox_only	R6Engine	BlockingVolume	False			
+R6BloodEffect	ok	R6SFX		False	R6SFX		False
+R6BloodImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BloodSplat	ok	R6Engine	R6DecalsBase	False	R6Engine	R6DecalsBase	False
+R6BloodSplatSmall	ok	R6Engine		False	R6Engine		False
+R6BluePlastic	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BoltActionSniperRifle	ok	R6Weapons		False	R6Weapons		False
+R6BombFX	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BonnieHat	xbox_only	R6Characters		False			
+R6BoomyWoodEffect	ok	R6SFX		False	R6SFX		False
+R6BreachingCharge	pc_only				R6Weapons	R6AbstractGadget	False
+R6BreachingChargeEffect	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreachingChargeGadget	pc_only				R6Weapons		False
+R6BreachingChargeUnit	ok	R6Weapons		False	R6Weapons		False
+R6BreakableCup	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableDoor	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlassDoor	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_100x180	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_100x210	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_1024x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_1024x280	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_110x200	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_112x90	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_128x100	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_128x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_128x218	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_128x226	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_128x256	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_158x80	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_160x103	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_160x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_162x150	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_162x46	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_184x124	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_192x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_192x518	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_200x72	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_206x100	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_22x78	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_230x144	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_240x260	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_240x500	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_250x230	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_256x100	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_256x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_256x210	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_256x256	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_277x176	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_290x230	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_320x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_336x576	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_338x112	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_33x48	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_350x100	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_352x688	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_352x736	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_360x230	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_384x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_465x430	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_48x55	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_512x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_512x166	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_52x116	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_52x40	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_58x234	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_592x224	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_60x140	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_60x70	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_640x230	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_64x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_64x64	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_70x68	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_768x128	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_95x142	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_96x112	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableGlass_96x82	xbox_only	R6SFX	R6SFX	False			
+R6BreakableGlass_Alpine	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableMetalDoor	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakablePhone	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableScotchBottle_001	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableScotchBottle_002	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableShutter	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableSugarBottle	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BreakableVaseBig_001	xbox_only	R6SFX	R6SFX	False			
+R6BreakableVaseBig_002	xbox_only	R6SFX	R6SFX	False			
+R6BreakableVaseSmall_001	xbox_only	R6SFX	R6SFX	False			
+R6BreakableVaseSmall_002	xbox_only	R6SFX	R6SFX	False			
+R6BreakableWineBottle	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Breakable_Shower	xbox_only	R6SFX	R6SFX	False			
+R6Breakable_TV	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Breakable_WallBricks	xbox_only	R6SFX	R6SFX	False			
+R6BreathEmitter	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BrickEffect	ok	R6SFX		False	R6SFX		False
+R6BrickImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6BroadcastHandler	ok	R6Game	BroadcastHandler	False	R6Game	BroadcastHandler	False
+R6Bullet	pc_only				R6Weapons	R6AbstractBullet	False
+R6BulletDescription	pc_only				R6Description		False
+R6BulletFizz	xbox_only	R6Engine	Actor	False			
+R6BulletManager	pc_only				R6Weapons	R6AbstractBulletManager	False
+R6C4Effect	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6CameraDirection	pc_only				R6Game	R6ReferenceIcons	False
+R6CameraSpot	pc_only				R6Engine	Actor	False
+R6Campaign	pc_only				R6Game	Object	False
+R6ChainEffect	xbox_only	R6SFX		False			
+R6CheatManager	ok	R6Engine	CheatManager	False	R6Engine	CheatManager	False
+R6CircleDotLineReticule	pc_only				R6Weapons		False
+R6CircleDotReticule	pc_only				R6Weapons		False
+R6CircleReticule	pc_only				R6Weapons		False
+R6CircumstantialActionQuery	ok	R6Engine	R6AbstractCircumstantialActionQuery	False	R6Engine	R6AbstractCircumstantialActionQuery	False
+R6Claymore	pc_only				R6Weapons	R6AbstractGadget	False
+R6ClaymoreGadget	pc_only				R6Weapons		False
+R6ClaymoreMineEffect	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6ClaymoreUnit	ok	R6Weapons		False	R6Weapons		False
+R6ClimbableObject	pc_only				R6Engine	R6AbstractClimbableObj	False
+R6ClimbablePoint	pc_only				R6Engine	NavigationPoint	False
+R6CoOpMode	ok	R6Game		False	R6Game		False
+R6ColBox	ok	Engine		False	Engine		False
+R6ColorPicker	pc_only				R6Menu	UWindowDialogControl	False
+R6CommonRainbowMemberVoices	pc_only				R6Engine		False
+R6CommonRainbowPlayerVoices	pc_only				R6Engine		False
+R6CommonRainbowVoices	pc_only				R6Engine		False
+R6ConcreteEffect	ok	R6SFX		False	R6SFX		False
+R6ConcreteImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Console	pc_only				R6Game	WindowConsole	False
+R6ConsoleXbox	xbox_only	R6Game	Console	False			
+R6CoopStoryModeGame	xbox_only	R6Game		False			
+R6CoopTerroristHuntGame	xbox_only	R6Game		False			
+R6CoverSpot	pc_only				R6Engine	NavigationPoint	False
+R6CrossReticule	pc_only				R6Weapons		False
+R6DZoneCircle	ok	R6Engine		False	R6Engine		False
+R6DZonePath	ok	R6Engine		False	R6Engine		False
+R6DZonePathNode	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6DZonePoint	ok	R6Engine		False	R6Engine		False
+R6DZoneRandomPointNode	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6DZoneRandomPoints	ok	R6Engine		False	R6Engine		False
+R6DZoneRectangle	ok	R6Engine		False	R6Engine		False
+R6DZoneWave	xbox_only	R6Engine		False			
+R6DeathMatch	ok	R6Game		False	R6Game		False
+R6Decal	ok	Engine		False	Engine		False
+R6DecalGroup	ok	Engine		False	Engine		False
+R6DecalManager	ok	Engine		False	Engine		False
+R6DecalsBase	ok	Engine		False	Engine		False
+R6DefendCoopGame	pc_only				R6Game		False
+R6DefendGame	pc_only				R6Game		False
+R6DemolitionsGadget	ok	R6Weapons		False	R6Weapons		False
+R6DemolitionsUnit	ok	R6Weapons		False	R6Weapons		False
+R6DeploymentZone	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6Desc10mmAutoFMJ	pc_only				R6Description		False
+R6Desc10mmAutoJHP	pc_only				R6Description		False
+R6Desc12gaugeBuck	pc_only				R6Description		False
+R6Desc12gaugeSlug	pc_only				R6Description		False
+R6Desc30calMagnumFMJ	pc_only				R6Description		False
+R6Desc30calMagnumJHP	pc_only				R6Description		False
+R6Desc357calMagnumFMJ	pc_only				R6Description		False
+R6Desc357calMagnumJHP	pc_only				R6Description		False
+R6Desc40calAutoFMJ	pc_only				R6Description		False
+R6Desc40calAutoJHP	pc_only				R6Description		False
+R6Desc45calAutoFMJ	pc_only				R6Description		False
+R6Desc45calAutoJHP	pc_only				R6Description		False
+R6Desc50calM33FMJ	pc_only				R6Description		False
+R6Desc50calM33JHP	pc_only				R6Description		False
+R6Desc50calPistolFMJ	pc_only				R6Description		False
+R6Desc50calPistolJHP	pc_only				R6Description		False
+R6Desc545mm7N6FMJ	pc_only				R6Description		False
+R6Desc545mm7N6JHP	pc_only				R6Description		False
+R6Desc556mmNATOFMJ	pc_only				R6Description		False
+R6Desc556mmNATOJHP	pc_only				R6Description		False
+R6Desc57x28mmFMJ	pc_only				R6Description		False
+R6Desc57x28mmJHP	pc_only				R6Description		False
+R6Desc762mmM43FMJ	pc_only				R6Description		False
+R6Desc762mmM43JHP	pc_only				R6Description		False
+R6Desc762mmNATOFMJ	pc_only				R6Description		False
+R6Desc762mmNATOJHP	pc_only				R6Description		False
+R6Desc762x54mmRFMJ	pc_only				R6Description		False
+R6Desc762x54mmRJHP	pc_only				R6Description		False
+R6Desc765mmAutoFMJ	pc_only				R6Description		False
+R6Desc765mmAutoJHP	pc_only				R6Description		False
+R6Desc9mmParabellumFMJ	pc_only				R6Description		False
+R6Desc9mmParabellumJHP	pc_only				R6Description		False
+R6Desc9x21mmRFMJ	pc_only				R6Description		False
+R6Desc9x21mmRJHP	pc_only				R6Description		False
+R6Desc9x39mmSP6FMJ	pc_only				R6Description		False
+R6Desc9x39mmSP6JHP	pc_only				R6Description		False
+R6DescAssaultAK47	pc_only				R6Description		False
+R6DescAssaultAK74	pc_only				R6Description		False
+R6DescAssaultAUG	pc_only				R6Description		False
+R6DescAssaultFAL	pc_only				R6Description		False
+R6DescAssaultFAMASG2	pc_only				R6Description		False
+R6DescAssaultFNC	pc_only				R6Description		False
+R6DescAssaultG36K	pc_only				R6Description		False
+R6DescAssaultG3A3	pc_only				R6Description		False
+R6DescAssaultGalilARM	pc_only				R6Description		False
+R6DescAssaultL85A1	pc_only				R6Description		False
+R6DescAssaultM14	pc_only				R6Description		False
+R6DescAssaultM16A2	pc_only				R6Description		False
+R6DescAssaultM4	pc_only				R6Description		False
+R6DescAssaultM82	pc_only				R6Description		False
+R6DescAssaultTAR21	pc_only				R6Description		False
+R6DescAssaultType97	pc_only				R6Description		False
+R6DescBreachingChargeGadget	pc_only				R6Description		False
+R6DescBulletNone	pc_only				R6Description		False
+R6DescCMAG556mm	pc_only				R6Description		False
+R6DescCMAG762mm	pc_only				R6Description		False
+R6DescCMAG9mmMP5	pc_only				R6Description		False
+R6DescCMAG9mmMTAR21	pc_only				R6Description		False
+R6DescCMAG9mmUMP	pc_only				R6Description		False
+R6DescClaymoreGadget	pc_only				R6Description		False
+R6DescDiffuseKit	pc_only				R6Description		False
+R6DescDrumMAGAK	pc_only				R6Description		False
+R6DescElectronicKit	pc_only				R6Description		False
+R6DescFalseHBGadget	pc_only				R6Description		False
+R6DescFlashBangGadget	pc_only				R6Description		False
+R6DescFragGrenadeGadget	pc_only				R6Description		False
+R6DescGadgetNone	pc_only				R6Description		False
+R6DescGasMask	pc_only				R6Description		False
+R6DescHBSGadget	pc_only				R6Description		False
+R6DescHBSJammerGadget	pc_only				R6Description		False
+R6DescHBSSAJammerGadget	pc_only				R6Description		False
+R6DescHeavy	pc_only				R6Description		False
+R6DescHeavyBlue	pc_only				R6Description		False
+R6DescHeavyBlueCamo	pc_only				R6Description		False
+R6DescHeavyDesertCamo	pc_only				R6Description		False
+R6DescHeavyEuroCamo	pc_only				R6Description		False
+R6DescHeavyGreen	pc_only				R6Description		False
+R6DescHeavyGreenCamo	pc_only				R6Description		False
+R6DescHeavyGreyCamo	pc_only				R6Description		False
+R6DescHeavyTan	pc_only				R6Description		False
+R6DescHeavyWinter	pc_only				R6Description		False
+R6DescHeavyWinterCamo	pc_only				R6Description		False
+R6DescLMG21E	pc_only				R6Description		False
+R6DescLMG23E	pc_only				R6Description		False
+R6DescLMGM249	pc_only				R6Description		False
+R6DescLMGM60E4	pc_only				R6Description		False
+R6DescLMGRPD	pc_only				R6Description		False
+R6DescLight	pc_only				R6Description		False
+R6DescLightBlue	pc_only				R6Description		False
+R6DescLightBlueCamo	pc_only				R6Description		False
+R6DescLightDesertCamo	pc_only				R6Description		False
+R6DescLightEuroCamo	pc_only				R6Description		False
+R6DescLightGreen	pc_only				R6Description		False
+R6DescLightGreenCamo	pc_only				R6Description		False
+R6DescLightGreyCamo	pc_only				R6Description		False
+R6DescLightTan	pc_only				R6Description		False
+R6DescLightWinter	pc_only				R6Description		False
+R6DescLightWinterCamo	pc_only				R6Description		False
+R6DescLockPickKit	pc_only				R6Description		False
+R6DescMAG9mmHigh	pc_only				R6Description		False
+R6DescMAGCZ61High	pc_only				R6Description		False
+R6DescMAGCZ61High2	pc_only				R6Description		False
+R6DescMAGPistolHigh	pc_only				R6Description		False
+R6DescMedium	pc_only				R6Description		False
+R6DescMediumBlue	pc_only				R6Description		False
+R6DescMediumBlueCamo	pc_only				R6Description		False
+R6DescMediumDesertCamo	pc_only				R6Description		False
+R6DescMediumEuroCamo	pc_only				R6Description		False
+R6DescMediumGreen	pc_only				R6Description		False
+R6DescMediumGreenCamo	pc_only				R6Description		False
+R6DescMediumGreyCamo	pc_only				R6Description		False
+R6DescMediumTan	pc_only				R6Description		False
+R6DescMediumWinter	pc_only				R6Description		False
+R6DescMediumWinterCamo	pc_only				R6Description		False
+R6DescMiniScope	pc_only				R6Description		False
+R6DescPistol92FS	pc_only				R6Description		False
+R6DescPistolAPArmy	pc_only				R6Description		False
+R6DescPistolCZ61	pc_only				R6Description		False
+R6DescPistolDesertEagle357	pc_only				R6Description		False
+R6DescPistolDesertEagle50	pc_only				R6Description		False
+R6DescPistolMac119	pc_only				R6Description		False
+R6DescPistolMicroUzi	pc_only				R6Description		False
+R6DescPistolMk23	pc_only				R6Description		False
+R6DescPistolP228	pc_only				R6Description		False
+R6DescPistolSPP	pc_only				R6Description		False
+R6DescPistolSR2	pc_only				R6Description		False
+R6DescPistolUSP	pc_only				R6Description		False
+R6DescPrimaryMags	pc_only				R6Description		False
+R6DescPrimaryWeaponNone	pc_only				R6Description		False
+R6DescRemoteChargeGadget	pc_only				R6Description		False
+R6DescSecondaryMags	pc_only				R6Description		False
+R6DescShotgunM1	pc_only				R6Description		False
+R6DescShotgunSPAS12	pc_only				R6Description		False
+R6DescShotgunUSAS12	pc_only				R6Description		False
+R6DescSilencerPistol	pc_only				R6Description		False
+R6DescSilencerSnipers	pc_only				R6Description		False
+R6DescSilencerSubGuns	pc_only				R6Description		False
+R6DescSmokeGrenadeGadget	pc_only				R6Description		False
+R6DescSniperAWCovert	pc_only				R6Description		False
+R6DescSniperDragunov	pc_only				R6Description		False
+R6DescSniperM82A1	pc_only				R6Description		False
+R6DescSniperPSG1	pc_only				R6Description		False
+R6DescSniperSSG3000	pc_only				R6Description		False
+R6DescSniperVSSVintorez	pc_only				R6Description		False
+R6DescSniperWA2000	pc_only				R6Description		False
+R6DescSubCZ61	pc_only				R6Description		False
+R6DescSubM12S	pc_only				R6Description		False
+R6DescSubMP510A2	pc_only				R6Description		False
+R6DescSubMP5A4	pc_only				R6Description		False
+R6DescSubMP5KPDW	pc_only				R6Description		False
+R6DescSubMP5SD5	pc_only				R6Description		False
+R6DescSubMTAR21	pc_only				R6Description		False
+R6DescSubMac119	pc_only				R6Description		False
+R6DescSubMicroUzi	pc_only				R6Description		False
+R6DescSubP90	pc_only				R6Description		False
+R6DescSubSR2	pc_only				R6Description		False
+R6DescSubTMP	pc_only				R6Description		False
+R6DescSubUMP	pc_only				R6Description		False
+R6DescSubUzi	pc_only				R6Description		False
+R6DescTearGasGrenadeGadget	pc_only				R6Description		False
+R6DescThermalScope	pc_only				R6Description		False
+R6DescWeaponGadgetNone	pc_only				R6Description		False
+R6Description	pc_only				R6Description	Object	False
+R6DescriptionManager	pc_only				R6Description	Object	False
+R6DirtEffect	ok	R6SFX		False	R6SFX		False
+R6DirtImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Door	ok	R6Engine	NavigationPoint	False	R6Engine	NavigationPoint	False
+R6DoorIcon	pc_only				R6Engine		False
+R6DoorLockedIcon	pc_only				R6Engine		False
+R6DotReticule	pc_only				R6Weapons		False
+R6Dummy	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6DynamicSnowEmitter	ok	R6SFX	R6WeatherEmitter	False	R6SFX	R6WeatherEmitter	False
+R6EVENT_BlockControllerButton	xbox_only	R6Gameplay		False			
+R6EVENT_ChangePlayerWeapon	xbox_only	R6Gameplay		False			
+R6EVENT_ClearTrainingActions	xbox_only	R6Gameplay		False			
+R6EVENT_DisplayControllerButton	xbox_only	R6Gameplay		False			
+R6EVENT_DisplayMessage	xbox_only	R6Gameplay		False			
+R6EVENT_DoorAction	xbox_only	R6Gameplay		False			
+R6EVENT_HideTimer	xbox_only	R6Gameplay		False			
+R6EVENT_HudItemFlash	xbox_only	R6Gameplay		False			
+R6EVENT_IfCondition	xbox_only	R6Gameplay		False			
+R6EVENT_PlayerTeamAction	xbox_only	R6Gameplay		False			
+R6EVENT_RemoveObjective	xbox_only	R6Gameplay		False			
+R6EVENT_ShowMissionObj	xbox_only	R6Gameplay		False			
+R6EVENT_TakeDamage	xbox_only	R6Gameplay		False			
+R6EVENT_TrainingObjective	xbox_only	R6Gameplay		False			
+R6EVENT_TriggerEvent	xbox_only	R6Gameplay		False			
+R6EVENT_Voice	xbox_only	R6Gameplay		False			
+R6ElectricPanel	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6ElectricSparkBig	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6ElectricSparkMedium	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6EngineFirstPersonWeapon	ok	Engine		False	Engine		False
+R6EngineWeapon	ok	Engine		False	Engine		False
+R6EnvironmentNode	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6EnvironmentVolume	pc_only				R6Game		False
+R6EscortPilotGame	pc_only				R6Game		False
+R6EventScript	xbox_only	R6Gameplay	Keypoint	False			
+R6ExplodingBarel	ok	R6Engine		False	R6Engine		False
+R6ExplosiveDescription	pc_only				R6Description		False
+R6ExplosiveDrum	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Extincteur	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6ExtractionZone	ok	R6Game	R6AbstractExtractionZone	False	R6Game	R6AbstractExtractionZone	False
+R6FFSteamEffect	ok	R6SFX		False	R6SFX		False
+R6FFSteamImpact	ok	R6SFX	R6LimitedSFX	False	R6SFX	R6LimitedSFX	False
+R6FalseHBGadget	pc_only				R6Weapons		False
+R6FalseHeartBeat	pc_only				R6Engine		False
+R6FieldOfView	pc_only				R6Characters	StaticMeshActor	False
+R6FileManager	ok	R6Game	Object	False	Engine	Object	False
+R6FileManagerCampaign	pc_only				R6Game	R6FileManager	False
+R6FileManagerPlanning	pc_only				R6Game	R6FileManager	False
+R6Fire	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6FireCharacter	xbox_only	R6SFX	R6SFX	False			
+R6FireGrenadeEffect	xbox_only	R6SFX	R6SFX	False			
+R6Fire_B	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Fire_C	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Fire_Oil	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6FlashBang	ok	R6Weapons		False	R6Weapons		False
+R6FlashBangEffect	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6FlashBangGadget	pc_only				R6Weapons		False
+R6FlipTable	xbox_only	R6Engine	Actor	False			
+R6FootStep	ok	Engine		False	Engine		False
+R6FragGrenade	ok	R6Weapons		False	R6Weapons		False
+R6FragGrenadeEffect	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6FragGrenadeGadget	pc_only				R6Weapons		False
+R6FragGrenadeLauncherEffect	xbox_only	R6SFX	R6SFX	False			
+R6GSServers	pc_only				R6GameService		False
+R6Gadget	ok	R6Weapons		False	R6Weapons		False
+R6GadgetDescription	pc_only				R6Description		False
+R6GameColors	pc_only				Engine	Object	False
+R6GameInfo	ok	R6Game	R6AbstractGameInfo	False	R6Game	R6AbstractGameInfo	False
+R6GameManager	ok	R6Game	R6AbstractGameManager	False	R6Game	R6AbstractGameManager	False
+R6GameMenuCom	pc_only				Engine	Object	False
+R6GameOptions	ok	Engine	Object	False	Engine	Object	False
+R6GameReplicationInfo	ok	R6Engine	GameReplicationInfo	False	R6Engine	GameReplicationInfo	False
+R6GameplaySettings	xbox_only	Engine	Object	False			
+R6GarageCar	xbox_only	R6Gameplay	Mover	False			
+R6GasMask	ok	R6Engine	StaticMeshActor	False	R6Engine	StaticMeshActor	False
+R6GenericEffect	ok	R6SFX		False	R6SFX		False
+R6GenericHB	pc_only				R6Engine		False
+R6GenericImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6GlassEffect	ok	R6SFX		False	R6SFX		False
+R6GlassImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6GlowLight	ok	Engine		False	Engine		False
+R6Grenade	super_differs	R6Weapons	R6AbstractBullet	False	R6Weapons		False
+R6GrenadeDecal	ok	R6Engine	R6DecalsBase	False	R6Engine	R6DecalsBase	False
+R6GrenadeDescription	pc_only				R6Description		False
+R6GrenadeLauncherCS	xbox_only	R6Weapons		False			
+R6GrenadeLauncherHE	xbox_only	R6Weapons		False			
+R6GrenadeLauncherRP	xbox_only	R6Weapons		False			
+R6GrenadeLauncherSmoke	xbox_only	R6Weapons		False			
+R6GrenadeLight	ok	R6SFX	Light	False	R6SFX	Light	False
+R6GrenadeReticule	pc_only				R6Weapons		False
+R6GrenadeWeapon	ok	R6Weapons		False	R6Weapons		False
+R6HBDeviceDescription	pc_only				R6Description		False
+R6HBSGadget	pc_only				R6Weapons		False
+R6HBSJammerGadget	pc_only				R6Weapons		False
+R6HBSSAJammerGadget	pc_only				R6Weapons		False
+R6HCasualMan01	pc_only				R6Characters		False
+R6HCasualMan02	pc_only				R6Characters		False
+R6HCasualWoman01	pc_only				R6Characters		False
+R6HCasualWoman02	pc_only				R6Characters		False
+R6HNightWatch01	pc_only				R6Characters		False
+R6HNightWatch02	pc_only				R6Characters		False
+R6HNightWatch03	pc_only				R6Characters		False
+R6HOldMan	pc_only				R6Characters		False
+R6HSuit01	pc_only				R6Characters		False
+R6HSuit02	pc_only				R6Characters		False
+R6HUD	ok	R6Game	R6AbstractHUD	False	R6Game	R6AbstractHUD	False
+R6HWorkerAirport01	pc_only				R6Characters		False
+R6HWorkerAirport02	pc_only				R6Characters		False
+R6HWorkerMeat01	pc_only				R6Characters		False
+R6HWorkerMeat02	pc_only				R6Characters		False
+R6HWorkerShip01	pc_only				R6Characters		False
+R6HWorkerShip02	pc_only				R6Characters		False
+R6HardMetalEffect	ok	R6SFX		False	R6SFX		False
+R6HardWoodEffect	ok	R6SFX		False	R6SFX		False
+R6HeatShimmer	xbox_only	Engine		False			
+R6HelicoDust	xbox_only	R6SFX	R6SFX	False			
+R6HelicoSnow	xbox_only	R6SFX	R6SFX	False			
+R6Hostage	ok	R6Engine		False	R6Engine		False
+R6HostageAI	ok	R6Engine		False	R6Engine		False
+R6HostageIcon	pc_only				R6Engine		False
+R6HostageMgr	ok	R6Engine	R6AbstractHostageMgr	False	R6Engine	R6AbstractHostageMgr	False
+R6HostagePawn	pc_only				R6Characters	R6Hostage	False
+R6HostageRescueAdvGame	pc_only				R6Game		False
+R6HostageRescueCoopGame	pc_only				R6Game		False
+R6HostageRescueGame	pc_only				R6Game		False
+R6HostageVoices	ok	R6Engine		False	R6Engine		False
+R6HostageVoices1_M01	xbox_only	R6Engine		False			
+R6HostageVoices1_M02	xbox_only	R6Engine		False			
+R6HostageVoices1_M03	xbox_only	R6Engine		False			
+R6HostageVoices1_M04	xbox_only	R6Engine		False			
+R6HostageVoices1_M06	xbox_only	R6Engine		False			
+R6HostageVoices1_M07	xbox_only	R6Engine		False			
+R6HostageVoices1_M08	xbox_only	R6Engine		False			
+R6HostageVoices1_M10	xbox_only	R6Engine		False			
+R6HostageVoices1_M11	xbox_only	R6Engine		False			
+R6HostageVoices2_M01	xbox_only	R6Engine		False			
+R6HostageVoices2_M02	xbox_only	R6Engine		False			
+R6HostageVoices2_M04	xbox_only	R6Engine		False			
+R6HostageVoices2_M06	xbox_only	R6Engine		False			
+R6HostageVoices2_M08	xbox_only	R6Engine		False			
+R6HostageVoices2_M11	xbox_only	R6Engine		False			
+R6HostageVoicesFemaleBritish	pc_only				R6Engine		False
+R6HostageVoicesFemaleFrench	pc_only				R6Engine		False
+R6HostageVoicesFemaleNorwegian	pc_only				R6Engine		False
+R6HostageVoicesFemalePortuguese	pc_only				R6Engine		False
+R6HostageVoicesFemaleSpanish	pc_only				R6Engine		False
+R6HostageVoicesMaleBritish	pc_only				R6Engine		False
+R6HostageVoicesMaleFrench	pc_only				R6Engine		False
+R6HostageVoicesMaleNorwegian	pc_only				R6Engine		False
+R6HostageVoicesMalePortuguese	pc_only				R6Engine		False
+R6HostageVoicesMaleSpanish	pc_only				R6Engine		False
+R6HudTextures	xbox_only	Engine		False			
+R6IActionObject	pc_only				R6Engine		False
+R6IOAlarmSystem	ok	R6Engine		False	R6Engine		False
+R6IOBomb	ok	R6Engine		False	R6Engine		False
+R6IODevice	ok	R6Engine		False	R6Engine		False
+R6IOObject	ok	R6Engine		False	R6Engine		False
+R6IOProvider	pc_only				R6Engine		False
+R6IORotatingDoor	ok	R6Engine		False	R6Engine		False
+R6IOSelfDetonatingBomb	pc_only				R6Engine		False
+R6IOSlidingWindow	pc_only				R6Engine		False
+R6IOSound	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6ImpactFireGrenade	xbox_only	R6Weapons		False			
+R6ImpactFragGrenade	ok	R6Weapons		False	R6Weapons		False
+R6ImpactSmokeGrenade	xbox_only	R6Weapons		False			
+R6ImpactTearGasGrenade	xbox_only	R6Weapons		False			
+R6InsertionZone	ok	R6Game	R6AbstractInsertionZone	False	R6Game	R6AbstractInsertionZone	False
+R6InstructionSoundVolume	ok	R6Game		False	R6Game		False
+R6InteractionCircumstantialAction	ok	R6Engine		False	R6Engine		False
+R6InteractionInventoryMnu	ok	R6Engine		False	R6Engine		False
+R6InteractionMiniMap	xbox_only	R6Engine	Interaction	False			
+R6InteractionRoseDesVents	ok	R6Engine	Interaction	False	R6Engine	Interaction	False
+R6InteractionTraining	xbox_only	R6Gameplay	Interaction	False			
+R6InteractiveObject	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6InteractiveObjectAbstract	pc_only				R6Abstract	Actor	False
+R6InteractiveObjectAction	ok	R6Engine	Object	False	R6Engine	Object	False
+R6InteractiveObjectActionGoto	ok	R6Engine		False	R6Engine		False
+R6InteractiveObjectActionLookAt	ok	R6Engine		False	R6Engine		False
+R6InteractiveObjectActionLoopAnim	ok	R6Engine		False	R6Engine		False
+R6InteractiveObjectActionLoopRandomAnim	ok	R6Engine		False	R6Engine		False
+R6InteractiveObjectActionPlayAnim	ok	R6Engine		False	R6Engine		False
+R6InteractiveObjectActionToggleDevice	ok	R6Engine		False	R6Engine		False
+R6InteractiveObjectDummy	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6KitDescription	pc_only				R6Description		False
+R6LMGDescription	pc_only				R6Description		False
+R6Ladder	ok	R6Engine	Ladder	False	R6Engine	Ladder	False
+R6LadderCollision	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6LadderVolume	ok	R6Engine	LadderVolume	False	R6Engine	LadderVolume	False
+R6LanServers	pc_only				R6GameService		False
+R6LatentScriptedAction	xbox_only	R6Gameplay		False			
+R6LegendNextPageButton	pc_only				R6Menu	UWindowButton	False
+R6LegendPreviousPageButton	pc_only				R6Menu	UWindowButton	False
+R6LightBeam	xbox_only	Engine		False			
+R6LightBitmapMaterial	xbox_only	Engine		False			
+R6LightProjector	xbox_only	Engine		False			
+R6LimitedSFX	ok	Engine		False	Engine		False
+R6LoiselleVoices	xbox_only	R6Engine		False			
+R6LoneWolfGame	pc_only				R6Game		False
+R6MObjAcceptableCivilianLossesByRainbow	pc_only				R6Game		False
+R6MObjAcceptableCivilianLossesByTerro	pc_only				R6Game		False
+R6MObjAcceptableHostageLossesByRainbow	ok	R6Game		False	R6Game		False
+R6MObjAcceptableHostageLossesByTerro	ok	R6Game		False	R6Game		False
+R6MObjAcceptableLosses	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjAcceptableRainbowLosses	ok	R6Game		False	R6Game		False
+R6MObjCompleteAllAndGoToExtraction	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjDeathmatch	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjFragLimit	xbox_only	R6Game		False			
+R6MObjGoToExtraction	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjGroupMission	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjNeutralizeTerrorist	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjObjectInteraction	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjPreventBombDetonation	ok	R6Game		False	R6Game		False
+R6MObjPreventKillInDepZone	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjRecon	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjRescueHostage	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjTimer	ok	R6Game	R6MissionObjectiveBase	False	R6Game	R6MissionObjectiveBase	False
+R6MObjWaitForEvent	xbox_only	R6Game	R6MissionObjectiveBase	False			
+R6MPGameMenuCom	pc_only				R6Menu	R6GameMenuCom	False
+R6MachineGun	ok	R6Weapons		False	R6Weapons		False
+R6MachinePistolsDescription	pc_only				R6Description		False
+R6Magazine	xbox_only	R6Weapons	R6AbstractGadget	False			
+R6MagazineGadget	pc_only				R6WeaponGadgets	R6AbstractGadget	False
+R6MagmaInteraction	xbox_only	Engine		False			
+R6MagmaInteractionInGame	xbox_only	R6Game	R6MagmaInteraction	False			
+R6MagmaInteractionInGameMP	xbox_only	R6Game	R6MagmaInteraction	False			
+R6MagmaInteractionMain	xbox_only	R6Game	R6MagmaInteraction	False			
+R6MapList	ok	Engine		False	Engine		False
+R6MapListAdversarial	xbox_only	Engine		False			
+R6MapListAdversarialDedicated	xbox_only	Engine		False			
+R6MapListCoop	xbox_only	Engine		False			
+R6MapListCoopDedicated	xbox_only	Engine		False			
+R6MarbleEffect	ok	R6SFX		False	R6SFX		False
+R6MarbleImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6MatineeActor	pc_only				R6Engine		False
+R6MatineeAttach	pc_only				R6Engine	Object	False
+R6MatineeHostage	pc_only				R6Engine		False
+R6MatineePawn	pc_only				R6Engine		False
+R6MatineeRainbow	pc_only				R6Engine		False
+R6MatineeTerrorist	pc_only				R6Engine		False
+R6MeatEffect	xbox_only	R6SFX		False			
+R6Menu3DViewOnOffButton	pc_only				R6Menu	R6WindowStayDownButton	False
+R6MenuActionButtonItem	pc_only				R6Menu	R6WindowListButtonItem	False
+R6MenuActionMenu	pc_only				R6Menu		False
+R6MenuActionPointMenu	pc_only				R6Menu		False
+R6MenuActionTypeButtonItem	pc_only				R6Menu	R6WindowListButtonItem	False
+R6MenuAdvFilters	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuArmpatchSelect	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuAssignAllButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuBriefingSpeakerWidget	pc_only				R6Menu	UWindowWindow	False
+R6MenuButtonsDefines	pc_only				R6Menu	UWindowWindow	False
+R6MenuCDKeyManager	pc_only				R6Menu	UWindowWindow	False
+R6MenuCamFloorDownButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuCamFloorUpButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuCamTurnClockwiseButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuCamTurnCounterClockwiseButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuCamZoomInButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuCamZoomOutButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuCampaignDescription	pc_only				R6Menu	UWindowWindow	False
+R6MenuCarreerOperative	pc_only				R6Menu	UWindowWindow	False
+R6MenuCarreerStats	pc_only				R6Menu	UWindowWindow	False
+R6MenuCredits	pc_only				R6Menu	UWindowListControl	False
+R6MenuCreditsWidget	pc_only				R6Menu		False
+R6MenuCustomMissionNbTerroSelect	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuCustomMissionWidget	pc_only				R6Menu		False
+R6MenuDebriefNavBar	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuDebriefingWidget	pc_only				R6Menu		False
+R6MenuDelNodeBar	pc_only				R6Menu	UWindowWindow	False
+R6MenuDiffCustomMissionSelect	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuDynTeamListsControl	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuEquipmentAnchorButtons	pc_only				R6Menu	UWindowDialogControl	False
+R6MenuEquipmentDetailControl	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuEquipmentSelectControl	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuEscObjectives	pc_only				R6Menu	UWindowWindow	False
+R6MenuExecuteWidget	pc_only				R6Menu		False
+R6MenuFramePopup	pc_only				R6Menu	R6WindowFramedWindow	False
+R6MenuGearArmor	pc_only				R6Menu	UWindowDialogControl	False
+R6MenuGearGadget	pc_only				R6Menu	UWindowDialogControl	False
+R6MenuGearPrimaryWeapon	pc_only				R6Menu	UWindowDialogControl	False
+R6MenuGearSecondaryWeapon	pc_only				R6Menu	UWindowDialogControl	False
+R6MenuGearWidget	pc_only				R6Menu		False
+R6MenuHelpTextBar	pc_only				R6Menu	UWindowWindow	False
+R6MenuHelpTextFrameBar	pc_only				R6Menu	UWindowWindow	False
+R6MenuHelpWindow	pc_only				R6Menu	R6WindowSimpleFramedWindowExt	False
+R6MenuInGameEsc	pc_only				R6Menu		False
+R6MenuInGameEscSinglePlayerNavBar	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuInGameInstructionWidget	pc_only				R6Menu		False
+R6MenuInGameMultiPlayerRootWindow	pc_only				R6Menu	R6WindowRootWindow	False
+R6MenuInGameOperativeSelectorWidget	pc_only				R6Menu		False
+R6MenuInGameRootWindow	pc_only				R6Menu	R6WindowRootWindow	False
+R6MenuInGameWritableMapWidget	pc_only				R6Menu		False
+R6MenuIntelRadioArea	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuIntelWidget	pc_only				R6Menu		False
+R6MenuLaptopWidget	pc_only				R6Menu		False
+R6MenuLegendButton	pc_only				R6Menu	R6WindowStayDownButton	False
+R6MenuLegendItem	pc_only				R6Menu	R6WindowListButtonItem	False
+R6MenuLegendPage	pc_only				R6Menu		False
+R6MenuLegendPageActions	pc_only				R6Menu		False
+R6MenuLegendPageInteractive	pc_only				R6Menu		False
+R6MenuLegendPageObject	pc_only				R6Menu		False
+R6MenuLegendPageROE	pc_only				R6Menu		False
+R6MenuLegendPageWPDesc	pc_only				R6Menu		False
+R6MenuLight	ok	R6Engine	Light	False	R6Engine	Light	False
+R6MenuListActionButton	pc_only				R6Menu		False
+R6MenuListActionTypeButton	pc_only				R6Menu		False
+R6MenuListModeButton	pc_only				R6Menu		False
+R6MenuListSpeedButton	pc_only				R6Menu		False
+R6MenuLoadPlan	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuMPAdvEquipmentDetailControl	pc_only				R6Menu		False
+R6MenuMPAdvEquipmentSelectControl	pc_only				R6Menu		False
+R6MenuMPAdvGearGadget	pc_only				R6Menu		False
+R6MenuMPAdvGearPrimaryWeapon	pc_only				R6Menu		False
+R6MenuMPAdvGearSecondaryWeapon	pc_only				R6Menu		False
+R6MenuMPAdvGearWidget	pc_only				R6Menu		False
+R6MenuMPArmor	pc_only				R6Menu	UWindowDialogControl	False
+R6MenuMPButServerList	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuMPCountDown	pc_only				R6Menu	UWindowWindow	False
+R6MenuMPCreateGameTab	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuMPCreateGameTabAdvOptions	pc_only				R6Menu		False
+R6MenuMPCreateGameTabKitRest	pc_only				R6Menu		False
+R6MenuMPCreateGameTabOptions	pc_only				R6Menu		False
+R6MenuMPCreateGameWidget	pc_only				R6Menu		False
+R6MenuMPInGameEsc	pc_only				R6Menu		False
+R6MenuMPInGameEscNavBar	pc_only				R6Menu		False
+R6MenuMPInGameHelpBar	pc_only				R6Menu		False
+R6MenuMPInGameMsgDefensive	pc_only				R6Menu		False
+R6MenuMPInGameMsgOffensive	pc_only				R6Menu		False
+R6MenuMPInGameMsgReply	pc_only				R6Menu		False
+R6MenuMPInGameMsgStatus	pc_only				R6Menu		False
+R6MenuMPInGameNavBar	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuMPInGameObj	pc_only				R6Menu		False
+R6MenuMPInGameRecMessages	pc_only				R6Menu		False
+R6MenuMPInGameVote	pc_only				R6Menu		False
+R6MenuMPInterHeader	pc_only				R6Menu	UWindowWindow	False
+R6MenuMPInterWidget	pc_only				R6Menu		False
+R6MenuMPJoinTeamWidget	pc_only				R6Menu		False
+R6MenuMPManageTab	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuMPMenuTab	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuMPRestKitMain	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuMPRestKitSub	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuMPServerOption	pc_only				R6Menu		False
+R6MenuMPTeamBar	pc_only				R6Menu	UWindowWindow	False
+R6MenuMainWidget	pc_only				R6Menu		False
+R6MenuMapList	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuMapListExt	pc_only				R6Menu		False
+R6MenuMissionDescription	pc_only				R6Menu	UWindowBitmap	False
+R6MenuModeButtonItem	pc_only				R6Menu	R6WindowListButtonItem	False
+R6MenuModeMenu	pc_only				R6Menu		False
+R6MenuMultiPlayerWidget	pc_only				R6Menu		False
+R6MenuNavigationBar	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuNonUbiWidget	pc_only				R6Menu		False
+R6MenuObjectiveLabel	pc_only				R6Menu	UWindowWindow	False
+R6MenuOperativeBio	pc_only				R6Menu	UWindowWindow	False
+R6MenuOperativeDetailControl	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuOperativeDetailRadioArea	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuOperativeHistory	pc_only				R6Menu	UWindowWindow	False
+R6MenuOperativeSkills	pc_only				R6Menu	UWindowWindow	False
+R6MenuOperativeSkillsBitmap	pc_only				R6Menu	UWindowBitmap	False
+R6MenuOperativeSkillsLabel	pc_only				R6Menu	R6WindowTextLabel	False
+R6MenuOperativeStats	pc_only				R6Menu	UWindowWindow	False
+R6MenuOptionsControls	pc_only				R6Menu		False
+R6MenuOptionsGame	pc_only				R6Menu		False
+R6MenuOptionsGraphic	pc_only				R6Menu		False
+R6MenuOptionsHud	pc_only				R6Menu		False
+R6MenuOptionsMODS	pc_only				R6Menu		False
+R6MenuOptionsMODSExt	pc_only				R6Menu		False
+R6MenuOptionsMapKeys	pc_only				R6Menu	UWindowDialogControl	False
+R6MenuOptionsMulti	pc_only				R6Menu		False
+R6MenuOptionsPatchService	pc_only				R6Menu		False
+R6MenuOptionsSound	pc_only				R6Menu		False
+R6MenuOptionsTab	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuOptionsWidget	pc_only				R6Menu		False
+R6MenuPlanningBar	pc_only				R6Menu	UWindowWindow	False
+R6MenuPlanningWidget	pc_only				R6Menu		False
+R6MenuPopUpStayDownButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuPopupListButton	pc_only				R6Menu	R6WindowListRadioButton	False
+R6MenuQuit	pc_only				R6Menu		False
+R6MenuRSLookAndFeel	pc_only				R6Menu	R6WindowLookAndFeel	False
+R6MenuRootWindow	pc_only				R6Menu	R6WindowRootWindow	False
+R6MenuSavePlan	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuSimpleWindow	pc_only				R6Menu	UWindowWindow	False
+R6MenuSinglePlayerCampaignCreate	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuSinglePlayerCampaignSelect	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuSinglePlayerWidget	pc_only				R6Menu		False
+R6MenuSingleTeamBar	pc_only				R6Menu	UWindowDialogControl	False
+R6MenuSkinsSelection	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuSpeedButtonItem	pc_only				R6Menu	R6WindowListButtonItem	False
+R6MenuSpeedMenu	pc_only				R6Menu		False
+R6MenuTeamBar	pc_only				R6Menu	UWindowWindow	False
+R6MenuTeamButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuTeamDisplayButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuTimeLineBar	pc_only				R6Menu	UWindowWindow	False
+R6MenuTimeLineGotoFirst	pc_only				R6Menu	R6WindowButton	False
+R6MenuTimeLineGotoLast	pc_only				R6Menu	R6WindowButton	False
+R6MenuTimeLineLock	pc_only				R6Menu	R6WindowButton	False
+R6MenuTimeLineNext	pc_only				R6Menu	R6WindowButton	False
+R6MenuTimeLinePlay	pc_only				R6Menu	R6WindowButton	False
+R6MenuTimeLinePrevious	pc_only				R6Menu	R6WindowButton	False
+R6MenuTrainingWidget	pc_only				R6Menu		False
+R6MenuUbiComModsWidget	pc_only				R6Menu		False
+R6MenuUbiComWidget	pc_only				R6Menu		False
+R6MenuVideo	pc_only				R6Menu	UWindowWindow	False
+R6MenuViewCamBar	pc_only				R6Menu	UWindowWindow	False
+R6MenuWPDeleteAllButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuWPDeleteAllTeamButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuWPDeleteButton	pc_only				R6Menu	R6WindowButton	False
+R6MenuWeaponDetailRadioArea	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MenuWeaponStats	pc_only				R6Menu	UWindowWindow	False
+R6MenuWidget	pc_only				R6Menu	UWindowDialogClientWindow	False
+R6MetalFenceEffect	ok	R6SFX		False	R6SFX		False
+R6MetalImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6MiniScopeGadget	pc_only				R6WeaponGadgets	R6AbstractGadget	False
+R6MissionDescription	ok	Engine	Object	False	Engine	Object	False
+R6MissionGame	pc_only				R6Game		False
+R6MissionObjectiveBase	ok	Engine	Object	False	Engine	Object	False
+R6MissionObjectiveMgr	ok	R6Abstract	Actor	False	R6Abstract	Actor	False
+R6MissionRoster	pc_only				R6Game	Object	False
+R6Mod	pc_only				Engine	Object	False
+R6ModConfig	pc_only				Engine	Object	False
+R6ModGSInfo	pc_only				R6GameService	Object	False
+R6ModMgr	pc_only				Engine	Object	False
+R6MolotovFire	xbox_only	R6SFX	R6SFX	False			
+R6MolotovGadget	xbox_only	R6Weapons		False			
+R6MolotovGrenade	xbox_only	R6Weapons		False			
+R6MolotovGrenadeEffect	xbox_only	R6SFX	R6SFX	False			
+R6MorphMeshActor	pc_only				Engine		False
+R6MultiCommonVoices	pc_only				R6Engine		False
+R6MultiCoopMemberVoices	pc_only				R6Engine		False
+R6MultiCoopPlayerVoices1	pc_only				R6Engine		False
+R6MultiCoopPlayerVoices2	pc_only				R6Engine		False
+R6MultiCoopPlayerVoices3	pc_only				R6Engine		False
+R6MultiCoopVoices	pc_only				R6Engine		False
+R6MultiPlayerGameInfo	ok	R6Game		False	R6Game		False
+R6MultiPurposeVolume	xbox_only	Engine		False			
+R6MuzzleFlash12Gauge	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6MuzzleFlash50M33	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6MuzzleFlash556mm	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6MuzzleFlash762mm	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6MuzzleFlash9mm	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6MuzzleFlashSub	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6MuzzleGadget	pc_only				R6WeaponGadgets	R6AbstractGadget	False
+R6MuzzleLight	pc_only				R6Weapons	Light	False
+R6NightVision	pc_only				R6Engine	StaticMeshActor	False
+R6NoRules	ok	R6Game		False	R6Game		False
+R6NoiseMgr	ok	R6Game	R6AbstractNoiseMgr	False	R6Game	R6AbstractNoiseMgr	False
+R6ObjectiveIcon	pc_only				R6Engine		False
+R6Operative	pc_only				R6Game	Object	False
+R6Operative1	pc_only				R6Game		False
+R6Operative10	pc_only				R6Game		False
+R6Operative11	pc_only				R6Game		False
+R6Operative12	pc_only				R6Game		False
+R6Operative13	pc_only				R6Game		False
+R6Operative14	pc_only				R6Game		False
+R6Operative15	pc_only				R6Game		False
+R6Operative16	pc_only				R6Game		False
+R6Operative17	pc_only				R6Game		False
+R6Operative18	pc_only				R6Game		False
+R6Operative19	pc_only				R6Game		False
+R6Operative2	pc_only				R6Game		False
+R6Operative20	pc_only				R6Game		False
+R6Operative21	pc_only				R6Game		False
+R6Operative22	pc_only				R6Game		False
+R6Operative23	pc_only				R6Game		False
+R6Operative24	pc_only				R6Game		False
+R6Operative25	pc_only				R6Game		False
+R6Operative26	pc_only				R6Game		False
+R6Operative27	pc_only				R6Game		False
+R6Operative28	pc_only				R6Game		False
+R6Operative29	pc_only				R6Game		False
+R6Operative3	pc_only				R6Game		False
+R6Operative4	pc_only				R6Game		False
+R6Operative5	pc_only				R6Game		False
+R6Operative6	pc_only				R6Game		False
+R6Operative7	pc_only				R6Game		False
+R6Operative8	pc_only				R6Game		False
+R6Operative9	pc_only				R6Game		False
+R6OperativeSelectorItem	pc_only				R6Menu	UWindowDialogControl	False
+R6PackageWeaponsList	xbox_only	Engine	Object	False			
+R6PathFlag	pc_only				R6Game	R6ReferenceIcons	False
+R6PatrolCap	xbox_only	R6Characters		False			
+R6Pawn	super_differs	R6Engine	Pawn	False	R6Engine	R6AbstractPawn	False
+R6PawnReplicationInfo	ok	Engine		False	Engine		False
+R6PhosphorusGrenade	xbox_only	R6Weapons		False			
+R6PhosphorusGrenadeEffect	xbox_only	R6SFX	R6SFX	False			
+R6PianoEffect	ok	R6SFX		False	R6SFX		False
+R6PianoImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6PilotGasMask	pc_only				R6Engine		False
+R6PilotNightVision	pc_only				R6Engine		False
+R6Pistol	ok	R6Weapons		False	R6Weapons		False
+R6PistolsDescription	pc_only				R6Description		False
+R6PlanningBreach	pc_only				R6Game	R6ReferenceIcons	False
+R6PlanningCtrl	pc_only				R6Game	PlayerController	False
+R6PlanningGrenade	pc_only				R6Game	R6ReferenceIcons	False
+R6PlanningHUD	pc_only				R6Game	HUD	False
+R6PlanningInfo	pc_only				R6Game	R6AbstractPlanningInfo	False
+R6PlanningPawn	pc_only				R6Game	R6Pawn	False
+R6PlanningPlayerInput	pc_only				R6Game	PlayerInput	False
+R6PlanningRangeFragGrenade	pc_only				R6Game		False
+R6PlanningRangeGrenade	pc_only				R6Game	R6ReferenceIcons	False
+R6PlanningSnipe	pc_only				R6Game	R6ReferenceIcons	False
+R6PlantEffect_01	ok	R6SFX	R6WallHit	False	R6SFX	R6WallHit	False
+R6PlantImpact_01	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6PlasticStoreEffect	xbox_only	R6SFX		False			
+R6PlasticStoreImpact	xbox_only	R6SFX	R6SFX	False			
+R6PlatreEffect	ok	R6SFX		False	R6SFX		False
+R6PlatreImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6PlayAnim	pc_only				R6Engine	Object	False
+R6PlayerCampaign	pc_only				R6Game	Object	False
+R6PlayerController	ok	R6Engine	PlayerController	False	R6Engine	PlayerController	False
+R6PlayerCustomMission	pc_only				R6Game	Object	False
+R6PlayerInput	ok	R6Engine	PlayerInput	False	R6Engine	PlayerInput	False
+R6PlushEffect	ok	R6SFX		False	R6SFX		False
+R6PlushImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6PracticeModeGame	ok	R6Game		False	R6Game		False
+R6PreRecordedMsgVoices	pc_only				R6Engine		False
+R6PreloadClass	xbox_only	R6Game	Object	False			
+R6PriceVoices	xbox_only	R6Engine		False			
+R6PrimaryWeaponDescription	pc_only				R6Description		False
+R6PumpShotgun	ok	R6Weapons		False	R6Weapons		False
+R6RHeavyCamoHelmet	pc_only				R6Characters		False
+R6RHeavyDesertCamoHelmet	pc_only				R6Characters		False
+R6RHeavyHelmet	pc_only				R6Characters		False
+R6RHeavyWinterCamoHelmet	pc_only				R6Characters		False
+R6RHeavyWinterHelmet	pc_only				R6Characters		False
+R6RHelmet	super_differs	R6Characters	StaticMeshActor	False	R6Characters	R6AbstractHelmet	False
+R6RMediumCamoHelmet	pc_only				R6Characters		False
+R6RMediumDesertCamoHelmet	pc_only				R6Characters		False
+R6RMediumHelmet	pc_only				R6Characters		False
+R6RMediumWinterHelmet	pc_only				R6Characters		False
+R6RPilotHelmet	pc_only				R6Characters		False
+R6RagDoll	pc_only				R6Engine	R6AbstractCorpse	False
+R6RainEmitter	xbox_only	R6SFX	R6SFX	False			
+R6Rainbow	ok	R6Engine		False	R6Engine		False
+R6RainbowAI	ok	R6Engine		False	R6Engine		False
+R6RainbowChavez	xbox_only	R6Characters		False			
+R6RainbowChavezWinter	xbox_only	R6Characters		False			
+R6RainbowCoverSpot	xbox_only	Engine		False			
+R6RainbowHeavy	pc_only				R6Characters		False
+R6RainbowHeavyBlue	pc_only				R6Characters		False
+R6RainbowHeavyBlueCamo	pc_only				R6Characters		False
+R6RainbowHeavyDesertCamo	pc_only				R6Characters		False
+R6RainbowHeavyEuro	pc_only				R6Characters		False
+R6RainbowHeavyGreen	pc_only				R6Characters		False
+R6RainbowHeavyGreenCamo	pc_only				R6Characters		False
+R6RainbowHeavyGreyCamo	pc_only				R6Characters		False
+R6RainbowHeavyTan	pc_only				R6Characters		False
+R6RainbowHeavyWinter	pc_only				R6Characters		False
+R6RainbowHeavyWinterCamo	pc_only				R6Characters		False
+R6RainbowLight	pc_only				R6Characters		False
+R6RainbowLightBlue	pc_only				R6Characters		False
+R6RainbowLightBlueCamo	pc_only				R6Characters		False
+R6RainbowLightDesertCamo	pc_only				R6Characters		False
+R6RainbowLightEuro	pc_only				R6Characters		False
+R6RainbowLightGreen	pc_only				R6Characters		False
+R6RainbowLightGreenCamo	pc_only				R6Characters		False
+R6RainbowLightGreyCamo	pc_only				R6Characters		False
+R6RainbowLightTan	pc_only				R6Characters		False
+R6RainbowLightWinter	pc_only				R6Characters		False
+R6RainbowLightWinterCamo	pc_only				R6Characters		False
+R6RainbowLoiselle	xbox_only	R6Characters		False			
+R6RainbowLoiselleWinter	xbox_only	R6Characters		False			
+R6RainbowMedium	pc_only				R6Characters		False
+R6RainbowMediumBlue	pc_only				R6Characters		False
+R6RainbowMediumBlueCamo	pc_only				R6Characters		False
+R6RainbowMediumDesertCamo	pc_only				R6Characters		False
+R6RainbowMediumEuro	pc_only				R6Characters		False
+R6RainbowMediumGreen	pc_only				R6Characters		False
+R6RainbowMediumGreenCamo	pc_only				R6Characters		False
+R6RainbowMediumGreyCamo	pc_only				R6Characters		False
+R6RainbowMediumTan	pc_only				R6Characters		False
+R6RainbowMediumWinter	pc_only				R6Characters		False
+R6RainbowMediumWinterCamo	pc_only				R6Characters		False
+R6RainbowMemberVoices	pc_only				R6Engine		False
+R6RainbowOtherTeamVoices	pc_only				R6Engine		False
+R6RainbowOtherTeamVoices1	pc_only				R6Engine		False
+R6RainbowOtherTeamVoices2	pc_only				R6Engine		False
+R6RainbowPawn	ok	R6Characters	R6Rainbow	False	R6Characters	R6Rainbow	False
+R6RainbowPilot	pc_only				R6Characters		False
+R6RainbowPlayerVoices	pc_only				R6Engine		False
+R6RainbowPrice	xbox_only	R6Characters		False			
+R6RainbowPriceWinter	xbox_only	R6Characters		False			
+R6RainbowStartInfo	pc_only				Engine		False
+R6RainbowTeam	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6RainbowTrigger	xbox_only	R6Gameplay		False			
+R6RainbowVoices	xbox_only	R6Engine		False			
+R6RainbowWeber	xbox_only	R6Characters		False			
+R6RainbowWeberWinter	xbox_only	R6Characters		False			
+R6ReconCoopGame	pc_only				R6Game		False
+R6ReconGame	pc_only				R6Game		False
+R6RedFlare	xbox_only	R6SFX	R6SFX	False			
+R6ReferenceIcons	pc_only				R6Engine	Actor	False
+R6RemoteCharge	pc_only				R6Weapons	R6AbstractGadget	False
+R6RemoteChargeGadget	pc_only				R6Weapons		False
+R6RemoteChargeUnit	ok	R6Weapons		False	R6Weapons		False
+R6ResonMetalEffect	ok	R6SFX		False	R6SFX		False
+R6Reticule	pc_only				R6Weapons	Actor	False
+R6RetiredOperative	pc_only				R6Game		False
+R6RifleReticule	pc_only				R6Weapons		False
+R6Rocket	xbox_only	R6Weapons		False			
+R6RocketEffect	xbox_only	R6SFX	R6SFX	False			
+R6RocketLauncher	xbox_only	R6Engine	Actor	False			
+R6RookieAssault	pc_only				R6Game		False
+R6RookieDemolitions	pc_only				R6Game		False
+R6RookieElectronics	pc_only				R6Game		False
+R6RookieRecon	pc_only				R6Game		False
+R6RookieSniper	pc_only				R6Game		False
+R6RopeActor	xbox_only	Engine		False			
+R6SAHeartBeatJammer	pc_only				R6Engine		False
+R6SBAttachment	xbox_only	Engine		False			
+R6SBChainActor	xbox_only	R6Engine		False			
+R6SBPatchActor	xbox_only	R6Engine	R6SoftBodyActor	False			
+R6SBRopeActor	xbox_only	R6Engine	R6SoftBodyActor	False			
+R6SBStripDoorActor	xbox_only	R6Engine		False			
+R6SFX	ok	Engine		False	Engine		False
+R6SFXWallHit	ok	R6SFX	R6WallHit	False	R6SFX	R6WallHit	False
+R6SandBagEffect	ok	R6SFX		False	R6SFX		False
+R6SandBagImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6ScopeGadget	pc_only				R6WeaponGadgets	R6AbstractGadget	False
+R6Scout	xbox_only	R6Engine		False			
+R6ScriptedAction	xbox_only	R6Gameplay	Object	False			
+R6ScriptedController	xbox_only	R6Gameplay	R6TerroristAI	False			
+R6ScriptedEvent	xbox_only	R6Gameplay		False			
+R6ScriptedSequence	xbox_only	R6Gameplay	AIScript	False			
+R6SecondaryWeaponDescription	pc_only				R6Description		False
+R6ServerInfo	ok	Engine	Object	False	Engine	Object	False
+R6ServerList	pc_only				R6GameService	R6AbstractGameService	False
+R6ShadowProjector	pc_only				R6Engine	Projector	False
+R6SharpShooterGame	xbox_only	R6Game		False			
+R6SheetMetalEffect	ok	R6SFX		False	R6SFX		False
+R6SheetMetalImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Shell	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Shell10mmAuto	ok	R6SFX		False	R6SFX		False
+R6Shell12GaugeBuck	ok	R6SFX		False	R6SFX		False
+R6Shell12GaugeSlug	ok	R6SFX		False	R6SFX		False
+R6Shell357calMagnum	ok	R6SFX		False	R6SFX		False
+R6Shell40calAuto	ok	R6SFX		False	R6SFX		False
+R6Shell45calAuto	ok	R6SFX		False	R6SFX		False
+R6Shell50calM33	ok	R6SFX		False	R6SFX		False
+R6Shell50calPistol	ok	R6SFX		False	R6SFX		False
+R6Shell545mm7N6	ok	R6SFX		False	R6SFX		False
+R6Shell556mmNATO	ok	R6SFX		False	R6SFX		False
+R6Shell57mm	ok	R6SFX		False	R6SFX		False
+R6Shell762mmNATO	ok	R6SFX		False	R6SFX		False
+R6Shell762mmNATO_B	xbox_only	R6SFX		False			
+R6Shell762mmm43	ok	R6SFX		False	R6SFX		False
+R6Shell765mmAuto	ok	R6SFX		False	R6SFX		False
+R6Shell9mmParabellum	ok	R6SFX		False	R6SFX		False
+R6Shell9mmSP6	ok	R6SFX		False	R6SFX		False
+R6Shell9x21mmR	ok	R6SFX		False	R6SFX		False
+R6Shotgun	ok	R6Weapons		False	R6Weapons		False
+R6ShotgunDescription	pc_only				R6Description		False
+R6SilencerGadget	pc_only				R6WeaponGadgets	R6AbstractGadget	False
+R6SmokeCloud	ok	R6Weapons	Actor	False	R6Weapons	Actor	False
+R6SmokeEmitter_01	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6SmokeEmitter_01Small	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6SmokeEmitter_02	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6SmokeExtraction	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6SmokeFrigo	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6SmokeGrenade	ok	R6Weapons		False	R6Weapons		False
+R6SmokeGrenadeEffect	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6SmokeGrenadeEffectLOW	pc_only				R6SFX	R6SFX	False
+R6SmokeGrenadeGadget	pc_only				R6Weapons		False
+R6SmokeGrenadeLauncherEffect	xbox_only	R6SFX	R6SFX	False			
+R6SmokeTrail	xbox_only	R6SFX	R6SFX	False			
+R6SniperDescription	pc_only				R6Description		False
+R6SniperReticule	pc_only				R6Weapons		False
+R6SniperRifle	ok	R6Weapons		False	R6Weapons		False
+R6SnowEffect	ok	R6SFX		False	R6SFX		False
+R6SnowEmitter	ok	R6SFX	R6WeatherEmitter	False	R6SFX	R6WeatherEmitter	False
+R6SnowEmitter2	ok	R6SFX	R6WeatherEmitter	False	R6SFX	R6WeatherEmitter	False
+R6SnowEmitter3	ok	R6SFX	R6WeatherEmitter	False	R6SFX	R6WeatherEmitter	False
+R6SnowEmitter4	ok	R6SFX	R6WeatherEmitter	False	R6SFX	R6WeatherEmitter	False
+R6SnowEmitter5	xbox_only	R6SFX	R6WeatherEmitter	False			
+R6SnowFootStep	ok	R6SFX	R6FootStep	False	R6SFX	R6FootStep	False
+R6SnowImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6SoftBodyActor	xbox_only	Engine		False			
+R6SoundReplicationInfo	super_differs	R6Engine	R6AbstractSoundReplicationInfo	False	R6Engine	Actor	False
+R6SoundVolume	ok	R6Game	Volume	False	R6Game	Volume	False
+R6SquadDeathmatch	pc_only				R6Game		False
+R6SquadTeamDeathmatch	pc_only				R6Game		False
+R6StairOrientation	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6StairVolume	ok	R6Engine	PhysicsVolume	False	R6Engine	PhysicsVolume	False
+R6Stairs	ok	R6Engine	NavigationPoint	False	R6Engine	NavigationPoint	False
+R6StartGameInfo	pc_only				Engine		False
+R6Steam	pc_only				R6SFX	R6SFX	False
+R6StockingCap	xbox_only	R6Characters		False			
+R6StoryModeGame	ok	R6Game		False	R6Game		False
+R6SubActionAnimSequence	pc_only				R6Engine	MatSubAction	False
+R6SubActionLookAt	pc_only				R6Engine	MatSubAction	False
+R6SubGunDescription	pc_only				R6Description		False
+R6SubMachineGun	ok	R6Weapons		False	R6Weapons		False
+R6TBusiness01	ok	R6Characters		False	R6Characters		False
+R6TBusiness02	ok	R6Characters		False	R6Characters		False
+R6TBusiness03	pc_only				R6Characters		False
+R6TBusiness04	pc_only				R6Characters		False
+R6TBusinessARM	xbox_only	R6Characters		False			
+R6TDrug1	ok	R6Characters		False	R6Characters		False
+R6TDrug2	pc_only				R6Characters		False
+R6TGospic	pc_only				R6Characters		False
+R6TGutierrez	pc_only				R6Characters		False
+R6THeadAttachment	ok	R6Engine	StaticMeshActor	False	R6Engine	StaticMeshActor	False
+R6TMilitant01	ok	R6Characters		False	R6Characters		False
+R6TMilitant02	ok	R6Characters		False	R6Characters		False
+R6TMilitant03	pc_only				R6Characters		False
+R6TMilitant04	pc_only				R6Characters		False
+R6TParaMilitary13	pc_only				R6Characters		False
+R6TParamilitary01	ok	R6Characters		False	R6Characters		False
+R6TParamilitary02	ok	R6Characters		False	R6Characters		False
+R6TParamilitary03	ok	R6Characters		False	R6Characters		False
+R6TParamilitary04	ok	R6Characters		False	R6Characters		False
+R6TParamilitary05	pc_only				R6Characters		False
+R6TParamilitary06	pc_only				R6Characters		False
+R6TParamilitary07	pc_only				R6Characters		False
+R6TParamilitary08	pc_only				R6Characters		False
+R6TParamilitary09	pc_only				R6Characters		False
+R6TParamilitary10	pc_only				R6Characters		False
+R6TParamilitary11	pc_only				R6Characters		False
+R6TParamilitary12	pc_only				R6Characters		False
+R6TSkinhead1	ok	R6Characters		False	R6Characters		False
+R6TSkinhead2	pc_only				R6Characters		False
+R6TToxic1	ok	R6Characters		False	R6Characters		False
+R6TTropical1	ok	R6Characters		False	R6Characters		False
+R6TTropical2	ok	R6Characters		False	R6Characters		False
+R6TTropical3	pc_only				R6Characters		False
+R6TTropical4	pc_only				R6Characters		False
+R6TacticalGlowLight	ok	R6WeaponGadgets	R6GlowLight	False	R6WeaponGadgets	R6GlowLight	False
+R6TacticalLightGadget	ok	R6WeaponGadgets	R6AbstractGadget	False	R6WeaponGadgets	R6AbstractGadget	False
+R6TeamBomb	pc_only				R6Game		False
+R6TeamDeathMatchGame	ok	R6Game		False	R6Game		False
+R6TeamMemberReplicationInfo	ok	R6Engine	Actor	False	R6Engine	Actor	False
+R6TeamStartInfo	pc_only				Engine		False
+R6TearGasGrenade	ok	R6Weapons		False	R6Weapons		False
+R6TearGasGrenadeGadget	pc_only				R6Weapons		False
+R6TearsGazGrenadeEffect	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Terrorist	ok	R6Engine		False	R6Engine		False
+R6TerroristAI	ok	R6Engine		False	R6Engine		False
+R6TerroristHuntCoopGame	pc_only				R6Game		False
+R6TerroristHuntGame	ok	R6Game		False	R6Game		False
+R6TerroristIcon	pc_only				R6Engine		False
+R6TerroristMgr	ok	R6Engine	R6AbstractTerroristMgr	False	R6Engine	R6AbstractTerroristMgr	False
+R6TerroristPawn	ok	R6Characters	R6Terrorist	False	R6Characters	R6Terrorist	False
+R6TerroristVoices	ok	R6Engine		False	R6Engine		False
+R6TerroristVoicesArab1	xbox_only	R6Engine		False			
+R6TerroristVoicesArab2	xbox_only	R6Engine		False			
+R6TerroristVoicesArab3	xbox_only	R6Engine		False			
+R6TerroristVoicesArab4	xbox_only	R6Engine		False			
+R6TerroristVoicesGerman1	pc_only				R6Engine		False
+R6TerroristVoicesGerman2	pc_only				R6Engine		False
+R6TerroristVoicesPortuguese	pc_only				R6Engine		False
+R6TerroristVoicesSpanish1	ok	R6Engine		False	R6Engine		False
+R6TerroristVoicesSpanish2	ok	R6Engine		False	R6Engine		False
+R6TerroristVoicesSpanish3	xbox_only	R6Engine		False			
+R6TerroristVoicesSpanish4	xbox_only	R6Engine		False			
+R6TextureTrigger	ok	R6Engine	Trigger	False	R6Engine	Trigger	False
+R6TexturesManager	xbox_only	Engine	Object	False			
+R6ThermalScopeGadget	pc_only				R6WeaponGadgets	R6AbstractGadget	False
+R6TrainingController	xbox_only	R6Gameplay	R6PlayerController	False			
+R6TrainingDoor	xbox_only	R6Gameplay	R6IORotatingDoor	False			
+R6TrainingMgr	pc_only				R6Game		False
+R6TrainingPanel	ok	R6Engine	Mover	False	R6Engine	Mover	False
+R6TrainingTextures	xbox_only	Engine		False			
+R6Trigger	xbox_only	R6Gameplay	Trigger	False			
+R6TriggerDamage	xbox_only	R6Gameplay		False			
+R6UPackageMgr	pc_only				Engine	Object	False
+R6VoiceChatGameplayManager	xbox_only	R6Engine	XLVoiceChatManagerInterface2	False			
+R6Voices	ok	R6Engine	Object	False	R6Engine	Object	False
+R6WReticule	pc_only				R6Weapons		False
+R6WallHit	ok	Engine		False	Engine		False
+R6WaterEffect	ok	R6SFX		False	R6SFX		False
+R6WaterFootStep	ok	R6SFX	R6FootStep	False	R6SFX	R6FootStep	False
+R6WaterImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6WaterTank	xbox_only	R6SFX	R6SFX	False			
+R6WaterVolume	pc_only				R6Game		False
+R6WeaponGadgetDescription	pc_only				R6Description		False
+R6WeaponGadgetMesh	pc_only				R6WeaponGadgets	Actor	False
+R6Weapons	ok	R6Weapons	R6AbstractWeapon	False	R6Weapons	R6AbstractWeapon	False
+R6WeaponsManager	xbox_only	Engine	Object	False			
+R6WeatherEmitter	ok	Engine		False	Engine		False
+R6WeatherVolume	pc_only				R6Game		False
+R6WeberVoices	xbox_only	R6Engine		False			
+R6WhitePlastic	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6Window3DButton	pc_only				R6Menu	UWindowButton	False
+R6WindowArea	pc_only				R6Window	UWindowDialogClientWindow	False
+R6WindowBitMap	pc_only				R6Window	UWindowBitmap	False
+R6WindowButton	pc_only				R6Window	UWindowButton	False
+R6WindowButtonAndEditBox	pc_only				R6Window		False
+R6WindowButtonBox	pc_only				R6Window	UWindowButton	False
+R6WindowButtonExt	pc_only				R6Window	UWindowButton	False
+R6WindowButtonGear	pc_only				R6Window		False
+R6WindowButtonMPInGame	pc_only				R6Menu	R6WindowButton	False
+R6WindowButtonMainMenu	pc_only				R6Menu	UWindowButton	False
+R6WindowButtonMultiMenu	pc_only				R6Menu	R6WindowButton	False
+R6WindowButtonOptions	pc_only				R6Menu	R6WindowButton	False
+R6WindowButtonSort	pc_only				R6Window	UWindowButton	False
+R6WindowComboControl	pc_only				R6Window	UWindowComboControl	False
+R6WindowComboList	pc_only				R6Window	UWindowComboList	False
+R6WindowCounter	pc_only				R6Window	UWindowDialogClientWindow	False
+R6WindowEditBox	pc_only				R6Window	UWindowEditBox	False
+R6WindowEditControl	pc_only				R6Window	UWindowEditControl	False
+R6WindowFramedWindow	pc_only				R6Window	UWindowWindow	False
+R6WindowHScrollbar	pc_only				R6Window	UWindowDialogControl	False
+R6WindowHSplitter	pc_only				R6Window	UWindowLabelControl	False
+R6WindowIGPlayerInfoListBox	pc_only				R6Window		False
+R6WindowJoinIP	pc_only				R6Window	UWindowWindow	False
+R6WindowLegend	pc_only				R6Menu		False
+R6WindowListArea	pc_only				R6Window		False
+R6WindowListAreaItem	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowListBox	pc_only				R6Window	UWindowListControl	False
+R6WindowListBoxAnchorButton	pc_only				R6Window		False
+R6WindowListBoxCreditsItem	pc_only				R6Window	UWindowList	False
+R6WindowListBoxItem	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowListBoxItemExt	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowListButtonItem	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowListControls	pc_only				R6Window		False
+R6WindowListGeneral	pc_only				R6Window	UWindowListControl	False
+R6WindowListGeneralItem	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowListIGPlayerInfoItem	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowListInfoMapItem	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowListInfoOptionsItem	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowListInfoPlayerItem	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowListMODS	pc_only				R6Window		False
+R6WindowListRadio	pc_only				R6Window	UWindowListControl	False
+R6WindowListRadioArea	pc_only				R6Window		False
+R6WindowListRadioButton	pc_only				R6Window		False
+R6WindowListRestKit	pc_only				R6Window	UWindowListControl	False
+R6WindowListServerItem	pc_only				R6Window	UWindowListBoxItem	False
+R6WindowLookAndFeel	pc_only				R6Window	UWindowLookAndFeel	False
+R6WindowMPManager	pc_only				R6Window	UWindowWindow	False
+R6WindowMessageWindow	pc_only				R6Window		False
+R6WindowOperativePlanningSummary	pc_only				R6Window	UWindowWindow	False
+R6WindowPageSwitch	pc_only				R6Window	UWindowDialogClientWindow	False
+R6WindowPopUpBox	pc_only				R6Window	UWindowWindow	False
+R6WindowPopUpBoxCW	pc_only				R6Window	UWindowDialogClientWindow	False
+R6WindowPopUpButton	pc_only				R6Window	UWindowButton	False
+R6WindowQueryServerInfo	pc_only				R6Window		False
+R6WindowRadioButton	pc_only				R6Window		False
+R6WindowRightClickMenu	pc_only				R6Window		False
+R6WindowRootWindow	pc_only				R6Window	UWindowRootWindow	False
+R6WindowServerInfoMapBox	pc_only				R6Window		False
+R6WindowServerInfoOptionsBox	pc_only				R6Window		False
+R6WindowServerInfoPlayerBox	pc_only				R6Window		False
+R6WindowServerListBox	pc_only				R6Window		False
+R6WindowSimpleCurvedFramedWindow	pc_only				R6Window		False
+R6WindowSimpleFramedWindow	pc_only				R6Window	UWindowWindow	False
+R6WindowSimpleFramedWindowExt	pc_only				R6Window	UWindowWindow	False
+R6WindowSimpleIGPlayerListBox	pc_only				R6Window		False
+R6WindowStayDownButton	pc_only				R6Window		False
+R6WindowTabControl	pc_only				R6Window	UWindowTabControl	False
+R6WindowTeamPlanningSummary	pc_only				R6Window	UWindowWindow	False
+R6WindowTeamSummary	pc_only				R6Window	UWindowWindow	False
+R6WindowTextIconsListBox	pc_only				R6Window		False
+R6WindowTextIconsSubListBox	pc_only				R6Window	UWindowDialogControl	False
+R6WindowTextLabel	pc_only				R6Window	UWindowWindow	False
+R6WindowTextLabelCurved	pc_only				R6Window		False
+R6WindowTextLabelExt	pc_only				R6Window		False
+R6WindowTextListBox	pc_only				R6Window		False
+R6WindowTextListBoxExt	pc_only				R6Window		False
+R6WindowTextListBoxTest	pc_only				R6Window		False
+R6WindowTextListRadio	pc_only				R6Window		False
+R6WindowTextureBrowser	pc_only				R6Window	UWindowDialogClientWindow	False
+R6WindowUbiCDKeyCheck	pc_only				R6Window		False
+R6WindowUbiLogIn	pc_only				R6Window		False
+R6WindowUbiLoginClient	pc_only				R6Window	UWindowDialogClientWindow	False
+R6WindowVScrollbar	pc_only				R6Window	UWindowVScrollbar	False
+R6WindowWrappedTextArea	pc_only				R6Window	UWindowWrappedTextArea	False
+R6WindowconfirmationButton	pc_only				R6Window		False
+R6WithWeaponDotReticule	pc_only				R6Weapons		False
+R6WithWeaponReticule	pc_only				R6Weapons		False
+R6WoodImpact	ok	R6SFX	R6SFX	False	R6SFX	R6SFX	False
+R6XboxGadgetReticule	xbox_only	R6Weapons		False			
+R6XboxGrenadeReticule	xbox_only	R6Weapons		False			
+R6XboxReticule	xbox_only	R6Weapons	Actor	False			
+R6eviLTesting	pc_only				Engine		False
+RainbowTags	ok	R6Characters	Object	False	R6Characters	Object	False
+RaiseWeapon	ok	R6Weapons		False	R6Weapons		False
+RawMaterialFactory	pc_only				Editor		False
+ReachSpec	ok	Engine	Object	False	Engine	Object	False
+ReactToGrenade	ok	R6Engine		False	R6Engine		False
+ReadyToThrow	ok	R6Weapons		False	R6Weapons		False
+RedirectionTrigger	ok	Gameplay	Triggers	False	Gameplay	Triggers	False
+Reloading	ok	R6Weapons		False	R6Weapons		False
+RenderedMaterial	ok	Engine		False	Engine		False
+ReplicationInfo	ok	Engine		False	Engine		False
+RockingSkyZoneInfo	pc_only				Gameplay	SkyZoneInfo	False
+RoomEntry	ok	R6Engine		False	R6Engine		False
+RotatingMover	pc_only				Engine		False
+RoundRobin	pc_only				Gameplay	Triggers	False
+RunAway	ok	R6Engine		False	R6Engine		False
+RunAwayFromGrenade	ok	R6Engine		False	R6Engine		False
+RunForCover	ok	R6Engine		False	R6Engine		False
+SavedMove	ok	Engine		False	Engine		False
+ScaleProjector	ok	Engine		False	Engine		False
+SceneManager	pc_only				Engine		False
+ScoreBoard	pc_only				Engine		False
+Scout	ok	Engine		False	Engine		False
+ScriptedAction	pc_only				Gameplay	Object	False
+ScriptedController	pc_only				Gameplay	AIController	False
+ScriptedSequence	pc_only				Gameplay	AIScript	False
+ScriptedTexture	ok	Engine		False	Engine		False
+ScriptedTrigger	pc_only				Gameplay		False
+ScriptedTriggerController	pc_only				Gameplay		False
+Scripting	ok	R6Gameplay		False	Gameplay		False
+ScrollingMessageTexture	pc_only				Gameplay		False
+SecuredByRainbow	xbox_only	R6Engine		False			
+SeeADead	ok	R6Engine		False	R6Engine		False
+SequEditProps	pc_only				UnrealEd	Object	False
+Shader	ok	Engine		False	Engine		False
+ShadowBitmapMaterial	pc_only				Engine		False
+ShadowProjector	pc_only				Engine		False
+SheetBuilder	pc_only				Editor		False
+ShotgunM1	ok	R63rdWeapons	R6PumpShotgun	False	R63rdWeapons	R6PumpShotgun	False
+ShotgunSPAS12	pc_only				R63rdWeapons	R6PumpShotgun	False
+ShotgunUSAS12	ok	R63rdWeapons	R6Shotgun	False	R63rdWeapons	R6Shotgun	False
+SilencedAssaultAK47	pc_only				R63rdWeapons		False
+SilencedAssaultAK74	pc_only				R63rdWeapons		False
+SilencedAssaultAUG	pc_only				R63rdWeapons		False
+SilencedAssaultFAL	pc_only				R63rdWeapons		False
+SilencedAssaultFAMASG2	pc_only				R63rdWeapons		False
+SilencedAssaultFNC	pc_only				R63rdWeapons		False
+SilencedAssaultG36K	pc_only				R63rdWeapons		False
+SilencedAssaultG3A3	pc_only				R63rdWeapons		False
+SilencedAssaultGalilARM	pc_only				R63rdWeapons		False
+SilencedAssaultL85A1	pc_only				R63rdWeapons		False
+SilencedAssaultM14	pc_only				R63rdWeapons		False
+SilencedAssaultM16A2	pc_only				R63rdWeapons		False
+SilencedAssaultM4	pc_only				R63rdWeapons		False
+SilencedAssaultM82	pc_only				R63rdWeapons		False
+SilencedAssaultTAR21	pc_only				R63rdWeapons		False
+SilencedAssaultType97	pc_only				R63rdWeapons		False
+SilencedPistol92FS	pc_only				R63rdWeapons		False
+SilencedPistolAPArmy	pc_only				R63rdWeapons		False
+SilencedPistolDesertEagle357	pc_only				R63rdWeapons		False
+SilencedPistolDesertEagle50	pc_only				R63rdWeapons		False
+SilencedPistolMk23	pc_only				R63rdWeapons		False
+SilencedPistolP228	pc_only				R63rdWeapons		False
+SilencedPistolSPP	pc_only				R63rdWeapons		False
+SilencedPistolUSP	pc_only				R63rdWeapons		False
+SilencedSniperAWCovert	pc_only				R63rdWeapons		False
+SilencedSniperDragunov	pc_only				R63rdWeapons		False
+SilencedSniperM82A1	pc_only				R63rdWeapons		False
+SilencedSniperPSG1	pc_only				R63rdWeapons		False
+SilencedSniperSSG3000	pc_only				R63rdWeapons		False
+SilencedSniperVSSVintorez	pc_only				R63rdWeapons		False
+SilencedSniperWA2000	pc_only				R63rdWeapons		False
+SilencedSubCZ61	pc_only				R63rdWeapons		False
+SilencedSubM12S	pc_only				R63rdWeapons		False
+SilencedSubMP510A2	pc_only				R63rdWeapons		False
+SilencedSubMP5A4	pc_only				R63rdWeapons		False
+SilencedSubMP5KPDW	pc_only				R63rdWeapons		False
+SilencedSubMP5SD5	pc_only				R63rdWeapons		False
+SilencedSubMTAR21	pc_only				R63rdWeapons		False
+SilencedSubMac119	pc_only				R63rdWeapons		False
+SilencedSubMicroUzi	pc_only				R63rdWeapons		False
+SilencedSubP90	pc_only				R63rdWeapons		False
+SilencedSubSR2	pc_only				R63rdWeapons		False
+SilencedSubTMP	pc_only				R63rdWeapons		False
+SilencedSubUMP	pc_only				R63rdWeapons		False
+SilencedSubUzi	pc_only				R63rdWeapons		False
+SimpleCommandlet	ok	Core		False	Core		False
+SkelPrefsEditProps	pc_only				UnrealEd	Object	False
+SkyZoneInfo	ok	Engine		False	Engine		False
+SlugShotgunM1	pc_only				R63rdWeapons		False
+SlugShotgunSPAS12	pc_only				R63rdWeapons		False
+SlugShotgunUSAS12	pc_only				R63rdWeapons		False
+SmallNavigationPoint	ok	Engine		False	Engine		False
+SnipeUntilGoCode	pc_only				R6Engine		False
+SniperAWCovert	ok	R63rdWeapons	R6BoltActionSniperRifle	False	R63rdWeapons	R6BoltActionSniperRifle	False
+SniperDragunov	pc_only				R63rdWeapons	R6SniperRifle	False
+SniperM82A1	ok	R63rdWeapons	R6SniperRifle	False	R63rdWeapons	R6SniperRifle	False
+SniperPSG1	ok	R63rdWeapons	R6SniperRifle	False	R63rdWeapons	R6SniperRifle	False
+SniperSSG3000	pc_only				R63rdWeapons	R6BoltActionSniperRifle	False
+SniperVSSVintorez	pc_only				R63rdWeapons	R6SniperRifle	False
+SniperWA2000	pc_only				R63rdWeapons	R6SniperRifle	False
+Sniping	ok	R6Engine		False	R6Engine		False
+SparkEmitter	ok	Engine		False	Engine		False
+SpecialEvent	pc_only				Gameplay		False
+SpecialEventTrigger	pc_only				Gameplay	Triggers	False
+Spectating	ok	Engine		False	Engine		False
+SpectatorCam	pc_only				Gameplay	Keypoint	False
+SpiralStairBuilder	pc_only				Editor		False
+Spotlight	ok	Gameplay	Light	False	Gameplay	Light	False
+SpriteEmitter	ok	Engine		False	Engine		False
+StandByToThrow	ok	R6Weapons		False	R6Weapons		False
+StandOpenTimed	ok	Engine		False	Engine		False
+StartUp	ok	R6Game		False	R6Game		False
+StatLog	pc_only				Engine		False
+StatLogFile	pc_only				Engine		False
+StaticMeshActor	ok	Engine		False	Engine		False
+SubActionCameraEffect	pc_only				Engine		False
+SubActionCameraShake	pc_only				Engine		False
+SubActionFOV	pc_only				Engine		False
+SubActionFade	pc_only				Engine		False
+SubActionGameSpeed	pc_only				Engine		False
+SubActionOrientation	pc_only				Engine		False
+SubActionSceneSpeed	pc_only				Engine		False
+SubActionTrigger	pc_only				Engine		False
+SubCZ61	pc_only				R63rdWeapons	R6SubMachineGun	False
+SubM12S	pc_only				R63rdWeapons	R6SubMachineGun	False
+SubMP510A2	pc_only				R63rdWeapons	R6SubMachineGun	False
+SubMP5A4	ok	R63rdWeapons	R6SubMachineGun	False	R63rdWeapons	R6SubMachineGun	False
+SubMP5KPDW	pc_only				R63rdWeapons	R6SubMachineGun	False
+SubMP5SD5	ok	R63rdWeapons	R6SubMachineGun	False	R63rdWeapons	R6SubMachineGun	False
+SubMTAR21	pc_only				R63rdWeapons	R6SubMachineGun	False
+SubMac119	ok	R63rdWeapons	R6SubMachineGun	False	R63rdWeapons	R6SubMachineGun	False
+SubMicroUzi	pc_only				R63rdWeapons	R6SubMachineGun	False
+SubP90	ok	R63rdWeapons	R6SubMachineGun	False	R63rdWeapons	R6SubMachineGun	False
+SubSR2	ok	R63rdWeapons	R6SubMachineGun	False	R63rdWeapons	R6SubMachineGun	False
+SubTMP	ok	R63rdWeapons	R6SubMachineGun	False	R63rdWeapons	R6SubMachineGun	False
+SubUMP	ok	R63rdWeapons	R6SubMachineGun	False	R63rdWeapons	R6SubMachineGun	False
+SubUzi	pc_only				R63rdWeapons	R6SubMachineGun	False
+Subsystem	ok	Core		False	Core		False
+Sunlight	ok	Gameplay	Light	False	Gameplay	Light	False
+Surrender	ok	R6Engine		False	R6Engine		False
+TakeCover	xbox_only	R6Engine		False			
+TcpLink	ok	IpDrv		False	IpDrv		False
+TeamClimbEndNoLeader	ok	R6Engine		False	R6Engine		False
+TeamClimbLadder	ok	R6Engine		False	R6Engine		False
+TeamClimbStartNoLeader	ok	R6Engine		False	R6Engine		False
+TeamMoveTo	pc_only				R6Engine		False
+TeamSecureIndividual	xbox_only	R6Engine		False			
+TeamSecureTerrorist	pc_only				R6Engine		False
+Teleporter	pc_only				Engine		False
+TerrainBuilder	pc_only				Editor		False
+TerrainInfo	ok	Engine		False	Engine		False
+TerrainMaterial	ok	Engine		False	Engine		False
+TerroristTags	pc_only				R6Characters	Object	False
+TestBoneRotation	ok	R6Engine		False	R6Engine		False
+TestInfo	ok	Engine		False	Engine		False
+TestMakePath	ok	R6Engine		False	R6Engine		False
+TestMakePathEnd	ok	R6Engine		False	R6Engine		False
+TestObj	ok	Engine	Object	False	Engine	Object	False
+TetrahedronBuilder	pc_only				Editor		False
+TexCoordSource	ok	Engine		False	Engine		False
+TexEnvMap	ok	Engine		False	Engine		False
+TexMatrix	ok	Engine		False	Engine		False
+TexModifier	ok	Engine		False	Engine		False
+TexOscillator	ok	Engine		False	Engine		False
+TexPanner	ok	Engine		False	Engine		False
+TexRotator	ok	Engine		False	Engine		False
+TexScaler	ok	Engine		False	Engine		False
+Texture	ok	Engine		False	Engine		False
+ThrowingGrenade	ok	R6Engine		False	R6Engine		False
+Time	ok	Core		False	Core		False
+TimedTrigger	pc_only				Gameplay	Trigger	False
+ToggleDesired	ok	Engine		False	Engine		False
+ToggleMotor	ok	Engine		False	Engine		False
+TrainingInstruction	pc_only				R6Game	UWindowCanPlay	False
+TransientStateCode	ok	R6Engine		False	R6Engine		False
+Trigger	ok	Engine		False	Engine		False
+TriggerCloseTimed	xbox_only	Engine		False			
+TriggerControl	ok	Gameplay		False	Gameplay		False
+TriggerLight	ok	Gameplay	Light	False	Gameplay	Light	False
+TriggerOpenTimed	ok	Engine		False	Engine		False
+TriggerPound	ok	Gameplay		False	Gameplay		False
+TriggerToggle	ok	Gameplay		False	Gameplay		False
+TriggerTurnsOff	ok	Gameplay		False	Gameplay		False
+TriggerTurnsOn	ok	Gameplay		False	Gameplay		False
+TriggeredCondition	ok	Gameplay	Triggers	False	Gameplay	Triggers	False
+TriggeredPlayerStart	pc_only				Gameplay	PlayerStart	False
+TriggeredTexture	pc_only				Gameplay	Triggers	False
+Triggers	ok	Engine		False	Engine		False
+Typing	super_differs	Engine		False	R6Game	Typing	False
+UWindow	pc_only				UWindow		False
+UWindowBase	pc_only				UWindow	Object	False
+UWindowBitmap	pc_only				UWindow		False
+UWindowButton	pc_only				UWindow		False
+UWindowCanPlay	pc_only				UWindow		False
+UWindowClientWindow	pc_only				UWindow		False
+UWindowComboButton	pc_only				UWindow		False
+UWindowComboControl	pc_only				UWindow		False
+UWindowComboLeftButton	pc_only				UWindow		False
+UWindowComboList	pc_only				UWindow		False
+UWindowComboListItem	pc_only				UWindow		False
+UWindowComboRightButton	pc_only				UWindow		False
+UWindowConsoleClientWindow	pc_only				UWindow		False
+UWindowConsoleTextAreaControl	pc_only				UWindow		False
+UWindowConsoleWindow	pc_only				UWindow		False
+UWindowControlFrame	pc_only				UWindow		False
+UWindowDialogClientWindow	pc_only				UWindow		False
+UWindowDialogControl	pc_only				UWindow		False
+UWindowDynamicTextArea	pc_only				UWindow		False
+UWindowDynamicTextRow	pc_only				UWindow		False
+UWindowEditBox	pc_only				UWindow		False
+UWindowEditBoxHistory	pc_only				UWindow		False
+UWindowEditControl	pc_only				UWindow		False
+UWindowFrameCloseBox	pc_only				UWindow		False
+UWindowFramedWindow	pc_only				UWindow		False
+UWindowHScrollbar	pc_only				UWindow		False
+UWindowHotkeyWindowList	pc_only				UWindow		False
+UWindowInfo	pc_only				UWindow	Object	False
+UWindowLabelControl	pc_only				UWindow		False
+UWindowList	pc_only				UWindow		False
+UWindowListBox	pc_only				UWindow		False
+UWindowListBoxItem	pc_only				UWindow		False
+UWindowListControl	pc_only				UWindow		False
+UWindowLookAndFeel	pc_only				UWindow		False
+UWindowMenuBar	pc_only				UWindow		False
+UWindowMenuBarItem	pc_only				UWindow		False
+UWindowMenuClassDefines	pc_only				UWindow	Object	False
+UWindowMessageBox	pc_only				UWindow		False
+UWindowMessageBoxArea	pc_only				UWindow		False
+UWindowMessageBoxCW	pc_only				UWindow		False
+UWindowPageControl	pc_only				UWindow		False
+UWindowPageControlPage	pc_only				UWindow		False
+UWindowPageWindow	pc_only				UWindow		False
+UWindowPulldownMenu	pc_only				UWindow		False
+UWindowPulldownMenuItem	pc_only				UWindow		False
+UWindowRightClickMenu	pc_only				UWindow		False
+UWindowRootWindow	pc_only				UWindow		False
+UWindowSBDownButton	pc_only				UWindow		False
+UWindowSBLeftButton	pc_only				UWindow		False
+UWindowSBRightButton	pc_only				UWindow		False
+UWindowSBUpButton	pc_only				UWindow		False
+UWindowSmallButton	pc_only				UWindow		False
+UWindowTabControl	pc_only				UWindow		False
+UWindowTabControlItem	pc_only				UWindow		False
+UWindowTabControlLeftButton	pc_only				UWindow		False
+UWindowTabControlRightButton	pc_only				UWindow		False
+UWindowTabControlTabArea	pc_only				UWindow		False
+UWindowTextAreaControl	pc_only				UWindow		False
+UWindowVScrollbar	pc_only				UWindow		False
+UWindowWin95LookAndFeel	pc_only				UWindow		False
+UWindowWindow	pc_only				UWindow		False
+UWindowWrappedTextArea	pc_only				UWindow		False
+UdpBeacon	ok	IpDrv		False	IpDrv		False
+UdpLink	ok	IpDrv		False	IpDrv		False
+UnrealEdEngine	pc_only				UnrealEd	EditorEngine	False
+UseTrigger	ok	Engine		False	Engine		False
+VertexColor	ok	Engine		False	Engine		False
+VisibleTeleporter	pc_only				Gameplay	Teleporter	False
+VoicePack	pc_only				Engine		False
+Volume	ok	Engine		False	Engine		False
+VolumeTimer	pc_only				Engine		False
+VolumetricBuilder	pc_only				Editor		False
+WaitEndOfThrow	ok	R6Weapons		False	R6Weapons		False
+WaitForEnemy	ok	R6Engine		False	R6Engine		False
+WaitForGameRepInfo	ok	R6Engine		False	R6Engine		False
+WaitForGameToStart	ok	R6Engine		False	R6Engine		False
+WaitForPaceMember	ok	R6Engine		False	R6Engine		False
+WaitForPawnMulti	xbox_only	R6Engine		False			
+WaitForSomeTime	pc_only				R6Engine		False
+WaitForTeam	pc_only				R6Engine		False
+WaitToClimbLadder	ok	R6Engine		False	R6Engine		False
+Waiting	ok	R61stWeapons		False	R61stWeapons		False
+WaitingForPawn	ok	Engine		False	Engine		False
+WaitingForPlayers	xbox_only	R6Game		False			
+WarpZoneInfo	ok	Engine		False	Engine		False
+WarpZoneMarker	ok	Engine		False	Engine		False
+WatchPlayer	ok	R6Engine		False	R6Engine		False
+WaterTexture	pc_only				Fire		False
+WaveTexture	pc_only				Fire		False
+WayBeacon	pc_only				Engine		False
+WeaponTags	ok	R61stWeapons	Object	False	R61stWeapons	Object	False
+WetTexture	pc_only				Fire		False
+WindowConsole	pc_only				UWindow	Console	False
+XBOXClientBeaconReceiver	xbox_only	IpDrv		False			
+XBOXServerBeacon	xbox_only	IpDrv		False			
+XLAbstractManager	xbox_only	XBOXLive	Object	False			
+XLMatchmakingManager	xbox_only	XBOXLive		False			
+XLVoiceChatManagerInterface2	xbox_only	XBOXLive	Actor	False			
+ZoneInfo	ok	Engine		False	Engine		False
+ZoneTrigger	ok	Engine		False	Engine		False
+ZoomIn	ok	R6Weapons		False	R6Weapons		False
+ZoomOut	ok	R6Weapons		False	R6Weapons		False
+ammo10mmAuto	pc_only				R6Weapons		False
+ammo10mmAutoNormal	pc_only				R6Weapons		False
+ammo10mmAutoNormalFMJ	pc_only				R6Weapons		False
+ammo10mmAutoNormalJHP	pc_only				R6Weapons		False
+ammo10mmAutoSubsonic	pc_only				R6Weapons		False
+ammo10mmAutoSubsonicFMJ	pc_only				R6Weapons		False
+ammo10mmAutoSubsonicJHP	pc_only				R6Weapons		False
+ammo12gauge	pc_only				R6Weapons		False
+ammo12gaugeBuck	pc_only				R6Weapons		False
+ammo12gaugeSlug	pc_only				R6Weapons		False
+ammo30calMagnum	pc_only				R6Weapons		False
+ammo30calMagnumNormal	pc_only				R6Weapons		False
+ammo30calMagnumNormalFMJ	pc_only				R6Weapons		False
+ammo30calMagnumNormalJHP	pc_only				R6Weapons		False
+ammo30calMagnumSubsonic	pc_only				R6Weapons		False
+ammo30calMagnumSubsonicFMJ	pc_only				R6Weapons		False
+ammo30calMagnumSubsonicJHP	pc_only				R6Weapons		False
+ammo357calMagnum	pc_only				R6Weapons		False
+ammo357calMagnumNormal	pc_only				R6Weapons		False
+ammo357calMagnumNormalFMJ	pc_only				R6Weapons		False
+ammo357calMagnumNormalJHP	pc_only				R6Weapons		False
+ammo357calMagnumSubsonic	pc_only				R6Weapons		False
+ammo357calMagnumSubsonicFMJ	pc_only				R6Weapons		False
+ammo357calMagnumSubsonicJHP	pc_only				R6Weapons		False
+ammo40calAuto	pc_only				R6Weapons		False
+ammo40calAutoNormal	pc_only				R6Weapons		False
+ammo40calAutoNormalFMJ	pc_only				R6Weapons		False
+ammo40calAutoNormalJHP	pc_only				R6Weapons		False
+ammo40calAutoSubsonic	pc_only				R6Weapons		False
+ammo40calAutoSubsonicFMJ	pc_only				R6Weapons		False
+ammo40calAutoSubsonicJHP	pc_only				R6Weapons		False
+ammo45calAuto	pc_only				R6Weapons		False
+ammo45calAutoNormal	pc_only				R6Weapons		False
+ammo45calAutoNormalFMJ	pc_only				R6Weapons		False
+ammo45calAutoNormalJHP	pc_only				R6Weapons		False
+ammo45calAutoSubsonic	pc_only				R6Weapons		False
+ammo45calAutoSubsonicFMJ	pc_only				R6Weapons		False
+ammo45calAutoSubsonicJHP	pc_only				R6Weapons		False
+ammo50calM33	pc_only				R6Weapons		False
+ammo50calM33Normal	pc_only				R6Weapons		False
+ammo50calM33NormalFMJ	pc_only				R6Weapons		False
+ammo50calM33NormalJHP	pc_only				R6Weapons		False
+ammo50calM33Subsonic	pc_only				R6Weapons		False
+ammo50calM33SubsonicFMJ	pc_only				R6Weapons		False
+ammo50calM33SubsonicJHP	pc_only				R6Weapons		False
+ammo50calPistol	pc_only				R6Weapons		False
+ammo50calPistolNormal	pc_only				R6Weapons		False
+ammo50calPistolNormalFMJ	pc_only				R6Weapons		False
+ammo50calPistolNormalJHP	pc_only				R6Weapons		False
+ammo50calPistolSubsonic	pc_only				R6Weapons		False
+ammo50calPistolSubsonicFMJ	pc_only				R6Weapons		False
+ammo50calPistolSubsonicJHP	pc_only				R6Weapons		False
+ammo545mm7N6	pc_only				R6Weapons		False
+ammo545mm7N6Normal	pc_only				R6Weapons		False
+ammo545mm7N6NormalFMJ	pc_only				R6Weapons		False
+ammo545mm7N6NormalJHP	pc_only				R6Weapons		False
+ammo545mm7N6Subsonic	pc_only				R6Weapons		False
+ammo545mm7N6SubsonicFMJ	pc_only				R6Weapons		False
+ammo545mm7N6SubsonicJHP	pc_only				R6Weapons		False
+ammo556mmNATO	pc_only				R6Weapons		False
+ammo556mmNATONormal	pc_only				R6Weapons		False
+ammo556mmNATONormalFMJ	pc_only				R6Weapons		False
+ammo556mmNATONormalJHP	pc_only				R6Weapons		False
+ammo556mmNATOSubsonic	pc_only				R6Weapons		False
+ammo556mmNATOSubsonicFMJ	pc_only				R6Weapons		False
+ammo556mmNATOSubsonicJHP	pc_only				R6Weapons		False
+ammo57x28mm	pc_only				R6Weapons		False
+ammo57x28mmNormal	pc_only				R6Weapons		False
+ammo57x28mmNormalFMJ	pc_only				R6Weapons		False
+ammo57x28mmNormalJHP	pc_only				R6Weapons		False
+ammo57x28mmSubsonic	pc_only				R6Weapons		False
+ammo57x28mmSubsonicFMJ	pc_only				R6Weapons		False
+ammo57x28mmSubsonicJHP	pc_only				R6Weapons		False
+ammo762mmM43	pc_only				R6Weapons		False
+ammo762mmM43Normal	pc_only				R6Weapons		False
+ammo762mmM43NormalFMJ	pc_only				R6Weapons		False
+ammo762mmM43NormalJHP	pc_only				R6Weapons		False
+ammo762mmM43Subsonic	pc_only				R6Weapons		False
+ammo762mmM43SubsonicFMJ	pc_only				R6Weapons		False
+ammo762mmM43SubsonicJHP	pc_only				R6Weapons		False
+ammo762mmNATO	pc_only				R6Weapons		False
+ammo762mmNATONormal	pc_only				R6Weapons		False
+ammo762mmNATONormalFMJ	pc_only				R6Weapons		False
+ammo762mmNATONormalJHP	pc_only				R6Weapons		False
+ammo762mmNATOSubsonic	pc_only				R6Weapons		False
+ammo762mmNATOSubsonicFMJ	pc_only				R6Weapons		False
+ammo762mmNATOSubsonicJHP	pc_only				R6Weapons		False
+ammo762x54mmR	pc_only				R6Weapons		False
+ammo762x54mmRNormal	pc_only				R6Weapons		False
+ammo762x54mmRNormalFMJ	pc_only				R6Weapons		False
+ammo762x54mmRNormalJHP	pc_only				R6Weapons		False
+ammo762x54mmRSubsonic	pc_only				R6Weapons		False
+ammo762x54mmRSubsonicFMJ	pc_only				R6Weapons		False
+ammo762x54mmRSubsonicJHP	pc_only				R6Weapons		False
+ammo765mmAuto	pc_only				R6Weapons		False
+ammo765mmAutoNormal	pc_only				R6Weapons		False
+ammo765mmAutoNormalFMJ	pc_only				R6Weapons		False
+ammo765mmAutoNormalJHP	pc_only				R6Weapons		False
+ammo765mmAutoSubsonic	pc_only				R6Weapons		False
+ammo765mmAutoSubsonicFMJ	pc_only				R6Weapons		False
+ammo765mmAutoSubsonicJHP	pc_only				R6Weapons		False
+ammo9mmParabellum	pc_only				R6Weapons		False
+ammo9mmParabellumNormal	pc_only				R6Weapons		False
+ammo9mmParabellumNormalFMJ	pc_only				R6Weapons		False
+ammo9mmParabellumNormalJHP	pc_only				R6Weapons		False
+ammo9mmParabellumSubsonic	pc_only				R6Weapons		False
+ammo9mmParabellumSubsonicFMJ	pc_only				R6Weapons		False
+ammo9mmParabellumSubsonicJHP	pc_only				R6Weapons		False
+ammo9x21mmR	pc_only				R6Weapons		False
+ammo9x21mmRNormal	pc_only				R6Weapons		False
+ammo9x21mmRNormalFMJ	pc_only				R6Weapons		False
+ammo9x21mmRNormalJHP	pc_only				R6Weapons		False
+ammo9x21mmRSubsonic	pc_only				R6Weapons		False
+ammo9x21mmRSubsonicFMJ	pc_only				R6Weapons		False
+ammo9x21mmRSubsonicJHP	pc_only				R6Weapons		False
+ammo9x39mmSP6	pc_only				R6Weapons		False
+ammo9x39mmSP6Subsonic	pc_only				R6Weapons		False
+ammo9x39mmSP6SubsonicFMJ	pc_only				R6Weapons		False
+ammo9x39mmSP6SubsonicJHP	pc_only				R6Weapons		False
+counter	pc_only				Gameplay	Triggers	False
+eviLPatchService	pc_only				R6GameService	R6AbstractEviLPatchService	False
+r6breachingchargegadget	xbox_only	R6Weapons		False			
+r6claymoregadget	xbox_only	R6Weapons		False			
+r6flashbanggadget	xbox_only	R6Weapons		False			
+r6fraggrenadegadget	xbox_only	R6Weapons		False			
+r6phosphorusgrenadegadget	xbox_only	R6Weapons		False			
+r6remotechargegadget	xbox_only	R6Weapons		False			
+r6smokegrenadegadget	xbox_only	R6Weapons		False			
+r6teargasgrenadegadget	xbox_only	R6Weapons		False			
+s_ItemSelected	xbox_only	R6Engine		False			
+s_TrainingScripting	xbox_only	R6Gameplay	PauseController	False			
+teammoveto	xbox_only	R6Engine		False			
+test	pc_only				R6Engine		False
